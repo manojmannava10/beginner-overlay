@@ -1,0 +1,105 @@
+import { sameCard, type CardRef, type OverlayState } from '@shared/types'
+import { championName } from '../lib/champions'
+import { PHASE_LABELS } from '../lib/cardSections'
+import { Portrait } from './Portrait'
+
+export type PanelTab = 'enemies' | 'team'
+
+interface Props {
+  state: OverlayState
+  tab: PanelTab
+  onTabChange(tab: PanelTab): void
+  /** A card is open beside the panel. */
+  joined: boolean
+  ddragonVersion: string | null | undefined
+  onPortraitClick(card: CardRef): void
+}
+
+/**
+ * The side panel. Two tabs ("Enemies" | "Your team") instead of stacking both teams:
+ * ten stacked portraits would be ~850px tall, which would cover the in-game minimap
+ * on a 1080p screen and not fit at all at 125% display scaling.
+ */
+export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortraitClick }: Props): React.JSX.Element {
+  const hint =
+    state.phase === 'inGame' ? (state.pinned ? '📌 F1 unpin' : 'F1 to pin') : 'F1 to hide'
+
+  const slots: { kind: CardRef['kind']; championId: string | null }[] =
+    tab === 'enemies'
+      ? state.enemies.map((championId) => ({ kind: 'enemy', championId }))
+      : [
+          { kind: 'self', championId: state.self },
+          ...state.allies.map((championId) => ({ kind: 'ally' as const, championId }))
+        ]
+
+  return (
+    <nav className={`panel${joined ? ' panel--joined' : ''}`} aria-label="Teams">
+      <header className="panel__header">
+        <div className="tabs" role="tablist">
+          <TabButton tab="enemies" label="Enemies" current={tab} onSelect={onTabChange} />
+          <TabButton tab="team" label="Your team" current={tab} onSelect={onTabChange} />
+        </div>
+        <span className="panel__phase">{PHASE_LABELS[state.phase]}</span>
+      </header>
+
+      <ul className="panel__list" role="tabpanel" aria-label={tab === 'enemies' ? 'Enemies' : 'Your team'}>
+        {slots.map(({ kind, championId }, slot) => {
+          const isSelf = kind === 'self'
+          if (championId === null) {
+            return (
+              <li key={`empty-${slot}`} className={`slot slot--empty${isSelf ? ' slot--self' : ''}`}>
+                <span className="portrait portrait--placeholder">?</span>
+                <span className="slot__name">{isSelf ? 'You' : 'Picking…'}</span>
+              </li>
+            )
+          }
+          const card: CardRef = { kind, championId }
+          const selected = sameCard(state.selected, card)
+          return (
+            <li key={`${kind}-${championId}`}>
+              <button
+                type="button"
+                className={`slot slot--${kind}${selected ? ' slot--selected' : ''}`}
+                aria-pressed={selected}
+                onClick={() => onPortraitClick(card)}
+              >
+                <span className="slot__portrait">
+                  <Portrait championId={championId} name={championName(championId)} ddragonVersion={ddragonVersion} size={48} />
+                  {isSelf && <span className="you-badge">You</span>}
+                </span>
+                <span className="slot__name">{championName(championId)}</span>
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+
+      <footer className="panel__hint">{hint}</footer>
+    </nav>
+  )
+}
+
+function TabButton({
+  tab,
+  label,
+  current,
+  onSelect
+}: {
+  tab: PanelTab
+  label: string
+  current: PanelTab
+  onSelect(tab: PanelTab): void
+}): React.JSX.Element {
+  const active = tab === current
+  return (
+    <button
+      type="button"
+      role="tab"
+      aria-selected={active}
+      className={`tab tab--${tab}${active ? ' tab--active' : ''}`}
+      onClick={() => onSelect(tab)}
+    >
+      {label}
+    </button>
+  )
+}

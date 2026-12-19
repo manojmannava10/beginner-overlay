@@ -1,0 +1,33 @@
+{
+  "id": "Jinx",
+  "name": "Jinx",
+  "summary": "Jinx is a ranged marksman who deals heavy damage from the back line with her guns. She is strong when left alone but has no dash to escape.",
+  "abilities": {
+    "passive": "When she helps take down an enemy champion or a tower, she gets a big burst of speed for a few seconds.",
+    "q": "Swaps between her minigun (fast shots) and her rocket launcher (longer range, hits a small area).",
+    "w": "Fires a long zap in a straight line. The first enemy hit takes damage, is slowed, and is revealed.",
+    "e": "Throws out three chomper traps. An enemy who steps on one gets stuck in place, then the traps explode.",
+    "r": "Fires a rocket that flies across the whole map. It hurts more the farther it flies and against enemies who are low on health."
+  },
+  "tipsAgainst": [
+    "Jinx has no dash. If your team can reach her, she has a hard time getting away.",
+    "Walk around her chomper traps. They are easy to see on the ground and explode after a few seconds.",
+    "Move sideways when she aims her zap (W). It flies in a straight line after a short delay."
+  ],
+  "watchOutFor": [
+    "When you are low on health anywhere on the map, her ultimate rocket can hit you from very far away.",
+    "Right after she gets a takedown, she becomes very fast. A fight can turn quickly."
+  ],
+  "tipsWith": [
+    "Stand in front of Jinx and protect her. She has no dash to escape.",
+    "Help her get the first takedown in a fight. After that, she gets very fast."
+  ],
+  "howToPlay": {
+    "combo": "E to drop traps near the enemy, W to slow them, then keep attacking with your rockets (Q).",
+    "basics": [
+      "Stay at the back of fights and hit whoever is closest and safe to reach.",
+      "Use rockets (Q) for long range and the minigun for fast close-range attacks.",
+      "Use your ultimate (R) to finish low-health enemies, even far away."
+    ]
+  }
+}

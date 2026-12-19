@@ -1,0 +1,33 @@
+{
+  "id": "MissFortune",
+  "name": "Miss Fortune",
+  "summary": "Miss Fortune is a marksman with two pistols. She shoots from range and can fire a huge wave of bullets at the whole enemy team.",
+  "abilities": {
+    "passive": "Her first attack on a new target deals extra damage.",
+    "q": "Shoots an enemy, and the bullet bounces to an enemy behind them.",
+    "w": "Moves faster when she hasn't been hurt for a while. When used, she also attacks much faster for a few seconds.",
+    "e": "Makes bullets rain on an area, hurting and slowing enemies inside it.",
+    "r": "Stands still and fires waves of bullets in a wide cone for a few seconds."
+  },
+  "tipsAgainst": [
+    "Her Q bounces to whoever stands behind the target. Don't stand right behind a low-health minion.",
+    "Her ultimate needs her to stand still. A stun or knock-back stops it.",
+    "Walk out of the area when bullets rain from the sky (E)."
+  ],
+  "watchOutFor": [
+    "Her ultimate fires a huge cone of bullets. Get out of the cone fast by moving sideways.",
+    "Her bouncing shot (Q) hurts a lot more if the first target dies from it."
+  ],
+  "tipsWith": [
+    "Hold enemies in place with stuns or roots so her ultimate hits them the whole time.",
+    "Protect her while she fires her ultimate. She can't move during it."
+  ],
+  "howToPlay": {
+    "combo": "E to slow them, then R in a cone while they're stuck in the rain.",
+    "basics": [
+      "Switch targets often. Your first hit on a new target does extra damage.",
+      "Shoot a minion with Q so the bullet bounces into the enemy behind it.",
+      "Fire your ultimate from a safe spot, when enemies are grouped or held in place."
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Leona",
+  "name": "Leona",
+  "summary": "Leona is a very tanky support who starts fights. She jumps onto one enemy and stuns them so her team can follow up.",
+  "abilities": {
+    "passive": "Her abilities mark enemies with sunlight. When her allies hit a marked enemy, it deals extra damage.",
+    "q": "Her next attack stuns the enemy for a moment.",
+    "w": "She becomes much tougher for a few seconds, then the light around her explodes and hurts nearby enemies.",
+    "e": "Throws a blade in a line. If it hits an enemy champion, she dashes to them and they can't move for a moment.",
+    "r": "After a short delay, a beam of sunlight hits an area. Enemies in the middle are stunned, and enemies near the edge are slowed."
+  },
+  "tipsAgainst": [
+    "Leona has to get close to you. Stay at your max range and behind your minions.",
+    "Her blade (E) flies in a straight line. Move sideways to dodge it.",
+    "She is very hard to kill. In fights, hit her damage dealers instead of her."
+  ],
+  "watchOutFor": [
+    "If her blade (E) hits you, she will dash in and stun you, and her lane partner will follow. Be ready to use an escape.",
+    "Watch for a bright circle on the ground. That's her ultimate. Walk out fast, because the middle stuns."
+  ],
+  "tipsWith": [
+    "When Leona jumps on an enemy with E, attack them right away. They can't move for a moment.",
+    "Hit enemies she has marked with sunlight. You deal extra damage to them."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, Q to stun, then W to take less damage.",
+    "basics": [
+      "Wait until your teammate is ready to follow before you jump in.",
+      "Turn on W before you dive, so you take less damage.",
+      "Use your ultimate (R) to catch several enemies at once in a team fight."
+    ]
+  }
+}

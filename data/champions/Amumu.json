@@ -1,0 +1,33 @@
+{
+  "id": "Amumu",
+  "name": "Amumu",
+  "summary": "Amumu is a sad little mummy who is very tough. He's usually played in the jungle. He jumps onto enemies with his bandages and can freeze the whole enemy team with his ultimate.",
+  "abilities": {
+    "passive": "His attacks curse enemies. Cursed enemies take extra damage from magic spells.",
+    "q": "Throws a bandage in a line. If it hits, he pulls himself to that enemy and stuns them.",
+    "w": "Turn it on to cry, hurting all enemies around him every second. Turn it off to save mana.",
+    "e": "Always takes a bit less damage from attacks. When used, hurts all enemies around him.",
+    "r": "Wraps every enemy around him in bandages. They can't move or attack for a moment."
+  },
+  "tipsAgainst": [
+    "Stand behind minions so his bandage (Q) hits them instead of you.",
+    "Spread out in fights so his ultimate can't catch your whole team.",
+    "He's usually the jungler. Place wards so you can see him coming."
+  ],
+  "watchOutFor": [
+    "If his bandage hits you, he flies to you and stuns you.",
+    "His ultimate holds everyone around him in place. Don't bunch up close to him."
+  ],
+  "tipsWith": [
+    "When Amumu uses his ultimate on several enemies, jump in and use your strongest spells.",
+    "Fight next to him. He's built to take hits for your team."
+  ],
+  "howToPlay": {
+    "combo": "Q to fly in and stun, R to hold everyone around you, then E and W for damage.",
+    "basics": [
+      "Turn on W during fights and turn it off after, so you don't run out of mana.",
+      "Try to catch several enemies with your ultimate, not just one.",
+      "You're tough. Go in first so your team can follow."
+    ]
+  }
+}

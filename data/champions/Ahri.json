@@ -1,0 +1,33 @@
+{
+  "id": "Ahri",
+  "name": "Ahri",
+  "summary": "Ahri is a quick mage who throws spells from a distance and dashes around a lot. She tries to catch one enemy with her charm, then bursts them down fast.",
+  "abilities": {
+    "passive": "Ahri heals a little after killing enough minions or monsters, and heals when she helps take down an enemy champion.",
+    "q": "Throws an orb in a line that flies out and then comes back to her. It hurts enemies both ways, and the return trip hurts more.",
+    "w": "Gets a short burst of speed and sends out three small flames that fly at nearby enemies.",
+    "e": "Blows a kiss in a line. The first enemy hit is charmed: they walk toward her and can't act for a moment, and they take extra damage from her.",
+    "r": "Dashes a short distance. She can dash up to three times within a few seconds, so she can jump in or run away."
+  },
+  "tipsAgainst": [
+    "Stand behind your minions so her charm (E) hits them instead of you.",
+    "After she uses her ultimate (R) to jump in, she has a much harder time escaping. That is a good moment to fight back.",
+    "Move sideways when she throws her orb (Q) so it misses you on the way out and on the way back."
+  ],
+  "watchOutFor": [
+    "Getting charmed by her pink kiss means you walk toward her and take big damage. Stay behind minions.",
+    "Her ultimate lets her dash in from farther away than you'd expect. Be careful when you're low on health."
+  ],
+  "tipsWith": [
+    "When Ahri charms an enemy (E), hit that enemy right away. They can't fight back for a moment.",
+    "Ahri is fragile. Stay close enough to help her if enemies jump on her."
+  ],
+  "howToPlay": {
+    "combo": "E to charm, then Q, then W while they walk toward you.",
+    "basics": [
+      "Land your charm (E) first. Your other spells hurt more after it hits.",
+      "Save your ultimate (R) to escape if a fight goes badly.",
+      "Use Q on minion waves to farm from a safe distance."
+    ]
+  }
+}

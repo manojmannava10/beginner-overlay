@@ -1,0 +1,33 @@
+{
+  "id": "LeeSin",
+  "name": "Lee Sin",
+  "summary": "Lee Sin is a fast martial artist, usually played in the jungle. He jumps around with kicks and dashes, and tries to surprise you early in the game.",
+  "abilities": {
+    "passive": "After he uses an ability, his next two attacks are faster and give him back energy.",
+    "q": "Sends out a sound wave in a line. If it hits, he can use it again to fly straight to that target and hit them hard.",
+    "w": "Dashes to an ally (or a ward) and shields them both. Using it again gives him life steal for a short time.",
+    "e": "Slams the ground, hurting and revealing nearby enemies. Using it again slows them.",
+    "r": "Spins and kicks an enemy far away. Other enemies that the kicked champion flies into are hurt and knocked up."
+  },
+  "tipsAgainst": [
+    "Stand behind your minions so his sound wave (Q) hits them instead of you.",
+    "He is usually the jungler. Place wards so you can see him coming.",
+    "He is strongest early in the game. Play safe early and he becomes less scary later."
+  ],
+  "watchOutFor": [
+    "If his sound wave hits you (you'll see a mark on you), he can fly straight to you. Get ready to back off.",
+    "His ultimate can kick you toward his team. Don't stand far ahead of your own team."
+  ],
+  "tipsWith": [
+    "Lee Sin can dash to you with W and shield you. Stay where he can reach you if you're in trouble.",
+    "When he kicks an enemy toward your team with R, be ready to hit them."
+  ],
+  "howToPlay": {
+    "combo": "Q to hit the enemy, Q again to fly to them, E to slow them, then attack.",
+    "basics": [
+      "Watch your energy bar. Using every spell in a row leaves you empty.",
+      "Use W on an ally or a ward to escape.",
+      "Attack between spells. Your passive gives energy back."
+    ]
+  }
+}

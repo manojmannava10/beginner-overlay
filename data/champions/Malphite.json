@@ -1,0 +1,33 @@
+{
+  "id": "Malphite",
+  "name": "Malphite",
+  "summary": "Malphite is a tough rock monster. He's very hard to hurt with attacks and can charge into the enemy team to knock everyone into the air.",
+  "abilities": {
+    "passive": "Gets a rock shield when he hasn't been hurt for a while.",
+    "q": "Throws a rock at an enemy. It hurts and slows them, and he gets their speed.",
+    "w": "Gets tougher. When used, his next attacks hit harder and also hurt enemies near the target.",
+    "e": "Slams the ground, hurting nearby enemies and making their attacks slower.",
+    "r": "Charges to a spot, knocking every enemy there up into the air."
+  },
+  "tipsAgainst": [
+    "Spread out so his ultimate can't knock up your whole team.",
+    "He's very tough against attacks. Magic damage works better against him.",
+    "Hit his rock shield to break it before a real fight starts."
+  ],
+  "watchOutFor": [
+    "His ultimate charges in from far away and knocks up everyone it hits.",
+    "His ground slam (E) makes your attacks slower."
+  ],
+  "tipsWith": [
+    "When Malphite charges in with his ultimate, follow up right away while enemies are in the air.",
+    "Let him go first in fights. He's built to take hits."
+  ],
+  "howToPlay": {
+    "combo": "R to charge in and knock them up, E to slam the ground, then Q anyone running away.",
+    "basics": [
+      "Use Q from range to hurt and slow enemies before a fight.",
+      "Your shield comes back if you avoid damage for a while.",
+      "Aim your ultimate at a group of enemies, not just one."
+    ]
+  }
+}

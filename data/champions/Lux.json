@@ -1,0 +1,33 @@
+{
+  "id": "Lux",
+  "name": "Lux",
+  "summary": "Lux is a mage who stays far away and fires beams of light. She can hold enemies in place, shield her friends, and hit with a huge laser from very far away.",
+  "abilities": {
+    "passive": "Her spells mark enemies with light. Her next attack on a marked enemy deals extra damage.",
+    "q": "Throws a ball of light in a line. The first two enemies hit can't move for a moment.",
+    "w": "Throws her wand out and back. It shields her and every ally it passes through.",
+    "e": "Throws a zone of light that slows enemies inside it. She can use it again to make it explode.",
+    "r": "After a short wind-up, fires a giant laser in a long straight line."
+  },
+  "tipsAgainst": [
+    "Her root (Q) is a slow ball in a line. Move sideways and stand behind minions.",
+    "She has no dash. If you reach her, she's easy to take down.",
+    "Walk out of her glowing light zone (E) before it explodes."
+  ],
+  "watchOutFor": [
+    "If her ball (Q) holds you in place, her laser (R) often comes right after.",
+    "Her laser (R) reaches very far, even from off your screen."
+  ],
+  "tipsWith": [
+    "When Lux roots an enemy with Q, attack them. They can't move.",
+    "Stay in the path of her wand (W) when she throws it. It shields you too."
+  ],
+  "howToPlay": {
+    "combo": "Q to root them, E on top of them, then R while they can't move.",
+    "basics": [
+      "Stay far back. You're fragile if enemies reach you.",
+      "After a spell hits, attack once to use your passive's extra damage.",
+      "Use W to protect yourself and your allies when enemies jump in."
+    ]
+  }
+}

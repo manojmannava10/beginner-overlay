@@ -1,0 +1,33 @@
+{
+  "id": "Darius",
+  "name": "Darius",
+  "summary": "Darius is a tough fighter with a big axe. He wants to stay close to you and keep hitting you. The longer a fight lasts, the stronger he gets.",
+  "abilities": {
+    "passive": "His attacks and abilities make enemies bleed. If he stacks the bleed five times on someone, he becomes much stronger for a while.",
+    "q": "After a short wind-up, he swings his axe in a big circle. The outer edge of the swing hurts more and heals him.",
+    "w": "His next attack hits harder and slows the enemy.",
+    "e": "Pulls enemies in a short cone in front of him toward him and slows them.",
+    "r": "Jumps onto an enemy and slams them with his axe. It hurts much more for each bleed stack on them. If it kills, he can use it again right away."
+  },
+  "tipsAgainst": [
+    "Don't stay in long fights with him. Hit him, then back off before his bleed stacks up.",
+    "When he winds up his axe swing (Q), walk out of the circle, or step right next to him. The outer edge is the dangerous part.",
+    "He has no dash, only a short pull. Slows, stuns, and ranged champions can keep him away."
+  ],
+  "watchOutFor": [
+    "His pull (E) reaches a bit farther than it looks. Keep some extra distance.",
+    "If he has many bleed stacks on you, his ultimate can finish you in one hit. Walk away before you're low."
+  ],
+  "tipsWith": [
+    "Darius has to get close. Slow or stun enemies so he can reach them.",
+    "Let him go in first. Enemies will want to back away from his axe."
+  ],
+  "howToPlay": {
+    "combo": "E to pull them in, W to slow them, then Q so they get hit by the outer edge of your axe.",
+    "basics": [
+      "Hit enemies with the outer edge of your Q to heal yourself.",
+      "Stack your bleed five times, then use your ultimate (R) to finish them.",
+      "Don't chase too far. You have no dash to get back out."
+    ]
+  }
+}
