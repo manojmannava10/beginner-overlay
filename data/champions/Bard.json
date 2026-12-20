@@ -1,0 +1,30 @@
+{
+  "id": "Bard",
+  "name": "Bard",
+  "summary": "Bard is a support who wanders around collecting chimes. He makes portals through walls and can freeze everyone in an area, friends and enemies.",
+  "abilities": {
+    "passive": "Collects chimes on the map for experience, mana, and [[movespeed|move speed]]. Small spirits follow him and add [[magic|magic damage]] to his attacks.",
+    "q": "Fires a bolt that deals [[magic|magic damage]] and [[slow|slows by 60%]]. If it hits a second enemy or a wall, it [[stun|stuns]] for 1–1.8 seconds instead.",
+    "w": "Places shrines that [[heal]] the first ally who walks over them and give [[movespeed|20–30% move speed]].",
+    "e": "Opens a portal through a wall for 10 seconds. Anyone can use it, even enemies.",
+    "r": "Throws a golden field that puts everything inside in [[stasis]] for 2.5 seconds: allies, enemies, and towers."
+  },
+  "tipsAgainst": [
+    "Standing away from walls and your teammates makes his stun (Q) much harder to land.",
+    "Bard often leaves his lane to roam, so a quick warning to your team helps."
+  ],
+  "watchOutFor": [
+    "His Q stuns when it hits two targets, or one target and a wall."
+  ],
+  "tipsWith": [
+    "Bard's ultimate can freeze you too. While frozen you can't be hurt, so it's often protecting you."
+  ],
+  "howToPlay": {
+    "combo": "Q an enemy who's standing near a wall or another enemy to stun them.",
+    "basics": [
+      "Collecting chimes is how you get stronger.",
+      "Your portal (E) works for escaping or for bringing your team somewhere fast.",
+      "Your ultimate can stop an enemy or protect an ally, so its aim matters a lot."
+    ]
+  }
+}

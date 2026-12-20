@@ -1,0 +1,30 @@
+{
+  "id": "Gwen",
+  "name": "Gwen",
+  "summary": "Gwen is a living doll with scissors who plays top. She snips enemies many times and makes a mist that enemies outside can't target her through.",
+  "abilities": {
+    "passive": "Her attacks deal extra [[magic|magic damage]] based on the target's health and [[heal|heal]] her against champions.",
+    "q": "Snips several times (more after attacks) for [[magic|magic damage]]. The center of each snip deals [[true|true damage]].",
+    "w": "Creates a mist for 4 seconds. Enemies outside it can't target her, and inside she gains [[resists|armor and magic resist]].",
+    "e": "[[dash|Dashes]], and for 4 seconds her attacks gain [[attackspeed|30–80% attack speed]], extra range, and extra damage.",
+    "r": "Throws a needle that deals [[magic|magic damage]] and [[slow|slows]]. She can throw two more volleys, each with more needles."
+  },
+  "tipsAgainst": [
+    "Walking into her mist lets you hit her again.",
+    "Standing outside the center of her snips (Q) avoids the [[true|true damage]]."
+  ],
+  "watchOutFor": [
+    "Her Q's center deals [[true|true damage]], so it hurts even if you're tanky."
+  ],
+  "tipsWith": [
+    "Gwen is strong in long fights. Keeping her alive in team fights pays off."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, attack to build snips, then Q, and W to block.",
+    "basics": [
+      "Attacking before Q makes it stronger.",
+      "W blocks enemies outside the mist from targeting you.",
+      "R can be thrown three times."
+    ]
+  }
+}

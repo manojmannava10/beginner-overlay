@@ -1,0 +1,30 @@
+{
+  "id": "Kayle",
+  "name": "Kayle",
+  "summary": "Kayle is an angel who plays top. She's weak early but gets very strong as she levels up.",
+  "abilities": {
+    "passive": "As she levels, she gains [[attackspeed|attack speed]], [[movespeed|move speed]], longer range, and fire waves on her attacks.",
+    "q": "Fires a sword that deals [[magic|magic damage]], [[slow|slows by 25–45%]] for 2 seconds, and lowers [[armorshred|armor and magic resist by 15%]].",
+    "w": "[[heal|Heals]] herself and an ally and gives them [[movespeed|24–40% move speed]] for 2 seconds.",
+    "e": "Her attacks deal extra [[magic|magic damage]]. When used, her next attack is ranged and hits harder.",
+    "r": "Makes an ally [[invulnerable]] for 2.5 seconds, then swords fall around them for [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "She's weak early, so early fights tend to go your way.",
+    "Her ultimate can save an ally from death, so waiting for it before using big spells helps."
+  ],
+  "watchOutFor": [
+    "Her ultimate makes an ally unable to take damage for 2.5 seconds."
+  ],
+  "tipsWith": [
+    "Kayle's ultimate can save you. Staying close to her when it's ready is safer."
+  ],
+  "howToPlay": {
+    "combo": "Q to slow, then attack, E.",
+    "basics": [
+      "Farming safely early pays off later.",
+      "At level 16 you reach your full power.",
+      "R can save an ally about to die."
+    ]
+  }
+}

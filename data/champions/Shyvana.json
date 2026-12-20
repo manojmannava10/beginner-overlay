@@ -1,0 +1,30 @@
+{
+  "id": "Shyvana",
+  "name": "Shyvana",
+  "summary": "Shyvana is a half-dragon who plays jungle or top. She turns into a dragon to burn enemies and scare them away.",
+  "abilities": {
+    "passive": "Takedowns on champions, big minions, and big monsters give her stacks that make her tougher.",
+    "q": "Her attacks deal extra [[magic|magic damage]]. When used, her next attack hits the area too; she can use it again. As a dragon, an extra bite deals [[true|true damage]].",
+    "w": "Gets a [[shield]] and [[movespeed|25% move speed]] for 2.5 seconds, then explodes. As a dragon, hitting a champion [[heal|heals]] her.",
+    "e": "Throws a fireball for [[magic|magic damage]] based on max health that [[slow|slows by 30%]] for 2 seconds. As a dragon, it pierces and leaves a fire trail.",
+    "r": "Turns into a dragon, [[unstoppable]], and flies to a spot, breathing fire that makes enemies [[fear|flee]] for 0.75 seconds. Her spells get stronger."
+  },
+  "tipsAgainst": [
+    "When she turns into a dragon, moving out of her flight path avoids the scare.",
+    "Leaving her fire trails quickly saves health."
+  ],
+  "watchOutFor": [
+    "Her dragon leap scares everyone it passes over."
+  ],
+  "tipsWith": [
+    "Shyvana's dragon flight can scare enemies into your team."
+  ],
+  "howToPlay": {
+    "combo": "E to slow, W, then Q. R to fly in as a dragon.",
+    "basics": [
+      "Takedowns stack your passive.",
+      "R works for starting fights or chasing.",
+      "W gives speed when chasing or running."
+    ]
+  }
+}

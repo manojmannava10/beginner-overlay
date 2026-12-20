@@ -1,0 +1,30 @@
+{
+  "id": "Ashe",
+  "name": "Ashe",
+  "summary": "Ashe is an archer who plays bottom lane. Her attacks slow enemies, and her big arrow ultimate can stun from across the map.",
+  "abilities": {
+    "passive": "Her attacks [[slow|slow]] enemies, and she deals more damage to slowed targets.",
+    "q": "After 4 attacks she can power up: [[attackspeed|20–60% attack speed]] for 6 seconds, and her attacks fire a spread of arrows.",
+    "w": "Fires 7–11 arrows in a fan, dealing [[physical|physical damage]] and [[slow|slowing]].",
+    "e": "Sends a hawk anywhere on the map to [[reveal]] the area for 5 seconds.",
+    "r": "Fires a giant arrow across the map. The first champion hit takes [[magic|magic damage]] and is [[stun|stunned]] for up to 3.5 seconds (longer the farther it flew)."
+  },
+  "tipsAgainst": [
+    "Ashe has no dash, so she's easy to catch when her team isn't close.",
+    "Moving sideways or standing behind minions can dodge her arrow fan (W)."
+  ],
+  "watchOutFor": [
+    "Her giant arrow can come from very far away, often at the start of a fight."
+  ],
+  "tipsWith": [
+    "When Ashe's arrow stuns an enemy, it's a great time to jump on them."
+  ],
+  "howToPlay": {
+    "combo": "R to stun a target, W to slow, then Q and keep attacking.",
+    "basics": [
+      "Attacking from max range keeps you safe, and your slow makes chasing easy.",
+      "The hawk (E) can check bushes and objectives safely.",
+      "Your arrow (R) works for starting fights or for saving a teammate."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Udyr",
+  "name": "Udyr",
+  "summary": "Udyr is a spirit walker who plays jungle or top. He switches between four animal stances, each with a different power.",
+  "abilities": {
+    "passive": "Switching stances powers up his next two attacks. He can use a stance again to awaken it for a stronger effect.",
+    "q": "Claw stance: [[attackspeed|20–80% attack speed]] and extra damage for 4 seconds.",
+    "w": "Turtle stance: a [[shield]] and [[lifesteal|life steal]] on his next two attacks.",
+    "e": "Ram stance: [[movespeed|25–55% move speed]]. His next attack on each enemy [[dash|dashes]] to them and [[stun|stuns]] for 0.75 seconds.",
+    "r": "Phoenix stance: a storm around him for 4 seconds that deals [[magic|magic damage]] and [[slow|slows by 15–30%]]."
+  },
+  "tipsAgainst": [
+    "Slows keep him from running up to you.",
+    "His ram stance (E) means his next hit stuns, so keeping your distance then helps."
+  ],
+  "watchOutFor": [
+    "When he's fast and charging at you, a stun is coming."
+  ],
+  "tipsWith": [
+    "Udyr can stun enemies, which sets up your spells."
+  ],
+  "howToPlay": {
+    "combo": "E to run in and stun, Q, then R.",
+    "basics": [
+      "Switching stances often gives you extra power.",
+      "E is your main way to start fights.",
+      "W helps you survive and heal."
+    ]
+  }
+}

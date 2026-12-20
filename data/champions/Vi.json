@@ -1,0 +1,30 @@
+{
+  "id": "Vi",
+  "name": "Vi",
+  "summary": "Vi is a brawler with giant gauntlets who plays jungle. She punches through enemies and locks one target down with her ultimate.",
+  "abilities": {
+    "passive": "Charges a [[shield]] over time. Hitting an enemy with a spell activates it.",
+    "q": "Charges a punch, then [[dash|dashes]] forward. Hitting a champion stops her and [[knockback|knocks them back]].",
+    "w": "Every third attack deals extra damage, lowers [[armorshred|armor by 20%]], and gives her [[attackspeed|30–50% attack speed]].",
+    "e": "Her next attack hits the target and enemies behind them.",
+    "r": "[[reveal|Reveals]] a champion and charges at them, [[unstoppable]]. On arrival, she [[knockup|knocks them up]] for 1.3 seconds. Enemies in the way are [[stun|stunned]]."
+  },
+  "tipsAgainst": [
+    "Staying with your team helps when her ultimate is ready.",
+    "Moving sideways can dodge her charged punch (Q)."
+  ],
+  "watchOutFor": [
+    "Her ultimate can't be stopped once it starts. If you're the carry, expect it."
+  ],
+  "tipsWith": [
+    "Vi's ultimate locks down the enemy carry, which sets up your damage."
+  ],
+  "howToPlay": {
+    "combo": "Q to dash in, attack, E, then R on the carry.",
+    "basics": [
+      "Charging Q longer dashes farther.",
+      "Three hits break armor.",
+      "R starts fights on the most important enemy."
+    ]
+  }
+}

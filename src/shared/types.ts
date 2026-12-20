@@ -75,7 +75,11 @@ export const IPC = {
   getState: 'overlay:get-state',
   toggleCard: 'overlay:toggle-card',
   closeCard: 'overlay:close-card',
-  openBuilds: 'overlay:open-builds'
+  openBuilds: 'overlay:open-builds',
+  panelDragStart: 'overlay:panel-drag-start',
+  panelDragMove: 'overlay:panel-drag-move',
+  panelDragEnd: 'overlay:panel-drag-end',
+  panelResetPosition: 'overlay:panel-reset-position'
 } as const
 
 /** The API the preload exposes on `window.overlay`. */
@@ -91,4 +95,10 @@ export interface OverlayApi {
    * Main decides the URL and ignores this outside champ select / loading.
    */
   openBuilds(): void
+  /** Drag the panel up or down by its grip. `deltaY` is the total move since the drag started. */
+  startPanelDrag(): void
+  dragPanel(deltaY: number): void
+  endPanelDrag(): void
+  /** Back to the default position (just above League's largest minimap). */
+  resetPanelPosition(): void
 }

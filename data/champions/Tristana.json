@@ -1,0 +1,30 @@
+{
+  "id": "Tristana",
+  "name": "Tristana",
+  "summary": "Tristana is a yordle marksman who plays bottom or mid. She jumps around, sticks a bomb on enemies, and blasts them away.",
+  "abilities": {
+    "passive": "Her attack range grows as she levels up.",
+    "q": "Gains [[attackspeed|40–120% attack speed]] for 7 seconds.",
+    "w": "Jumps to a spot, dealing [[magic|magic damage]] and [[slow|slowing]] where she lands. Takedowns reset it.",
+    "e": "Sticks a bomb on an enemy or tower. It explodes after 4 seconds, 25% stronger for each of her hits, or right away at 4 hits.",
+    "r": "Fires a cannonball that [[knockback|knocks back]] and [[stun|stuns]] the target and nearby enemies for 0.4–0.7 seconds."
+  },
+  "tipsAgainst": [
+    "She's open to a stun right after she jumps.",
+    "Backing away when her bomb is on you keeps it from getting stronger."
+  ],
+  "watchOutFor": [
+    "Her jump can reset after a takedown, letting her jump again."
+  ],
+  "tipsWith": [
+    "Tristana's R knocks enemies away, which can save you from divers."
+  ],
+  "howToPlay": {
+    "combo": "E on the enemy, Q, attack until the bomb explodes, then R.",
+    "basics": [
+      "E on towers breaks them quickly.",
+      "Saving W to escape keeps you safe.",
+      "R pushes away enemies who jump on you."
+    ]
+  }
+}

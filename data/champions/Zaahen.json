@@ -1,0 +1,30 @@
+{
+  "id": "Zaahen",
+  "name": "Zaahen",
+  "summary": "Zaahen is a darkin warrior who plays top. He builds determination by fighting champions and can come back to life once it's full.",
+  "abilities": {
+    "passive": "Fighting champions builds determination, giving attack damage. When full, he gets even more damage and can [[revive]].",
+    "q": "His next attack slashes twice and [[heal|heals 5–9% of his max health]]. Using it again makes the next attack [[knockup|knock up]] for 0.75 seconds.",
+    "w": "Stabs in a line, then [[pull|pulls]] enemies hit toward him.",
+    "e": "[[dash|Dashes]] and slices around himself. Enemies at the edge take extra [[magic|magic damage]] based on 4–6% of their max health.",
+    "r": "Rises, taking [[damagereduction|50% less damage]], then stabs down and [[heal|heals 33%]] of the damage dealt to champions."
+  },
+  "tipsAgainst": [
+    "His determination shows when he can revive, so finishing him twice may be needed late in fights.",
+    "Stepping out of his W line keeps him from pulling you in."
+  ],
+  "watchOutFor": [
+    "His W pulls you to him and his Q knocks you up right after."
+  ],
+  "tipsWith": [
+    "Zaahen is very hard to kill, so letting him fight in the front works well."
+  ],
+  "howToPlay": {
+    "combo": "W to pull, E, Q, Q again to knock up, then R.",
+    "basics": [
+      "Fighting champions builds your determination.",
+      "Q and R both heal you.",
+      "E's edge deals the most damage."
+    ]
+  }
+}

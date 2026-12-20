@@ -1,0 +1,30 @@
+{
+  "id": "Ekko",
+  "name": "Ekko",
+  "summary": "Ekko is a time-bending assassin who plays mid or jungle. He dashes in, hits hard, and can rewind time to where he was a few seconds ago.",
+  "abilities": {
+    "passive": "Every third hit on the same target deals extra [[magic|magic damage]]. On champions, it also gives him a burst of [[movespeed|speed]].",
+    "q": "Throws a device that deals [[magic|magic damage]], opens into a field that [[slow|slows]], then flies back to him for more damage.",
+    "w": "His attacks hurt more on enemies under 30% health. When used, a sphere appears after a delay and [[slow|slows by 40%]]. If he steps into it, it [[stun|stuns]] everyone inside for 2.25 seconds and gives him a [[shield]].",
+    "e": "[[dash|Dashes]], and his next attack [[blink|teleports]] him to the target for extra [[magic|magic damage]].",
+    "r": "Rewinds to where he was 4 seconds ago, in [[stasis]] on the way, dealing [[magic|magic damage]] there and [[heal|healing]] more the more health he lost."
+  },
+  "tipsAgainst": [
+    "His ghostly trail shows where his ultimate will bring him back, so staying off that spot avoids the blast.",
+    "Walking out of his sphere (W) before he steps in avoids the stun."
+  ],
+  "watchOutFor": [
+    "When he rewinds, he heals and explodes at his old spot. Standing on his trail is risky."
+  ],
+  "tipsWith": [
+    "Ekko's W can stun a group. Fighting inside the sphere with him works well."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, attack, Q, then attack again for your passive.",
+    "basics": [
+      "W takes a moment to appear, so placing it early helps.",
+      "R works as an escape or a big heal when you're low.",
+      "Three hits on the same enemy trigger your passive."
+    ]
+  }
+}

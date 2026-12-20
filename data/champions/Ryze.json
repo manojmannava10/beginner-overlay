@@ -1,0 +1,30 @@
+{
+  "id": "Ryze",
+  "name": "Ryze",
+  "summary": "Ryze is a rune mage who plays mid or top. He casts spells very quickly and can teleport his whole team.",
+  "abilities": {
+    "passive": "Extra mana makes his spells stronger.",
+    "q": "Fires a blast for [[magic|magic damage]]. His other spells reset its cooldown. Charged runes give him [[movespeed|30–50% move speed]].",
+    "w": "Deals [[magic|magic damage]] and [[slow|slows by 50%]] for 1.5 seconds. On an enemy with Flux, it [[root|roots]] instead.",
+    "e": "Fires an orb that deals [[magic|magic damage]] and marks the target and nearby enemies with Flux. Q bounces between Flux targets.",
+    "r": "Opens a portal. After 2 seconds, he and all nearby allies teleport to the other spot."
+  },
+  "tipsAgainst": [
+    "Keeping space from teammates stops his Q from bouncing between you.",
+    "He has no dash, so reaching him often wins the fight."
+  ],
+  "watchOutFor": [
+    "His W roots you if he marked you with E first."
+  ],
+  "tipsWith": [
+    "Ryze's ultimate teleports your team, so standing in the circle brings you along."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, W, Q.",
+    "basics": [
+      "Q between every other spell keeps your damage flowing.",
+      "R can move your team across the map.",
+      "W roots divers who came too close."
+    ]
+  }
+}

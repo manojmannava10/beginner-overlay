@@ -1,0 +1,30 @@
+{
+  "id": "TahmKench",
+  "name": "Tahm Kench",
+  "summary": "Tahm Kench is a big river catfish who plays support or top. He can swallow an ally to protect them, or swallow an enemy to carry them away.",
+  "abilities": {
+    "passive": "His attacks get stronger with his health. Hitting an enemy champion three times lets him swallow them.",
+    "q": "Lashes his tongue for [[magic|magic damage]], [[slow|slowing by 50%]] for 2 seconds and [[heal|healing]] him. At 3 stacks, it [[stun|stuns]] for 1.5 seconds.",
+    "w": "Dives and reappears far away, [[knockup|knocking up]] enemies for 1 second.",
+    "e": "Stores 15–47% of damage taken as gray health that slowly [[heal|heals]] him. When used, it becomes a [[shield]].",
+    "r": "Swallows a champion for up to 3 seconds. An ally gets a big [[shield]]; an enemy (at 3 stacks) takes [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "At three stacks he can swallow you, so short trades help.",
+    "He can swallow your target to save them, so waiting for it before using big spells helps."
+  ],
+  "watchOutFor": [
+    "At three stacks he can swallow you and carry you to his team."
+  ],
+  "tipsWith": [
+    "Tahm Kench can swallow you to save you, so staying near him when in danger helps."
+  ],
+  "howToPlay": {
+    "combo": "Q to slow, attack to 3 stacks, then R to swallow.",
+    "basics": [
+      "R on an ally about to die can save them.",
+      "E turns stored damage into a shield.",
+      "W can jump you into fights from far away."
+    ]
+  }
+}

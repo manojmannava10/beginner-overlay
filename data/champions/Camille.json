@@ -1,0 +1,30 @@
+{
+  "id": "Camille",
+  "name": "Camille",
+  "summary": "Camille is a fighter who plays top lane. She grapples onto walls, dashes at enemies, and can trap one enemy in a zone with her ultimate.",
+  "abilities": {
+    "passive": "Attacking a champion gives her a [[shield]] against that champion's type of damage.",
+    "q": "Her next attack deals extra damage and gives [[movespeed|25–45% move speed]]. Using it again after 1.5 seconds hits much harder, and part of it becomes [[true|true damage]].",
+    "w": "Slashes in a cone. Enemies hit by the outer half are [[slow|slowed by 80%]] (fading over 2 seconds), and she [[heal|heals]] from the damage.",
+    "e": "Shoots a hook to a wall and pulls herself to it, then [[dash|dashes]] off it. The first champion she hits is [[stun|stunned]] for 0.75 seconds, and she gains [[attackspeed|40–60% attack speed]].",
+    "r": "Becomes [[untargetable]] for a moment, leaps onto a champion, and traps them in a zone they can't leave for 2.5–4 seconds. Other enemies are [[knockback|knocked away]]."
+  },
+  "tipsAgainst": [
+    "Staying away from walls makes her hook (E) much harder to use.",
+    "Fighting her alone when her ultimate is ready is risky."
+  ],
+  "watchOutFor": [
+    "When she grabs a wall, she's about to dash at you and stun you."
+  ],
+  "tipsWith": [
+    "Camille's ultimate traps an enemy, which is a great time to hit them since they can't escape."
+  ],
+  "howToPlay": {
+    "combo": "E to a wall, E again into them, Q, wait, Q again, then W.",
+    "basics": [
+      "Waiting about 1.5 seconds before the second Q makes it hit much harder.",
+      "The outer edge of W slows and heals.",
+      "R works best on the enemy you most need to stop."
+    ]
+  }
+}

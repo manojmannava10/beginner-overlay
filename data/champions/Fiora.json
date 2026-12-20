@@ -1,0 +1,30 @@
+{
+  "id": "Fiora",
+  "name": "Fiora",
+  "summary": "Fiora is a duelist who plays top lane. She attacks marked weak spots on enemies to deal big damage and heal.",
+  "abilities": {
+    "passive": "Shows a weak spot on enemy champions. Hitting it deals extra [[true|true damage]], [[heal|heals]] her, and gives [[movespeed|move speed]].",
+    "q": "Lunges in a direction and stabs the nearest enemy. Hitting cuts its cooldown in half.",
+    "w": "Parries all damage and crowd control for 0.75 seconds, then stabs. It [[slow|slows]] the enemy, or [[stun|stuns]] them if she blocked their stun.",
+    "e": "Her next two attacks gain [[attackspeed|50–90% attack speed]]. The first [[slow|slows]], and the second always crits.",
+    "r": "Reveals all four weak spots on one champion. Hitting all four (or the target dying) creates a zone that [[heal|heals]] her allies for 5 seconds."
+  },
+  "tipsAgainst": [
+    "Her weak spots appear on one side of you, and moving can make them harder for her to reach.",
+    "Saving your stun until after her parry (W) keeps it from being turned against you."
+  ],
+  "watchOutFor": [
+    "Her W blocks stuns and stuns you back."
+  ],
+  "tipsWith": [
+    "Fiora's ultimate heals your team, so fighting near her when it lands works well."
+  ],
+  "howToPlay": {
+    "combo": "Q into a weak spot, E, attack twice, then W to block.",
+    "basics": [
+      "Hitting weak spots is where your damage and healing come from.",
+      "W can block an enemy's big spell.",
+      "You're strongest in one-on-one fights."
+    ]
+  }
+}

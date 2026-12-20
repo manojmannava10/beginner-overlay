@@ -1,0 +1,30 @@
+{
+  "id": "Senna",
+  "name": "Senna",
+  "summary": "Senna is a support with a big cannon. She heals allies, roots enemies, and gets stronger over the game by collecting souls.",
+  "abilities": {
+    "passive": "Collects souls from fallen enemies, gaining damage, range, and crit chance. Her attacks are slow but hit hard.",
+    "q": "Fires a bolt through units that deals [[physical|physical damage]] and [[slow|slows by 15%]], and [[heal|heals]] allies it passes.",
+    "w": "Fires mist that, after 1 second, [[root|roots]] the first enemy and nearby enemies for 1.25–2.25 seconds.",
+    "e": "Becomes a mist for 6–8 seconds. Allies who enter are [[camouflage|camouflaged]] and gain [[movespeed|20% move speed]], hiding who's who.",
+    "r": "Fires a beam across the map that deals [[physical|physical damage]] to enemies and [[shield|shields]] allies."
+  },
+  "tipsAgainst": [
+    "She's fragile, so catching her alone works well.",
+    "Her W has a 1-second delay, so moving away from the first target avoids the root."
+  ],
+  "watchOutFor": [
+    "Her E makes her whole team look alike for a while."
+  ],
+  "tipsWith": [
+    "Senna's Q heals you, so staying near her in trades helps."
+  ],
+  "howToPlay": {
+    "combo": "W to root, Q, then R.",
+    "basics": [
+      "Collecting souls makes you much stronger later.",
+      "Q heals allies and hurts enemies at once.",
+      "R can help a fight anywhere on the map."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Fizz",
+  "name": "Fizz",
+  "summary": "Fizz is a fish assassin who plays mid. He jumps on his trident to dodge spells and throws a shark that eats enemies.",
+  "abilities": {
+    "passive": "Can walk through units and takes a little less damage from everything.",
+    "q": "[[dash|Dashes]] through an enemy, dealing [[physical|physical]] and [[magic|magic damage]].",
+    "w": "His attacks make enemies bleed. When used, his next attack hits harder.",
+    "e": "Hops onto his trident, becoming [[untargetable]] for 0.75 seconds, then lands for [[magic|magic damage]] and [[slow|slows by 40–60%]] for 2 seconds.",
+    "r": "Throws a fish that sticks to the first champion, [[slow|slowing by 40–80%]] (more the farther it flew). After 2 seconds a shark [[knockup|knocks them up]] for 1 second."
+  },
+  "tipsAgainst": [
+    "He can dodge spells with E, so waiting for his hop to be used makes your spells count.",
+    "When the fish sticks to you, moving away from your team keeps the shark from hitting them too."
+  ],
+  "watchOutFor": [
+    "When a fish sticks to you, a shark is coming in 2 seconds."
+  ],
+  "tipsWith": [
+    "Fizz's shark knocks enemies up. Following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "R to throw the fish, Q to dash in, W attack, then E to dodge.",
+    "basics": [
+      "E can dodge big spells.",
+      "Q can dash through minions to reach enemies.",
+      "The fish slows more when thrown from farther away."
+    ]
+  }
+}

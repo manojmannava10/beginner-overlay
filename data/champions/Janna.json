@@ -1,0 +1,30 @@
+{
+  "id": "Janna",
+  "name": "Janna",
+  "summary": "Janna is a wind spirit who plays support. She shields allies, slows enemies, and blows away anyone who dives her team.",
+  "abilities": {
+    "passive": "Allies moving toward her get [[movespeed|move speed]]. Her attacks deal extra [[magic|magic damage]] based on her speed.",
+    "q": "Charges a tornado for up to 3 seconds, then sends it. It [[knockup|knocks up]] for 0.5–1.25 seconds, longer if charged.",
+    "w": "Gives her [[movespeed|6–10% move speed]]. When used, it [[slow|slows an enemy by 20–36%]] for 2 seconds and deals [[magic|magic damage]].",
+    "e": "Gives an ally or tower a [[shield]] for 4 seconds that also gives them extra attack damage.",
+    "r": "[[knockback|Blows nearby enemies away]], then [[heal|heals]] nearby allies for 3 seconds."
+  },
+  "tipsAgainst": [
+    "Her tornado (Q) is slow, so moving sideways usually dodges it.",
+    "Diving her team when her ultimate is ready often ends with you blown away."
+  ],
+  "watchOutFor": [
+    "Her ultimate pushes you out of the fight. Waiting for it before diving in helps."
+  ],
+  "tipsWith": [
+    "Janna's shield makes your attacks stronger, so fighting while it's on you works well."
+  ],
+  "howToPlay": {
+    "combo": "Q to knock up, W to slow, E on your carry. R when enemies dive.",
+    "basics": [
+      "Shielding the ally who's taking damage works best.",
+      "Q stops enemies who chase or dive.",
+      "R pushes divers away and heals your team."
+    ]
+  }
+}

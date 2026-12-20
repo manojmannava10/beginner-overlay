@@ -1,0 +1,30 @@
+{
+  "id": "Zeri",
+  "name": "Zeri",
+  "summary": "Zeri is a fast marksman who plays bottom. She shoots like a machine gun, runs very fast, and can vault over walls.",
+  "abilities": {
+    "passive": "Her attacks deal [[magic|magic damage]]. Moving charges her pack; a full charge makes her next attack hit harder.",
+    "q": "Fires a burst of 7 rounds at the first enemy for [[physical|physical damage]].",
+    "w": "Fires a pulse that [[slow|slows by 30–50%]] for 2 seconds. If it hits a wall, it becomes a long laser.",
+    "e": "[[dash|Dashes]] and vaults over any wall she touches. Her Q pierces for 5 seconds after.",
+    "r": "Releases an electric nova for [[magic|magic damage]], then gains [[attackspeed|30% attack speed]] and [[movespeed|move speed]] that keep building."
+  },
+  "tipsAgainst": [
+    "Slows and roots stop her speed.",
+    "She's easier to catch once her dash (E) is used."
+  ],
+  "watchOutFor": [
+    "Her dash over walls makes her very hard to catch."
+  ],
+  "tipsWith": [
+    "Zeri is fast, so fights where she can move around suit her."
+  ],
+  "howToPlay": {
+    "combo": "Q, E to dash, W, then R.",
+    "basics": [
+      "Q is your main attack.",
+      "E can vault you over walls.",
+      "R makes you faster the more you hit."
+    ]
+  }
+}

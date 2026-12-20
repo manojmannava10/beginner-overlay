@@ -1,0 +1,30 @@
+{
+  "id": "Kaisa",
+  "name": "Kai'Sa",
+  "summary": "Kai'Sa is a marksman who plays bottom. Her spells evolve as she gets stronger, and her ultimate lets her dash to marked enemies.",
+  "abilities": {
+    "passive": "Her attacks, and her allies' crowd control, stack plasma on enemies. At full stacks, her next attack deals extra [[magic|magic damage]].",
+    "q": "Fires missiles that split between nearby enemies for [[physical|physical damage]]. A lone target takes all of them.",
+    "w": "Fires a long-range void blast that deals [[magic|magic damage]], adds plasma, and [[reveal|reveals]] the first enemy hit.",
+    "e": "Charges up, gaining [[movespeed|move speed]], then [[attackspeed|attack speed]]. Evolved, she also turns [[invisible]] briefly.",
+    "r": "[[blink|Warps]] near an enemy champion with plasma on them and gets a [[shield]] for 2 seconds."
+  },
+  "tipsAgainst": [
+    "Her Q hits much harder on a lone target, so staying near minions or allies helps.",
+    "Dodging her W keeps her from marking you for her ultimate."
+  ],
+  "watchOutFor": [
+    "Her ultimate can bring her to you from far away if you have her plasma on you."
+  ],
+  "tipsWith": [
+    "Stunning an enemy adds to Kai'Sa's passive, and her ultimate can follow your dive."
+  ],
+  "howToPlay": {
+    "combo": "W to mark, R to dash in, Q, then attack.",
+    "basics": [
+      "Q is strongest on enemies who are alone.",
+      "W can poke and scout at the same time.",
+      "R works for diving in or dodging danger."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Taric",
+  "name": "Taric",
+  "summary": "Taric is a gem knight support. He heals, stuns, and can make his whole team unable to take damage for a few seconds.",
+  "abilities": {
+    "passive": "After each spell, his next 2 attacks come quickly, deal extra [[magic|magic damage]], and lower his cooldowns.",
+    "q": "Uses stored charges to [[heal]] nearby allies.",
+    "w": "Links to an ally, giving them a [[shield]] and extra armor. His spells also cast from them.",
+    "e": "After 1 second, fires a beam that [[stun|stuns]] for 1.5 seconds.",
+    "r": "After 2.5 seconds, he and nearby allies become [[invulnerable]] for 2.5 seconds."
+  },
+  "tipsAgainst": [
+    "His ultimate has a 2.5-second delay, so using your damage before it kicks in, or waiting until it ends, works best.",
+    "His beam (E) has a delay, so moving sideways can dodge it."
+  ],
+  "watchOutFor": [
+    "His stun also comes from the ally he's linked to, so watching both helps."
+  ],
+  "tipsWith": [
+    "Taric's ultimate keeps you alive, so fighting near him when it's ready is safer."
+  ],
+  "howToPlay": {
+    "combo": "W on an ally, E to stun, attack, Q, then R when your team needs it.",
+    "basics": [
+      "Linking to your carry with W lets your stun come from them too.",
+      "Attacking after spells lowers your cooldowns.",
+      "R works best right before big damage lands."
+    ]
+  }
+}

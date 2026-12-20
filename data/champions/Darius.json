@@ -1,33 +1,32 @@
 {
   "id": "Darius",
   "name": "Darius",
-  "summary": "Darius is a tough fighter with a big axe. He wants to stay close to you and keep hitting you. The longer a fight lasts, the stronger he gets.",
+  "summary": "Darius is a strong axe fighter who usually plays in the top lane. He wins long fights by stacking up bleeds on enemies.",
   "abilities": {
-    "passive": "His attacks and abilities make enemies bleed. If he stacks the bleed five times on someone, he becomes much stronger for a while.",
-    "q": "After a short wind-up, he swings his axe in a big circle. The outer edge of the swing hurts more and heals him.",
-    "w": "His next attack hits harder and slows the enemy.",
-    "e": "Pulls enemies in a short cone in front of him toward him and slows them.",
-    "r": "Jumps onto an enemy and slams them with his axe. It hurts much more for each bleed stack on them. If it kills, he can use it again right away."
+    "passive": "His attacks and spells make enemies bleed, stacking up to 5 times. At 5 stacks on a champion, he gets a huge damage boost.",
+    "q": "Swings his axe in a circle for [[physical|physical damage]]. Enemies hit by the blade's edge take more, and he [[heal|heals 17% of his missing health]] per champion hit with it.",
+    "w": "His next attack hits harder and [[slow|slows by 90%]] for 1 second.",
+    "e": "Gains [[armorshred|20–40% armor penetration]]. When used, he [[pull|pulls]] enemies in front of him toward him and [[slow|slows them by 40%]].",
+    "r": "Leaps to an enemy and deals [[true|true damage]], plus 20% more per bleed stack. If it kills, he can use it again."
   },
   "tipsAgainst": [
-    "Don't stay in long fights with him. Hit him, then back off before his bleed stacks up.",
-    "When he winds up his axe swing (Q), walk out of the circle, or step right next to him. The outer edge is the dangerous part.",
-    "He has no dash, only a short pull. Slows, stuns, and ranged champions can keep him away."
+    "Staying away from the edge of his axe swing (Q) avoids most of its damage and healing.",
+    "Short trades work better than long fights, since his bleeds keep stacking.",
+    "Ranged champions can hit him from far away, where he struggles to reach them."
   ],
   "watchOutFor": [
-    "His pull (E) reaches a bit farther than it looks. Keep some extra distance.",
-    "If he has many bleed stacks on you, his ultimate can finish you in one hit. Walk away before you're low."
+    "At 5 bleed stacks he hits very hard. Backing off at that point can save you.",
+    "His ultimate deals [[true|true damage]] and can reset on kills, so one kill can turn into several."
   ],
   "tipsWith": [
-    "Darius has to get close. Slow or stun enemies so he can reach them.",
-    "Let him go in first. Enemies will want to back away from his axe."
+    "Darius pulls enemies with E. Being ready to hit whoever he grabs helps a lot."
   ],
   "howToPlay": {
-    "combo": "E to pull them in, W to slow them, then Q so they get hit by the outer edge of your axe.",
+    "combo": "E to pull, W to slow, then Q so the edge hits them, and R to finish.",
     "basics": [
-      "Hit enemies with the outer edge of your Q to heal yourself.",
-      "Stack your bleed five times, then use your ultimate (R) to finish them.",
-      "Don't chase too far. You have no dash to get back out."
+      "Landing the edge of Q heals you and adds a bleed stack.",
+      "Your ultimate is strongest when the enemy has 5 bleed stacks.",
+      "Long fights favor you once you have 5 stacks."
     ]
   }
 }

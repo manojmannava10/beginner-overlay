@@ -1,0 +1,30 @@
+{
+  "id": "MasterYi",
+  "name": "Master Yi",
+  "summary": "Master Yi is a swordsman who plays jungle. He attacks very fast and gets kills quickly when enemies are low.",
+  "abilities": {
+    "passive": "Every few attacks he strikes twice.",
+    "q": "Becomes [[untargetable]] and teleports between nearby enemies, striking them for [[physical|physical damage]].",
+    "w": "Meditates, [[heal|healing]] over 4 seconds (more when he's low) and taking [[damagereduction|45–55% less damage]].",
+    "e": "His attacks deal extra [[true|true damage]] for 5 seconds.",
+    "r": "Gains [[movespeed|40–60% move speed]] and [[attackspeed|25–65% attack speed]] and can't be [[slow|slowed]] for 7 seconds. Takedowns cut his other cooldowns by 70%."
+  },
+  "tipsAgainst": [
+    "Stuns and roots stop him, since he has to reach you.",
+    "Fighting him together works much better than one-on-one."
+  ],
+  "watchOutFor": [
+    "Once he gets a kill, his cooldowns reset and he can keep going."
+  ],
+  "tipsWith": [
+    "Master Yi needs kills to snowball, so setting them up for him pays off."
+  ],
+  "howToPlay": {
+    "combo": "Q to dash in, E, R, then attack.",
+    "basics": [
+      "Q can dodge big spells.",
+      "W heals you in the middle of fights.",
+      "R helps you chase."
+    ]
+  }
+}

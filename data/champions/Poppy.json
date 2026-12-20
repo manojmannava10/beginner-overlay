@@ -1,0 +1,30 @@
+{
+  "id": "Poppy",
+  "name": "Poppy",
+  "summary": "Poppy is a little yordle with a big hammer who plays top, support, or jungle. She stuns enemies against walls and stops enemy dashes.",
+  "abilities": {
+    "passive": "Every so often her attack throws her shield. Picking it back up gives her a [[shield]].",
+    "q": "Slams the ground for [[physical|physical damage]] based on max health. The area [[slow|slows by 20–32%]] and erupts again after 1 second.",
+    "w": "Gains [[movespeed|40% move speed]] and creates a field for 2 seconds that stops enemy dashes, [[ground|grounding]] and [[slow|slowing]] them.",
+    "e": "Charges an enemy and carries them. If they hit a wall, they're [[stun|stunned]] for 1.6–2 seconds.",
+    "r": "Charges her hammer, then [[knockback|knocks enemies far away]] toward their base. A quick tap [[knockup|knocks up]] instead."
+  },
+  "tipsAgainst": [
+    "Fighting away from walls makes her stun (E) much harder to land.",
+    "Dashing near her when her W is ready can get you stopped mid-dash."
+  ],
+  "watchOutFor": [
+    "Her E carries you into walls and stuns you."
+  ],
+  "tipsWith": [
+    "Poppy stops enemy dashes, so standing near her helps against divers."
+  ],
+  "howToPlay": {
+    "combo": "E into a wall, Q, attack, then W when enemies try to dash.",
+    "basics": [
+      "E near walls stuns.",
+      "W stops dashes onto your team.",
+      "R can send a diver or the enemy tank far away."
+    ]
+  }
+}

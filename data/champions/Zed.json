@@ -1,0 +1,30 @@
+{
+  "id": "Zed",
+  "name": "Zed",
+  "summary": "Zed is a shadow ninja who plays mid. He sends shadows, swaps places with them, and marks enemies for death.",
+  "abilities": {
+    "passive": "His attacks on low-health enemies deal extra [[magic|magic damage]].",
+    "q": "He and his shadows throw shurikens for [[physical|physical damage]].",
+    "w": "Sends a shadow forward for 5 seconds. Using it again swaps places with it.",
+    "e": "He and his shadows slash around them. Shadow slashes [[slow]] enemies.",
+    "r": "Becomes [[untargetable]] and [[dash|dashes]] to an enemy, marking them. After 3 seconds the mark pops, repeating 25–55% of the damage he dealt."
+  },
+  "tipsAgainst": [
+    "His shadow shows where he can swap to, so watching it helps.",
+    "When his ultimate marks you, getting away or shielding yourself before it pops reduces the damage."
+  ],
+  "watchOutFor": [
+    "His ultimate mark pops after 3 seconds and repeats much of his damage."
+  ],
+  "tipsWith": [
+    "Zed can take out one enemy very fast. Following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "W, E, Q, then R.",
+    "basics": [
+      "Shadows let you poke from safety.",
+      "R dodges damage while you dive.",
+      "Swapping to a shadow makes a good escape."
+    ]
+  }
+}

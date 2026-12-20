@@ -1,0 +1,30 @@
+{
+  "id": "Zyra",
+  "name": "Zyra",
+  "summary": "Zyra is a plant mage who plays support or mid. She grows plants that fight for her and roots enemies.",
+  "abilities": {
+    "passive": "Seeds grow around her over time. Her spells turn seeds into plants that fight for her.",
+    "q": "Thorns burst in an area for [[magic|magic damage]]. Seeds there grow into ranged plants.",
+    "w": "Plants a seed that lasts 60 seconds and [[reveal|reveals]] enemies who step on it.",
+    "e": "Sends vines that [[root|root]] enemies for 1–2 seconds. Seeds they pass grow into plants that [[slow|slow by 30%]].",
+    "r": "Grows a thicket for [[magic|magic damage]]. After 2 seconds it [[knockup|knocks up]] enemies for 1 second and powers up her plants."
+  },
+  "tipsAgainst": [
+    "Her plants deal a lot of damage, so destroying them helps.",
+    "Moving sideways can dodge her root (E)."
+  ],
+  "watchOutFor": [
+    "Her E roots you, then her plants attack you."
+  ],
+  "tipsWith": [
+    "Zyra's plants help in fights, so fighting where they are works well."
+  ],
+  "howToPlay": {
+    "combo": "W, E to root, Q, then R.",
+    "basics": [
+      "Placing seeds before spells makes more plants.",
+      "E roots and grows plants at the same time.",
+      "R is strongest on groups."
+    ]
+  }
+}

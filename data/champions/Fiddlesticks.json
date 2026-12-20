@@ -1,0 +1,30 @@
+{
+  "id": "Fiddlesticks",
+  "name": "Fiddlesticks",
+  "summary": "Fiddlesticks is a scary scarecrow who plays jungle. He sneaks up on teams and drops into them with a storm of crows.",
+  "abilities": {
+    "passive": "Places fake scarecrows instead of normal wards. They look just like him.",
+    "q": "[[fear|Scares]] an enemy for 1.2–2 seconds and deals [[magic|magic damage]]. While unseen, his damaging spells also scare.",
+    "w": "Drains nearby enemies for 2 seconds, dealing [[magic|magic damage]] plus more based on their missing health, and [[heal|heals for 25–55%]] of it.",
+    "e": "Slashes an area for [[magic|magic damage]], [[slow|slowing]] enemies for 1.25 seconds and [[silence|silencing]] those in the middle.",
+    "r": "Channels for 1.5 seconds, then teleports into a storm of crows that deals [[magic|magic damage]] over 5 seconds."
+  },
+  "tipsAgainst": [
+    "Not every scarecrow is real; some are his fake wards.",
+    "Wards around you can spot him before his ultimate drops in."
+  ],
+  "watchOutFor": [
+    "If you see crows circling, he's about to drop in. Spreading out from your team helps."
+  ],
+  "tipsWith": [
+    "When Fiddlesticks drops in, following him finishes off the scared enemies."
+  ],
+  "howToPlay": {
+    "combo": "R to teleport in, Q to scare, then W to drain.",
+    "basics": [
+      "Dropping in from where enemies can't see you works best.",
+      "W heals you during fights.",
+      "Fake scarecrows can confuse enemies."
+    ]
+  }
+}

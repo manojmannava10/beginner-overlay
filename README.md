@@ -4,9 +4,11 @@ A free, open-source desktop overlay that helps **new League of Legends players**
 in their game. A small side panel shows the enemy team and your own team; click a portrait to read a
 plain-language card about that champion.
 
-> **Status: proof of concept.** Both teams are **mock data** (see `src/main/mockRoster.ts`):
-> enemies Ahri, Darius, Jinx, Lee Sin, Leona; your team Garen (you), Lux, Miss Fortune, Amumu, Malphite.
-> The game phase is switched by hand with dev keys. The app does not connect to League yet.
+> **Status: early prototype.** The app detects champ select, the loading screen, and the game from
+> your running League client, and shows the real teams. Every champion has a card (173, patch 16.24).
+> Tested on macOS; Windows testing is next.
+
+**Testing on Windows?** You don't need any of the setup below: see **[TESTING.md](TESTING.md)**.
 
 "Beginner Overlay" is a working name.
 
@@ -24,8 +26,9 @@ npm install
 npm run dev
 ```
 
-The app has no main window or taskbar entry. It shows a **tray icon** (teal dot) with a menu
-to switch phases (in dev) and to **Quit**. You can also stop it with Ctrl+C in the terminal.
+The app has no main window or taskbar entry. It shows a **tray icon** (teal dot) with a menu that
+shows whether League is connected, lets you set phases by hand (in dev), and **Quit**. You can also
+stop it with Ctrl+C in the terminal.
 
 Other scripts:
 
@@ -33,9 +36,24 @@ Other scripts:
 |---|---|
 | `npm run dev` | Start the app with hot reload |
 | `npm run build` | Typecheck, then build to `out/` |
+| `npm run dist:win` | Typecheck, build with the tester phase switcher on, then package the portable Windows x64 `.exe` into `dist/` (see below) |
 | `npm run typecheck` | TypeScript checks only |
 | `npm test` | Checks champion data, then runs the unit tests (phase rules, card sections, builds URL) |
-| `npm run validate:data` | Checks every `data/champions/*.json` file has every field |
+| `npm run validate:data` | Checks every `data/champions/*.json` file has every field, and that every champion has a card |
+| `npm run sync:champions` | Refreshes `data/champion-index.json` from Data Dragon and lists champions without a card |
+| `node scripts/ability-digest.mjs <Id>…` | Prints Riot's ability text with the current patch's numbers filled in, for writing and checking cards |
+
+### Windows tester build
+`npm run dist:win` makes `dist/Beginner-Overlay-<version>-portable-x64.exe`, a single file testers
+double-click (instructions for them: [TESTING.md](TESTING.md)). It works from macOS too; no Wine needed.
+Packaging settings are in `electron-builder.yml`.
+
+- It sets `MAIN_VITE_TESTER_BUILD=true` at build time, which keeps the phase switcher
+  (Ctrl+Shift+1…5 and the tray's **Test: switch phase**) in the packaged app. DevTools stay off.
+  `npm run build` and `npm run dev` don't set it.
+- It isn't code-signed (no certificate yet), so Windows SmartScreen warns on first run.
+- `uiohook-napi` ships a prebuilt N-API binary; it's unpacked next to `app.asar` and never rebuilt.
+- It overwrites `out/` with the tester build. Run `npm run build` afterwards if you need a normal build there.
 
 ### macOS permissions (dev only)
 The global keyboard listener needs permission. Allow your terminal app under
@@ -44,7 +62,21 @@ The global keyboard listener needs permission. Allow your terminal app under
 
 ## How to use it
 
-The app starts in phase **none** (panel hidden). Switch phases with the dev keys or the tray menu:
+Start the app, then open League and play. The phase and both teams come from League:
+
+| Phase | Detected from | Teams from |
+|---|---|---|
+| champSelect | League client: gameflow phase `ChampSelect` | Champ select session (your team's picks and hovers, enemy locked picks) |
+| loading | Gameflow `GameStart`/`InProgress`, game clock not started yet | Gameflow session (both teams) |
+| inGame | The game's Live Client Data API reports the clock running | Confirmed once from `playerlist` |
+| postGame | Gameflow `WaitingForStats`/`PreEndOfGame`/`EndOfGame` | (panel hidden) |
+| none | Anything else, League closed, or TFT/Arena/Swarm/Brawl | (panel hidden) |
+
+All of this is read-only and stays on your computer (127.0.0.1). The code is in `src/main/league/`.
+
+**Testing without a game (dev and tester builds).** Set a phase by hand with the keys below or the tray
+menu. That switches to mock teams (you're Garen vs. Ahri, Darius, Jinx, Lee Sin, Leona). Tick
+**detect phase from League** in the tray to go back.
 
 | Keys | Phase | Panel behavior |
 |---|---|---|
@@ -54,12 +86,15 @@ The app starts in phase **none** (panel hidden). Switch phases with the dev keys
 | Ctrl+Shift+4 | inGame | Shows only while **Tab is held**. **F1** pins it open/closed |
 | Ctrl+Shift+5 | postGame | Hidden |
 
-To start in a given phase, copy `.env.example` to `.env` and set `MAIN_VITE_DEV_START_PHASE`.
+To start in a given phase with mock teams, copy `.env.example` to `.env` and set `MAIN_VITE_DEV_START_PHASE`.
 
 The panel has two tabs at the top: **Enemies** and **Your team**. Your team lists your own champion
 first, marked **You** with a gold border. Each new phase opens on the Enemies tab.
 
 Click a portrait to open its card. Click the same portrait again, or ✕, to close it.
+Effects in card text (stuns, slows, magic damage, shields, and so on) are **underlined and colored**
+like the game's own tooltips; hovering one shows a one-line explanation. Ability numbers show the
+range from first to max rank (e.g. "slows by 25–45%").
 Each card type has its own accent color: **red = enemy, blue = ally, gold = you**.
 
 | Card | Champion select | Loading screen | In game |
@@ -74,6 +109,13 @@ data itself; it's only a link.
 
 The panel **never takes focus**. Clicking it leaves your keyboard in the game (or whatever app
 was focused). It's docked to the right edge of the primary display for now.
+
+**Panel position.** By default the panel's bottom edge sits just above League's minimap at its
+largest size (League's HUD scales with screen height, so this works at any resolution). Players
+can drag the grip at the top of the panel to move it up or down; it stays on the right edge, so the
+card still never covers the middle of the screen. The position is saved in `settings.json` in the
+app's user-data folder (local only). Double-click the grip, or use **Reset panel position** in the
+tray menu, to go back to the default.
 
 Why tabs instead of stacking both teams: ten stacked portraits make the panel about 850px tall. On a
 1080p screen that covers the in-game minimap, and at 125% display scaling it doesn't fit at all.
@@ -91,9 +133,13 @@ data/champions Static champion JSON, one file per champion (<DataDragonId>.json)
 
 Key files:
 - `src/main/overlayStore.ts`: the phase and visibility rules (single source of truth)
-- `src/main/mockRoster.ts`: the mock teams (swap for real data later)
+- `src/main/league/detector.ts`: polls the League client and game, decides the phase and teams
+- `src/main/league/parse.ts`: what's read from each League response (pure, tested)
+- `src/main/mockRoster.ts`: the mock teams used when a phase is set by hand
 - `src/main/buildsUrl.ts`: the u.gg link (and slug exceptions like `MonkeyKing` → `wukong`)
 - `src/main/panelWindow.ts`: the non-focusable, always-on-top panel window
+- `src/main/macPanel.ts`: macOS only, stops clicks and drags on the panel from activating the app
+  (which would take focus from the game). Uses `koffi` to make one Objective-C call.
 - `src/main/keyboard.ts`: read-only Tab/F1 listener
 - `src/renderer/src/lib/cardSections.ts`: what each card type shows in each phase
 
@@ -117,7 +163,15 @@ Each file in `data/champions/` follows this shape (see `ChampionInfo` in `src/sh
 ```
 
 Every champion needs every field, because any champion can be an enemy, an ally, or yours.
-Run `npm run validate:data` after editing.
+Card text can mark effects as `[[key|shown text]]` (keys and hover text in `src/shared/effects.ts`).
+Tips are written as suggestions, not orders. **[data/champions/STYLE.md](data/champions/STYLE.md)**
+has the writing rules. Run `npm run validate:data` after editing: it checks the fields, the effect
+markup, and the tone.
+
+The cards were drafted from Riot's official ability text (Data Dragon) with numbers from the game
+files (CommunityDragon; see COMPLIANCE.md), and need a human review pass before release, especially after balance patches and reworks. When Riot releases a
+champion, run `npm run sync:champions` and add a card for it. Until then that champion shows as an empty slot.
+
 
 `id` must match the Data Dragon champion id, because portraits come from
 `https://ddragon.leagueoflegends.com/cdn/<latest version>/img/champion/<id>.png`.

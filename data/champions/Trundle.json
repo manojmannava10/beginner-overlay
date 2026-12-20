@@ -1,0 +1,30 @@
+{
+  "id": "Trundle",
+  "name": "Trundle",
+  "summary": "Trundle is a troll king who plays jungle or top. He bites enemies to steal their damage and steals a tank's toughness with his ultimate.",
+  "abilities": {
+    "passive": "[[heal|Heals]] for part of an enemy's max health when it dies near him.",
+    "q": "His next attack bites for [[physical|physical damage]], briefly [[slow|slowing by 75%]], and steals some of the enemy's attack damage for 5 seconds.",
+    "w": "Freezes an area for 8 seconds. Inside he gains [[movespeed|20–52% move speed]], [[attackspeed|30–110% attack speed]], and 25% more healing.",
+    "e": "Creates an ice pillar for 6 seconds that blocks movement, [[knockback|knocks away]] enemies right on top of it, and [[slow|slows by 34–50%]] nearby.",
+    "r": "Drains an enemy champion for [[magic|magic damage]] and steals [[armorshred|40% of their armor and magic resist]] over 5 seconds."
+  },
+  "tipsAgainst": [
+    "Fighting outside his ice area (W) keeps him from getting much stronger.",
+    "If you're a tank, his ultimate steals a lot of your armor and magic resist."
+  ],
+  "watchOutFor": [
+    "His pillar (E) can block your escape path."
+  ],
+  "tipsWith": [
+    "Trundle's pillar can stop enemies from escaping, which sets up kills."
+  ],
+  "howToPlay": {
+    "combo": "W, then E behind the enemy, Q, then R.",
+    "basics": [
+      "R on the tankiest enemy is usually best.",
+      "E behind enemies blocks their escape.",
+      "Fighting inside W makes you much stronger."
+    ]
+  }
+}

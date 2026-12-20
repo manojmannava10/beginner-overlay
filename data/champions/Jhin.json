@@ -1,0 +1,30 @@
+{
+  "id": "Jhin",
+  "name": "Jhin",
+  "summary": "Jhin is a marksman who plays bottom. He only has four bullets, and his fourth shot always crits for big damage.",
+  "abilities": {
+    "passive": "Fires four bullets, then reloads. The fourth always crits and hurts more on low-health enemies. Crits give him [[movespeed|move speed]].",
+    "q": "Throws a grenade that bounces between enemies for [[physical|physical damage]], hurting more after each kill.",
+    "w": "Fires a long shot for [[physical|physical damage]]. Champions recently hit by his team are [[root|rooted]] for 1.25–2.25 seconds.",
+    "e": "Places a hidden trap for 3 minutes that [[slow|slows by 35%]] and explodes after 2 seconds.",
+    "r": "Stands still and fires 4 huge shots from very far away. Each [[slow|slows by 80%]] briefly and hurts more on low-health targets; the fourth crits."
+  },
+  "tipsAgainst": [
+    "He can't attack while reloading, which is a good moment to trade.",
+    "Moving out of the cone in front of him during his ultimate avoids his shots."
+  ],
+  "watchOutFor": [
+    "His W roots you from very far if you were hit by his team recently."
+  ],
+  "tipsWith": [
+    "Damaging an enemy lets Jhin's W root them."
+  ],
+  "howToPlay": {
+    "combo": "Attack to mark, W to root, then your fourth shot.",
+    "basics": [
+      "Saving the fourth bullet for a champion makes it count.",
+      "E traps work well in bushes and paths.",
+      "R can finish enemies from very far away."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Xayah",
+  "name": "Xayah",
+  "summary": "Xayah is a marksman who plays bottom. She throws feathers on the ground, then calls them back to root enemies.",
+  "abilities": {
+    "passive": "After a spell, her next attacks hit everything in a line and leave feathers.",
+    "q": "Throws two daggers for [[physical|physical damage]], leaving two feathers.",
+    "w": "For 4 seconds she gains [[attackspeed|35–55% attack speed]], and hitting champions gives [[movespeed|30% move speed]].",
+    "e": "Calls all feathers back to her for [[physical|physical damage]]. Enemies hit by 3 or more are [[root|rooted]] for 1.25 seconds.",
+    "r": "Jumps up, [[untargetable]] for 1.5 seconds, then throws daggers that leave a line of feathers."
+  },
+  "tipsAgainst": [
+    "Standing between her and her feathers is where her root (E) catches you.",
+    "Her ultimate makes her untargetable, so waiting until she lands saves your spells."
+  ],
+  "watchOutFor": [
+    "Her E roots you if 3 feathers hit you on the way back."
+  ],
+  "tipsWith": [
+    "Xayah roots enemies with her feathers, which sets up your spells."
+  ],
+  "howToPlay": {
+    "combo": "Q, attack, then E.",
+    "basics": [
+      "Placing feathers sets up your root.",
+      "R can dodge spells.",
+      "E roots enemies between you and your feathers."
+    ]
+  }
+}

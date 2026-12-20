@@ -1,0 +1,30 @@
+{
+  "id": "Yasuo",
+  "name": "Yasuo",
+  "summary": "Yasuo is a swordsman who plays mid or top. He dashes through minions, blocks projectiles with a wind wall, and jumps on knocked-up enemies.",
+  "abilities": {
+    "passive": "Has doubled crit chance. Moving builds a [[shield]] that triggers when he takes damage from a champion.",
+    "q": "Stabs for [[physical|physical damage]]. After two hits, the next sends a tornado that [[knockup|knocks up]] for 1 second.",
+    "w": "Creates a wall of wind for 4 seconds that blocks all enemy projectiles.",
+    "e": "[[dash|Dashes]] through an enemy for [[magic|magic damage]]. Each target has its own cooldown.",
+    "r": "[[blink|Teleports]] to a [[knockup|knocked-up]] champion, keeping them in the air 1 more second. His crits then ignore much of their armor."
+  },
+  "tipsAgainst": [
+    "His wind wall (W) blocks projectiles, so waiting for it to end saves your spells.",
+    "Fighting away from minions makes it harder for him to dash around."
+  ],
+  "watchOutFor": [
+    "His ultimate works on anyone knocked up, even by his teammates."
+  ],
+  "tipsWith": [
+    "Yasuo can use your knock-ups for his ultimate."
+  ],
+  "howToPlay": {
+    "combo": "E through minions, Q, Q, Q tornado, then R.",
+    "basics": [
+      "E through minions moves you around.",
+      "W blocks enemy projectiles.",
+      "R works on any knocked-up enemy."
+    ]
+  }
+}

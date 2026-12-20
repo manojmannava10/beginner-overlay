@@ -1,7 +1,10 @@
+import { useCallback, useRef, useState } from 'react'
 import { RIOT_DISCLAIMER } from '@shared/constants'
+import type { EffectKey } from '@shared/effects'
 import type { CardKind, ChampionInfo } from '@shared/types'
 import { KIND_LABELS, type CardSection } from '../lib/cardSections'
 import { Portrait } from './Portrait'
+import { EffectHoverContext, EffectTooltip, placeTip, RichText, type EffectTip } from './RichText'
 
 interface Props {
   kind: CardKind
@@ -32,30 +35,42 @@ export function ChampionCard({
   onOpenBuilds
 }: Props): React.JSX.Element {
   const name = champion?.name ?? championId
+  const cardRef = useRef<HTMLElement>(null)
+  const [tip, setTip] = useState<EffectTip | null>(null)
+  const onEffectHover = useCallback((effect: EffectKey | null, anchor: HTMLElement | null) => {
+    setTip(effect && anchor && cardRef.current ? placeTip(effect, anchor, cardRef.current) : null)
+  }, [])
 
   return (
-    <article className={`card card--${kind}`} aria-label={`${name} info`}>
+    <article ref={cardRef} className={`card card--${kind} framed`} aria-label={`${name} info`}>
       <header className="card__header">
-        <Portrait championId={championId} name={name} ddragonVersion={ddragonVersion} size={36} />
+        <span className="card__portrait">
+          <Portrait championId={championId} name={name} ddragonVersion={ddragonVersion} size={40} />
+        </span>
         <div className="card__title">
           <span className="card__kind">{KIND_LABELS[kind]}</span>
           <h1 className="card__name">{name}</h1>
         </div>
         <button type="button" className="card__close" aria-label="Close" onClick={onClose}>
-          ✕
+          <span aria-hidden>✕</span>
         </button>
       </header>
+      <div className="rule" aria-hidden />
 
-      <div className="card__body">
-        {champion ? (
-          sections.map((section) => (
-            <Section key={section} section={section} champion={champion} onOpenBuilds={onOpenBuilds} />
-          ))
-        ) : (
-          <p className="muted">No info for this champion yet.</p>
-        )}
+      <div className="card__body" onScroll={() => setTip(null)}>
+        <EffectHoverContext.Provider value={onEffectHover}>
+          {champion ? (
+            sections.map((section) => (
+              <Section key={section} section={section} champion={champion} onOpenBuilds={onOpenBuilds} />
+            ))
+          ) : (
+            <p className="muted">No info for this champion yet.</p>
+          )}
+        </EffectHoverContext.Provider>
       </div>
+      {tip && <EffectTooltip tip={tip} />}
 
+      <div className="rule" aria-hidden />
       <footer className="disclaimer">{RIOT_DISCLAIMER}</footer>
     </article>
   )
@@ -75,20 +90,25 @@ function Section({
       return (
         <section>
           <h2>What they do</h2>
-          <p>{champion.summary}</p>
+          <p>
+            <RichText text={champion.summary} />
+          </p>
         </section>
       )
     case 'abilities':
       return (
         <section>
           <h2>Abilities</h2>
+          <p className="abilities__note">Ranges go from the ability's first rank to its max rank.</p>
           <ul className="abilities">
             {ABILITY_KEYS.map(([key, label]) => (
               <li key={key}>
                 <span className="key" aria-label={key === 'passive' ? 'Passive' : label}>
                   {label}
                 </span>
-                <span>{champion.abilities[key]}</span>
+                <span>
+                  <RichText text={champion.abilities[key]} />
+                </span>
               </li>
             ))}
           </ul>
@@ -100,7 +120,9 @@ function Section({
           <h2>Tips against them</h2>
           <ul className="tips">
             {champion.tipsAgainst.map((tip) => (
-              <li key={tip}>{tip}</li>
+              <li key={tip}>
+                <RichText text={tip} />
+              </li>
             ))}
           </ul>
         </section>
@@ -125,11 +147,13 @@ function Section({
           <h2>How to play</h2>
           <p className="combo">
             <span className="combo__label">Combo</span>
-            {champion.howToPlay.combo}
+            <RichText text={champion.howToPlay.combo} />
           </p>
           <ul className="tips">
             {champion.howToPlay.basics.map((tip) => (
-              <li key={tip}>{tip}</li>
+              <li key={tip}>
+                <RichText text={tip} />
+              </li>
             ))}
           </ul>
         </section>
@@ -165,7 +189,9 @@ function IconList({
           <span className="icon-list__icon" role="img" aria-label={iconLabel}>
             {icon}
           </span>
-          <span>{item}</span>
+          <span>
+            <RichText text={item} />
+          </span>
         </li>
       ))}
     </ul>

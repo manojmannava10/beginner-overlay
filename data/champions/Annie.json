@@ -1,0 +1,30 @@
+{
+  "id": "Annie",
+  "name": "Annie",
+  "summary": "Annie is a little girl mage with a fire bear, Tibbers. She plays mid or support and can stun a whole group at once.",
+  "abilities": {
+    "passive": "After 4 spells, her next damaging spell [[stun|stuns]] every enemy it hits.",
+    "q": "Throws a fireball at one target for [[magic|magic damage]]. If it kills, she gets the mana back and half the cooldown.",
+    "w": "Shoots fire in a cone, dealing [[magic|magic damage]].",
+    "e": "Gives herself or an ally a [[shield]] and some [[movespeed|move speed]]. Enemies who hit the shielded champion take [[magic|magic damage]].",
+    "r": "Drops Tibbers on an area for [[magic|magic damage]]. Tibbers then fights for 45 seconds, burning nearby enemies, and gets very fast and angry when Annie stuns someone."
+  },
+  "tipsAgainst": [
+    "A glowing ring around her means her next spell stuns. Keeping your distance then is safer.",
+    "Standing close together when her stun is ready lets her catch several of you."
+  ],
+  "watchOutFor": [
+    "Tibbers plus her stun can catch everyone in an area. Spreading out when her stun is ready helps."
+  ],
+  "tipsWith": [
+    "When Annie's stun is ready, she can stop a whole group. Following up right after works great."
+  ],
+  "howToPlay": {
+    "combo": "Get your stun ready, drop Tibbers (R) on the group, then W and Q.",
+    "basics": [
+      "Last-hitting minions with Q gives your mana back.",
+      "E counts toward your stun, so you can charge it without attacking.",
+      "Using Flash together with your ultimate can surprise a group from out of range."
+    ]
+  }
+}

@@ -34,8 +34,8 @@ export function startKeyboardListener(handlers: KeyboardHandlers): boolean {
     down.add(e.keycode)
 
     if (e.keycode === UiohookKey.Tab) {
-      // Alt+Tab is window switching, not the scoreboard.
-      if (!e.altKey) handlers.onTab(true)
+      // Alt+Tab (Windows) and Cmd+Tab (macOS) switch apps; that's not the scoreboard.
+      if (!e.altKey && !e.metaKey) handlers.onTab(true)
       return
     }
     if (isRepeat) return

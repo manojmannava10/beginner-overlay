@@ -1,0 +1,30 @@
+{
+  "id": "Nasus",
+  "name": "Nasus",
+  "summary": "Nasus is a dog-headed fighter who plays top. He gets stronger every time he kills something with his Q, so he becomes very scary late in the game.",
+  "abilities": {
+    "passive": "Gets extra [[lifesteal|life steal]].",
+    "q": "His next attack hits harder. Each kill with it permanently adds more damage to it.",
+    "w": "[[slow|Slows a champion by 35%]], growing to 47–95% over 5 seconds, and also lowers their [[attackspeed|attack speed]].",
+    "e": "Burns an area for [[magic|magic damage]] over 5 seconds and lowers enemies' [[armorshred|armor]] inside.",
+    "r": "Grows huge for 15 seconds, gaining [[heal|300–600 max health]] and [[resists|armor and magic resist]]. Nearby enemies take damage each second and his Q comes back twice as fast."
+  },
+  "tipsAgainst": [
+    "He's weak early, so pressuring him then keeps him from stacking Q.",
+    "Late in the game his Q hits very hard, so fighting him alone is risky."
+  ],
+  "watchOutFor": [
+    "His W slows you more and more for 5 seconds, which makes escaping hard."
+  ],
+  "tipsWith": [
+    "Nasus needs time to stack his Q. Giving him a safe lane to farm pays off later."
+  ],
+  "howToPlay": {
+    "combo": "W to slow, then Q and attack. R when a big fight starts.",
+    "basics": [
+      "Last-hitting minions with Q makes it stronger forever.",
+      "W is great for catching or escaping enemies.",
+      "Playing safely early lets you get very strong later."
+    ]
+  }
+}

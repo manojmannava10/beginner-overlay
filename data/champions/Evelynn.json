@@ -1,0 +1,30 @@
+{
+  "id": "Evelynn",
+  "name": "Evelynn",
+  "summary": "Evelynn is a demon assassin who plays jungle. After level 6 she becomes camouflaged and sneaks up on enemies.",
+  "abilities": {
+    "passive": "Out of combat she enters Demon Shade, which [[heal|heals]] her when low. After level 6 it makes her [[camouflage|camouflaged]].",
+    "q": "Fires a spike for [[magic|magic damage]]. Her next 3 hits on that target deal extra damage. She can fire more spikes.",
+    "w": "Marks a target. Hitting them [[slow|slows by 45%]]; if she waits 2.5 seconds first, they're [[charm|charmed]] for 1.25–2.25 seconds and lose [[mrshred|35–45% magic resist]].",
+    "e": "Whips an enemy for [[magic|magic damage]] and gains [[movespeed|30–50% move speed]]. From Demon Shade, she [[dash|dashes]] to them instead.",
+    "r": "Becomes [[untargetable]], slashes in a cone, then teleports backward. It deals much more [[magic|magic damage]] to enemies under 30% health."
+  },
+  "tipsAgainst": [
+    "A Control Ward or Oracle Lens can [[reveal]] her after level 6.",
+    "Staying near your team makes her ambushes much harder."
+  ],
+  "watchOutFor": [
+    "A glowing mark on you (W) means she can charm you soon."
+  ],
+  "tipsWith": [
+    "Evelynn is weak before level 6, so helping her early keeps her on track."
+  ],
+  "howToPlay": {
+    "combo": "W to mark, wait, attack to charm, then E, Q, and R.",
+    "basics": [
+      "Ganks tend to work best after level 6.",
+      "Letting W charge for 2.5 seconds gives the full charm.",
+      "R can finish a low enemy and get you out at the same time."
+    ]
+  }
+}

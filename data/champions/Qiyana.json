@@ -1,0 +1,30 @@
+{
+  "id": "Qiyana",
+  "name": "Qiyana",
+  "summary": "Qiyana is an assassin who plays mid or jungle. She takes power from grass, rocks, and water to change her spells.",
+  "abilities": {
+    "passive": "Her first attack or spell on each enemy deals extra damage.",
+    "q": "Slashes for [[physical|physical damage]]. With ice it [[root|roots]] then [[slow|slows]]; with rock it hurts more on low enemies; with grass it makes her [[invisible]] and faster.",
+    "w": "[[dash|Dashes]] to nearby grass, a wall, or the river to take that element. While she has one, she gets [[attackspeed|15–35% attack speed]].",
+    "e": "[[dash|Dashes]] through an enemy for [[physical|physical damage]].",
+    "r": "Sends a shockwave that [[knockback|knocks enemies back]], then explodes along any wall it hits, [[stun|stunning]] enemies there for 0.5–1 seconds."
+  },
+  "tipsAgainst": [
+    "Fighting her away from walls and the river makes her ultimate much weaker.",
+    "She's much easier to fight after her dash (E) is used."
+  ],
+  "watchOutFor": [
+    "Her ultimate stuns enemies near walls, grass, or water."
+  ],
+  "tipsWith": [
+    "Qiyana's ultimate can stun several enemies. Following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "W to take an element, E in, Q, then R near walls.",
+    "basics": [
+      "Picking the right element changes what Q does.",
+      "R next to walls stuns enemies.",
+      "E is your way into fights."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Velkoz",
+  "name": "Vel'Koz",
+  "summary": "Vel'Koz is a void creature mage who plays mid or support. He splits bolts, knocks enemies up, and fires a huge laser.",
+  "abilities": {
+    "passive": "Hitting an enemy with 3 spells deals extra [[true|true damage]].",
+    "q": "Fires a bolt for [[magic|magic damage]] that [[slow|slows by 70%]]. It splits sideways at the end or when used again.",
+    "w": "Opens a rift in a line for [[magic|magic damage]], which then erupts again.",
+    "e": "After a short delay, an area explodes, [[knockup|knocking up]] enemies for 0.75 seconds.",
+    "r": "Channels a laser for 2.5 seconds that follows his cursor, dealing [[magic|magic damage]] and [[slow|slowing]]. It deals [[true|true damage]] to enemies recently hit by his passive."
+  },
+  "tipsAgainst": [
+    "His laser (R) stops if he's stunned or knocked up.",
+    "His bolt (Q) splits sideways, so moving out of its path helps."
+  ],
+  "watchOutFor": [
+    "His laser does big damage if you stay in it."
+  ],
+  "tipsWith": [
+    "Vel'Koz's knock-up (E) holds enemies in place for your spells."
+  ],
+  "howToPlay": {
+    "combo": "E to knock up, W, Q, then R.",
+    "basics": [
+      "Q splits can hit enemies behind minions.",
+      "Three spells on one enemy trigger your passive.",
+      "R is strongest when enemies can't escape."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Sivir",
+  "name": "Sivir",
+  "summary": "Sivir is a marksman who plays bottom. Her attacks bounce between enemies, she can block one spell, and her ultimate makes her whole team faster.",
+  "abilities": {
+    "passive": "Gets a burst of [[movespeed|move speed]] when she attacks a champion.",
+    "q": "Throws a blade out and back, dealing [[physical|physical damage]] to everything it passes.",
+    "w": "For 4 seconds she gains [[attackspeed|20–40% attack speed]] and her attacks bounce between up to 8 enemies.",
+    "e": "A [[spellshield|spell shield]] for 1.5 seconds blocks the next enemy spell and [[heal|heals]] her.",
+    "r": "Gives her and nearby allies [[movespeed|20–30% move speed]] for 8–12 seconds."
+  },
+  "tipsAgainst": [
+    "Her spell shield (E) blocks one spell, so using a small spell first can bait it out.",
+    "She's easier to catch after her shield is used."
+  ],
+  "watchOutFor": [
+    "Her spell shield can block your key stun."
+  ],
+  "tipsWith": [
+    "Sivir's ultimate makes your team faster for chasing or escaping together."
+  ],
+  "howToPlay": {
+    "combo": "Q, then W and attack.",
+    "basics": [
+      "E can block the enemy's most important spell.",
+      "R helps your whole team move together.",
+      "W clears minion waves quickly."
+    ]
+  }
+}

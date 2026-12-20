@@ -1,0 +1,30 @@
+{
+  "id": "Riven",
+  "name": "Riven",
+  "summary": "Riven is a swordswoman who plays top. She dashes three times, stuns, and does big damage with fast combos.",
+  "abilities": {
+    "passive": "Her spells charge her blade, and her next attacks use the charges for extra damage.",
+    "q": "[[dash|Dashes]] and slashes for [[physical|physical damage]], up to three times. The third [[knockup|knocks up]] for 0.75 seconds.",
+    "w": "Bursts energy around her, [[stun|stunning]] nearby enemies for 0.75 seconds.",
+    "e": "[[dash|Dashes]] a short way and gets a [[shield]] for 1.5 seconds.",
+    "r": "Her sword grows for 15 seconds, giving more damage and range. Using it again fires a wave that hurts more the lower the enemy's health."
+  },
+  "tipsAgainst": [
+    "She's easier to fight after her dashes (Q, E) are used.",
+    "Her ultimate wave hurts more at low health, so backing off early helps."
+  ],
+  "watchOutFor": [
+    "Her third Q knocks you up, and a stun (W) often follows."
+  ],
+  "tipsWith": [
+    "Riven dives into fights, and following her in keeps enemies busy."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, W, Q, Q, then R.",
+    "basics": [
+      "Attacking between Qs uses your passive charges.",
+      "E shields you from incoming damage.",
+      "R wave finishes low enemies."
+    ]
+  }
+}

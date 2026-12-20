@@ -1,0 +1,30 @@
+{
+  "id": "Vayne",
+  "name": "Vayne",
+  "summary": "Vayne is a night hunter marksman who plays bottom or top. She tumbles around and deals true damage every third hit.",
+  "abilities": {
+    "passive": "Gains [[movespeed|move speed]] when moving toward enemy champions.",
+    "q": "Tumbles a short distance. Her next attack hits harder.",
+    "w": "Every third hit on an enemy deals extra [[true|true damage]] based on 4–10% of their max health.",
+    "e": "Fires a bolt that [[knockback|knocks the enemy back]]. If they hit a wall, they're [[stun|stunned]] for 1.5 seconds.",
+    "r": "For 8–12 seconds, she hits harder and her tumble makes her [[invisible]] for 1 second."
+  },
+  "tipsAgainst": [
+    "Staying away from walls keeps her E from stunning you.",
+    "She's weak early and very strong later, so early fights work better."
+  ],
+  "watchOutFor": [
+    "Her E knocks you back, and near a wall it stuns you."
+  ],
+  "tipsWith": [
+    "Vayne does huge damage late, so protecting her in fights pays off."
+  ],
+  "howToPlay": {
+    "combo": "Q, attack, E to stun into a wall, then attack again.",
+    "basics": [
+      "Tumbling often helps you dodge and reposition.",
+      "Three hits on the same target trigger your true damage.",
+      "E near walls stuns."
+    ]
+  }
+}

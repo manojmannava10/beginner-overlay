@@ -1,0 +1,31 @@
+{
+  "id": "Aatrox",
+  "name": "Aatrox",
+  "summary": "Aatrox is a fighter with a huge sword, usually played in the top lane. He swings in big areas and heals a lot while fighting, so long fights tend to favor him.",
+  "abilities": {
+    "passive": "Every so often his next attack deals extra [[magic|magic damage]] based on the target's max health and [[heal|heals]] him.",
+    "q": "Slams his sword three times in a row, each in a different shape, dealing [[physical|physical damage]]. Enemies hit by the outer edge take more damage and are briefly [[knockup|knocked up]].",
+    "w": "Fires a chain that [[slow|slows]] the first enemy hit for 1.5 seconds. Champions who don't leave the area within 1.5 seconds are [[pull|pulled]] back to the middle and hit again.",
+    "e": "[[dash|Dashes]] a short way. He also [[lifesteal|heals for 16%]] of the damage he deals to champions.",
+    "r": "Turns into his demon form: gains up to [[movespeed|60–100% move speed]], 20–40% more attack damage, and [[heal|50–100% more healing]]. Takedowns make it last longer."
+  },
+  "tipsAgainst": [
+    "The outer edge of each sword swing (Q) hurts the most, so stepping inside or fully outside the swing takes less damage.",
+    "Walking out of his chain's area (W) before it snaps keeps you from being pulled back.",
+    "Items that reduce healing make his long fights much weaker."
+  ],
+  "watchOutFor": [
+    "During his ultimate he heals far more and gets faster. Waiting it out before fighting is often safer."
+  ],
+  "tipsWith": [
+    "Aatrox's chain (W) slows enemies and can pull them back, which gives your team time to follow up."
+  ],
+  "howToPlay": {
+    "combo": "W to chain them, then Q three times, using E to move so each sword edge lands on them.",
+    "basics": [
+      "Landing the edge of each Q swing is where most of your damage comes from.",
+      "E can reposition you between Q swings when enemies walk away.",
+      "Your ultimate is strongest in big fights, where its extra healing keeps you alive."
+    ]
+  }
+}

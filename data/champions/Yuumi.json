@@ -1,0 +1,30 @@
+{
+  "id": "Yuumi",
+  "name": "Yuumi",
+  "summary": "Yuumi is a magic cat support who rides on her allies. She heals and shields them and fires steerable missiles.",
+  "abilities": {
+    "passive": "Every so often, hitting a champion [[heal|heals]] her and the next ally she attaches to. She bonds most with one ally, her best friend.",
+    "q": "Fires a missile for [[magic|magic damage]] that [[slow|slows]]. While attached she can steer it; a steered hit slows by 50–65%.",
+    "w": "Jumps onto an ally and rides them, [[untargetable]] (except by towers).",
+    "e": "Gives a [[shield]], [[attackspeed|25–35% attack speed]], and [[movespeed|move speed]] to her ally (or herself).",
+    "r": "Channels 5 waves over 3.5 seconds that hurt and [[slow|slow]] enemies and [[heal]] allies."
+  },
+  "tipsAgainst": [
+    "She's easy to hit when she's not riding an ally.",
+    "Focusing the ally she's riding takes her out of the fight too."
+  ],
+  "watchOutFor": [
+    "Her ultimate heals her team and slows yours over several waves."
+  ],
+  "tipsWith": [
+    "Yuumi rides on you, so fighting aggressively while she shields and heals you works well."
+  ],
+  "howToPlay": {
+    "combo": "W on an ally, Q steered into an enemy, then E.",
+    "basics": [
+      "Staying attached keeps you safe.",
+      "E keeps your ally alive in trades.",
+      "R is strongest when your ally is fighting."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Singed",
+  "name": "Singed",
+  "summary": "Singed is a mad chemist who plays top. He runs around leaving a poison trail and flings enemies over his shoulder.",
+  "abilities": {
+    "passive": "Gets a burst of [[movespeed|move speed]] when he runs past champions.",
+    "q": "While on, leaves a poison trail that deals [[magic|magic damage]] each second.",
+    "w": "Throws glue for 3 seconds that [[slow|slows by 50–70%]] and [[ground|grounds]] enemies so they can't dash.",
+    "e": "Flings an enemy over his shoulder for [[magic|magic damage]] based on their max health. If they land in his glue, they're [[root|rooted]] for 1–2 seconds.",
+    "r": "Drinks a potion for 25 seconds that boosts all his stats. His poison also applies [[grievous|40% healing reduction]]."
+  },
+  "tipsAgainst": [
+    "Chasing him usually means walking through his poison.",
+    "Staying out of his glue keeps your dash available."
+  ],
+  "watchOutFor": [
+    "His fling throws you behind him, sometimes into his team or tower."
+  ],
+  "tipsWith": [
+    "Singed can fling enemies toward your team."
+  ],
+  "howToPlay": {
+    "combo": "W to glue, E to fling them into it, then run with Q on.",
+    "basics": [
+      "Running with Q on poisons anyone who chases you.",
+      "Flinging enemies under your tower works well.",
+      "Keeping moving is key."
+    ]
+  }
+}

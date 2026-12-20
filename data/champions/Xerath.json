@@ -1,0 +1,30 @@
+{
+  "id": "Xerath",
+  "name": "Xerath",
+  "summary": "Xerath is an ancient mage who plays mid or support. He fires powerful spells from very far away.",
+  "abilities": {
+    "passive": "His attacks restore mana every so often.",
+    "q": "Charges a long beam that deals [[magic|magic damage]]. The longer he charges, the farther it goes.",
+    "w": "Blasts an area for [[magic|magic damage]] and [[slow|slows by 25%]]. The center hurts more and slows by 60–80%.",
+    "e": "Fires an orb that [[stun|stuns]] the first enemy for up to 2.25 seconds (longer from farther away).",
+    "r": "Stands still for 10 seconds and fires 4–6 artillery shots from very far away."
+  },
+  "tipsAgainst": [
+    "Moving sideways dodges most of his spells.",
+    "He's slow and has no dash, so reaching him often wins the fight."
+  ],
+  "watchOutFor": [
+    "His ultimate hits from very far away. Moving unpredictably helps."
+  ],
+  "tipsWith": [
+    "Xerath pokes enemies down before fights, so fighting after he hurts them works well."
+  ],
+  "howToPlay": {
+    "combo": "E to stun, W, then Q.",
+    "basics": [
+      "Poking from far away is your strength.",
+      "E stuns divers.",
+      "R finishes low enemies from far away."
+    ]
+  }
+}

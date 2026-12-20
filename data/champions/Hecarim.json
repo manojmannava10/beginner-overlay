@@ -1,0 +1,30 @@
+{
+  "id": "Hecarim",
+  "name": "Hecarim",
+  "summary": "Hecarim is a ghost centaur who plays jungle. He runs very fast, crashes into enemies, and scares them with his ultimate charge.",
+  "abilities": {
+    "passive": "Gains attack damage based on his bonus [[movespeed|move speed]].",
+    "q": "Cleaves nearby enemies for [[physical|physical damage]]. Each hit makes the next one stronger and sooner.",
+    "w": "Deals [[magic|magic damage]] around him for 4 seconds, gains [[resists|armor and magic resist]], and [[heal|heals]] from the damage nearby enemies take.",
+    "e": "Gains [[movespeed|25–65% move speed]] over 4 seconds. His next attack [[knockback|knocks the enemy back]], farther the longer he ran.",
+    "r": "Charges forward with ghost riders for [[magic|magic damage]], then [[fear|scares]] enemies where he lands for 0.75–1.5 seconds."
+  },
+  "tipsAgainst": [
+    "Slows hurt him a lot, since his damage comes from being fast.",
+    "Wards in the jungle let you see him coming."
+  ],
+  "watchOutFor": [
+    "His charge (E) knocks you back toward his team, so it helps to step out of his path."
+  ],
+  "tipsWith": [
+    "Hecarim's ultimate scares enemies, which is a great time to fight."
+  ],
+  "howToPlay": {
+    "combo": "E to charge, R to scare, then Q a few times.",
+    "basics": [
+      "Using Q often builds its stacks.",
+      "E is how you run into enemies.",
+      "R is great for starting fights."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Renata",
+  "name": "Renata Glasc",
+  "summary": "Renata Glasc is a chem-baron support. She saves allies from death and makes enemies attack each other with her ultimate.",
+  "abilities": {
+    "passive": "Her attacks mark enemies. Her allies deal extra damage when they hit marked enemies.",
+    "q": "Fires a hand that [[root|roots]] the first enemy for 1 second. Using it again throws them, [[stun|stunning]] any champion they land on for 0.5 seconds.",
+    "w": "Gives an ally [[attackspeed|attack speed]] and [[movespeed|move speed]]. If they would die, they [[revive|come back to full health]] that drains away unless they get a takedown.",
+    "e": "Fires two missiles that deal [[magic|magic damage]] and [[slow|slow enemies by 30%]] for 2 seconds, and give allies hit a [[shield]].",
+    "r": "Sends a wave that makes enemies [[berserk]] for 1.25–2.25 seconds, attacking the nearest unit (usually their own allies)."
+  },
+  "tipsAgainst": [
+    "Her ultimate is slow and wide, so moving out of its path keeps your team from hitting each other.",
+    "Minions in front of you block her hand (Q)."
+  ],
+  "watchOutFor": [
+    "Her ultimate makes you attack your own allies for a moment."
+  ],
+  "tipsWith": [
+    "Renata's W can save you from death. Getting a takedown while it's draining keeps you alive."
+  ],
+  "howToPlay": {
+    "combo": "Q to root, R into the group, then E.",
+    "basics": [
+      "W can turn a lost fight around for an ally.",
+      "R works best on enemies standing close together.",
+      "Q can throw an enemy into their teammates."
+    ]
+  }
+}

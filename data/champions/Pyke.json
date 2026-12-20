@@ -1,0 +1,30 @@
+{
+  "id": "Pyke",
+  "name": "Pyke",
+  "summary": "Pyke is a ghost assassin who plays support. He hooks enemies and executes low-health enemies with his ultimate.",
+  "abilities": {
+    "passive": "While unseen, he [[heal|heals]] back recent damage from champions. He can't gain extra max health; he gets attack damage instead.",
+    "q": "Tap to stab, or hold to throw his harpoon and [[pull]] the first enemy. Either way, they're [[slow|slowed by 90%]] for 1 second.",
+    "w": "Becomes [[camouflage|camouflaged]] and gains [[movespeed|45% move speed]] that fades over 5 seconds.",
+    "e": "[[dash|Dashes]], leaving a phantom that returns to him and [[stun|stuns]] champions it passes for 1.25 seconds.",
+    "r": "Strikes in an X, [[execute|executing]] champions below a health threshold and teleporting to them. He can use it again after a kill, and gives the assisting ally extra gold."
+  },
+  "tipsAgainst": [
+    "Standing behind minions blocks his harpoon.",
+    "His ultimate executes at low health, so backing off before you get that low keeps you safe."
+  ],
+  "watchOutFor": [
+    "When you're low, his ultimate can kill you instantly. An X on the ground means he's using it."
+  ],
+  "tipsWith": [
+    "Pyke's ultimate shares gold with an assisting ally, so helping him get kills pays off."
+  ],
+  "howToPlay": {
+    "combo": "Q (hold) to hook, E to stun, then R on low enemies.",
+    "basics": [
+      "Holding Q pulls; tapping it stabs.",
+      "R on low-health enemies chains into more resets.",
+      "W helps you roam unseen."
+    ]
+  }
+}

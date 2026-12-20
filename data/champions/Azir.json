@@ -1,0 +1,30 @@
+{
+  "id": "Azir",
+  "name": "Azir",
+  "summary": "Azir is an emperor mage who plays mid lane. He calls sand soldiers that attack for him and can push enemies back with a wall of soldiers.",
+  "abilities": {
+    "passive": "Can build a Sun Disc on a destroyed tower spot that fights for his team.",
+    "q": "Sends all his soldiers to a spot, dealing [[magic|magic damage]] and [[slow|slowing]] enemies they pass through for 1 second.",
+    "w": "Summons a sand soldier for 10 seconds. When he attacks near a soldier, the soldier stabs instead, dealing [[magic|magic damage]] in a line.",
+    "e": "Gets a [[shield]] for 1.5 seconds and [[dash|dashes]] to a soldier. If he hits a champion on the way, he stops.",
+    "r": "Summons a wall of soldiers that charges forward, [[knockback|knocking enemies back]] and dealing [[magic|magic damage]]. The wall blocks enemies for 5 seconds."
+  },
+  "tipsAgainst": [
+    "His soldiers deal his damage, so staying out of their reach keeps you safer.",
+    "He's easiest to catch when his soldiers are far away."
+  ],
+  "watchOutFor": [
+    "Azir can dash behind you and push you toward his team with his soldier wall."
+  ],
+  "tipsWith": [
+    "Azir's soldier wall (R) can push enemies right into your team."
+  ],
+  "howToPlay": {
+    "combo": "W to place a soldier, then attack near it. Q to slow, E to dash in.",
+    "basics": [
+      "Keeping soldiers between you and enemies lets them fight for you.",
+      "Your soldiers have long reach, so you can stay safe behind them.",
+      "W, then E, then Q together can move you a long way."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Shaco",
+  "name": "Shaco",
+  "summary": "Shaco is a demon jester who plays jungle or support. He uses invisibility, boxes, and clones to trick enemies.",
+  "abilities": {
+    "passive": "Attacks from behind deal extra damage.",
+    "q": "[[blink|Teleports]] and turns [[invisible]] for 2.5–3.5 seconds. His next attack hits harder, and crits from behind.",
+    "w": "Places a box that hides after 2 seconds. When enemies come near, it [[fear|scares]] champions for 0.5–1.5 seconds and shoots them.",
+    "e": "His attacks [[slow]]. When used, throws a dagger for [[magic|magic damage]], much more to enemies under 30% health.",
+    "r": "Makes a clone that lasts 18 seconds. It explodes when it dies, spawning small boxes that [[fear|scare]] for 1 second."
+  },
+  "tipsAgainst": [
+    "His boxes hide in bushes and jungle paths, and a Control Ward or Oracle Lens can find them.",
+    "His clone takes more damage and explodes when it dies, so looking for the real one saves your spells."
+  ],
+  "watchOutFor": [
+    "When he vanishes with Q, he's often about to hit you from behind."
+  ],
+  "tipsWith": [
+    "Shaco tricks enemies. Fights near his hidden boxes go better for your team."
+  ],
+  "howToPlay": {
+    "combo": "Q in, attack from behind, then E.",
+    "basics": [
+      "Boxes placed early can scare enemies later.",
+      "R can confuse enemies about which one is you.",
+      "Hitting from behind deals extra damage."
+    ]
+  }
+}

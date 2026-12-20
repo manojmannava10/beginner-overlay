@@ -21,5 +21,13 @@ export const LAYOUT = {
    * The card may never reach further left than this fraction of the screen width,
    * so it never covers the middle of the screen.
    */
-  cardMaxReach: 0.6
+  cardMaxReach: 0.6,
+  /**
+   * Where League's minimap starts at its LARGEST size, as a fraction of the screen height
+   * (League's HUD scales with screen height; measured at 1080p: top edge at ~657px).
+   * The panel's default position ends just above it.
+   */
+  minimapMaxTop: 0.6,
+  /** Space between the panel's bottom and the largest minimap. */
+  minimapGap: 8
 } as const

@@ -16,7 +16,11 @@ const api: OverlayApi = {
   },
   toggleCard: (card) => ipcRenderer.send(IPC.toggleCard, card),
   closeCard: () => ipcRenderer.send(IPC.closeCard),
-  openBuilds: () => ipcRenderer.send(IPC.openBuilds)
+  openBuilds: () => ipcRenderer.send(IPC.openBuilds),
+  startPanelDrag: () => ipcRenderer.send(IPC.panelDragStart),
+  dragPanel: (deltaY) => ipcRenderer.send(IPC.panelDragMove, deltaY),
+  endPanelDrag: () => ipcRenderer.send(IPC.panelDragEnd),
+  resetPanelPosition: () => ipcRenderer.send(IPC.panelResetPosition)
 }
 
 contextBridge.exposeInMainWorld('overlay', api)

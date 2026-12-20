@@ -1,0 +1,30 @@
+{
+  "id": "Quinn",
+  "name": "Quinn",
+  "summary": "Quinn is a ranger with an eagle named Valor. She plays top, blinds enemies, and flies around the map quickly with her ultimate.",
+  "abilities": {
+    "passive": "Valor marks enemies every so often. Her first attack on a marked enemy deals extra [[physical|physical damage]].",
+    "q": "Valor dives at the first enemy, dealing [[physical|physical damage]] and [[nearsight|cutting their vision]] for 1.75 seconds.",
+    "w": "Attacking a marked target gives [[attackspeed|28–80% attack speed]] and [[movespeed|20–40% move speed]]. When used, Valor [[reveal|reveals]] the area.",
+    "e": "[[dash|Leaps]] to an enemy, marks them, then vaults back, slightly [[knockback|knocking them back]] and [[slow|slowing by 50%]].",
+    "r": "After 2 seconds, Valor carries her at [[movespeed|70–130% move speed]]. Attacking ends it with a burst of damage."
+  },
+  "tipsAgainst": [
+    "She's fragile, so reaching her after her vault (E) works well.",
+    "Her ultimate lets her roam fast, so warning your team when she leaves lane helps."
+  ],
+  "watchOutFor": [
+    "Her ultimate takes her to other lanes very quickly."
+  ],
+  "tipsWith": [
+    "Quinn roams fast. Being ready when she arrives helps you win the fight."
+  ],
+  "howToPlay": {
+    "combo": "Q to blind, attack the mark, E to vault, then attack again.",
+    "basics": [
+      "Attacking marked enemies is where your damage comes from.",
+      "E pushes away enemies who come close.",
+      "R lets you roam to other lanes."
+    ]
+  }
+}

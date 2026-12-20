@@ -3,31 +3,30 @@
   "name": "Lux",
   "summary": "Lux is a mage who stays far away and fires beams of light. She can hold enemies in place, shield her friends, and hit with a huge laser from very far away.",
   "abilities": {
-    "passive": "Her spells mark enemies with light. Her next attack on a marked enemy deals extra damage.",
-    "q": "Throws a ball of light in a line. The first two enemies hit can't move for a moment.",
-    "w": "Throws her wand out and back. It shields her and every ally it passes through.",
-    "e": "Throws a zone of light that slows enemies inside it. She can use it again to make it explode.",
-    "r": "After a short wind-up, fires a giant laser in a long straight line."
+    "passive": "Her spells mark enemies with light. Her next attack on a marked enemy deals extra [[magic|magic damage]].",
+    "q": "Throws a ball of light that [[root|roots]] the first two enemies for 2 seconds and deals [[magic|magic damage]].",
+    "w": "Throws her wand out and back. It gives a [[shield]] to her and every ally it passes, both ways.",
+    "e": "Throws a zone that [[slow|slows by 25–45%]] and [[reveal|reveals]] the area. After 5 seconds, or when used again, it explodes for [[magic|magic damage]].",
+    "r": "After a short delay, fires a long laser that deals [[magic|magic damage]] to everything in a line."
   },
   "tipsAgainst": [
-    "Her root (Q) is a slow ball in a line. Move sideways and stand behind minions.",
-    "She has no dash. If you reach her, she's easy to take down.",
-    "Walk out of her glowing light zone (E) before it explodes."
+    "Standing behind your minions blocks her root (Q).",
+    "Her laser (R) has a short delay and a visible line, so moving sideways dodges it.",
+    "She's fragile, so reaching her up close often wins the fight."
   ],
   "watchOutFor": [
-    "If her ball (Q) holds you in place, her laser (R) often comes right after.",
-    "Her laser (R) reaches very far, even from off your screen."
+    "If her ball of light roots you, her laser often follows."
   ],
   "tipsWith": [
-    "When Lux roots an enemy with Q, attack them. They can't move.",
-    "Stay in the path of her wand (W) when she throws it. It shields you too."
+    "Lux's root (Q) holds enemies still. Attacking them right then works well.",
+    "Her wand (W) shields you, so staying in its path helps."
   ],
   "howToPlay": {
-    "combo": "Q to root them, E on top of them, then R while they can't move.",
+    "combo": "Q to root, E on top of them, then R while they can't move.",
     "basics": [
-      "Stay far back. You're fragile if enemies reach you.",
-      "After a spell hits, attack once to use your passive's extra damage.",
-      "Use W to protect yourself and your allies when enemies jump in."
+      "Staying far behind your team keeps you safe.",
+      "Landing Q first makes your laser much easier to hit.",
+      "R can finish low enemies from far away."
     ]
   }
 }

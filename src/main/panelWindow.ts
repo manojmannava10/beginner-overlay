@@ -3,9 +3,11 @@ import { BrowserWindow, screen, type Rectangle } from 'electron'
 import { APP_NAME, LAYOUT } from '@shared/constants'
 import { IPC } from '@shared/types'
 import type { OverlayStore } from './overlayStore'
+import { preventAppActivation } from './macPanel'
+import { panelBounds, topRatioForY } from './panelLayout'
 
 /**
- * Window bounds for the panel, docked to the right edge of the primary display.
+ * Window bounds for the panel on the primary display (see panelLayout.ts for the rules).
  *
  * The window is exactly as big as what it draws: just the panel when no card is
  * open, panel + card when one is. So the transparent window never catches clicks
@@ -13,25 +15,18 @@ import type { OverlayStore } from './overlayStore'
  *
  * TODO: dock to the League client / game window instead of the primary display.
  */
-export function computePanelBounds(cardOpen: boolean): Rectangle {
-  const area = screen.getPrimaryDisplay().workArea
-  const right = area.x + area.width - LAYOUT.edgeMargin
-  const height = Math.min(LAYOUT.height, area.height - 2 * LAYOUT.edgeMargin)
-  const y = area.y + Math.round((area.height - height) / 2)
+export function computePanelBounds(cardOpen: boolean, topRatio: number | null): Rectangle {
+  return panelBounds(screen.getPrimaryDisplay(), LAYOUT, { cardOpen, topRatio })
+}
 
-  let width: number = LAYOUT.panelWidth
-  if (cardOpen) {
-    // The card opens toward the center, but never past `cardMaxReach` of the screen.
-    const leftLimit = area.x + Math.round(area.width * LAYOUT.cardMaxReach)
-    const room = right - LAYOUT.panelWidth - leftLimit
-    width += Math.max(0, Math.min(LAYOUT.cardWidth, room))
-  }
-  return { x: right - width, y, width, height }
+/** The stored position for a dragged panel whose top edge is at screen `y`. */
+export function panelTopRatioForY(y: number): number {
+  return topRatioForY(screen.getPrimaryDisplay(), LAYOUT, y)
 }
 
 export function createPanelWindow(isDev: boolean): BrowserWindow {
   const win = new BrowserWindow({
-    ...computePanelBounds(false),
+    ...computePanelBounds(false, null),
     title: APP_NAME,
     show: false,
     transparent: true,
@@ -47,6 +42,10 @@ export function createPanelWindow(isDev: boolean): BrowserWindow {
     alwaysOnTop: true,
     // Never take focus from the game. Clicking the panel must not steal keyboard input.
     focusable: false,
+    // macOS: focusable:false alone isn't enough. Clicking any window activates its app, which
+    // pulls the player out of a full-screen/borderless game. A 'panel' window is a
+    // non-activating NSPanel: clicks don't activate our app, and it floats over full-screen apps.
+    ...(process.platform === 'darwin' ? { type: 'panel' } : {}),
     // macOS: let the first click on the (never-focused) window register as a click.
     acceptFirstMouse: true,
     webPreferences: {
@@ -61,6 +60,8 @@ export function createPanelWindow(isDev: boolean): BrowserWindow {
   win.setAlwaysOnTop(true, 'screen-saver')
   if (process.platform === 'darwin') {
     win.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true })
+    // type: 'panel' alone still lets a click or drag activate our app (and hide the game).
+    if (!preventAppActivation(win)) console.warn('[panel] Clicking the panel may take focus from the game.')
   }
 
   // The panel never navigates or opens other windows.
@@ -81,19 +82,24 @@ function sameBounds(a: Rectangle, b: Rectangle): boolean {
   return a.x === b.x && a.y === b.y && a.width === b.width && a.height === b.height
 }
 
-/** Push the store's state into the window: content, size, and visibility. */
-export function syncPanelWindow(win: BrowserWindow, store: OverlayStore): void {
+/** Size and place the window for the current state (cheap; called on every drag move). */
+export function placePanelWindow(win: BrowserWindow, store: OverlayStore, topRatio: number | null): void {
   if (win.isDestroyed()) return
-  const state = store.snapshot
-  win.webContents.send(IPC.state, state)
+  const target = computePanelBounds(store.snapshot.selected !== null, topRatio)
+  if (!sameBounds(win.getBounds(), target)) win.setBounds(target)
+}
+
+/** Push the store's state into the window: content, size, position, and visibility. */
+export function syncPanelWindow(win: BrowserWindow, store: OverlayStore, topRatio: number | null): void {
+  if (win.isDestroyed()) return
+  win.webContents.send(IPC.state, store.snapshot)
 
   if (!store.visible) {
     if (win.isVisible()) win.hide()
     return
   }
 
-  const target = computePanelBounds(state.selected !== null)
-  if (!sameBounds(win.getBounds(), target)) win.setBounds(target)
+  placePanelWindow(win, store, topRatio)
 
   if (!win.isVisible()) {
     // Re-assert the level each time: some games/fullscreen switches can knock it down.

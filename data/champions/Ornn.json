@@ -1,0 +1,30 @@
+{
+  "id": "Ornn",
+  "name": "Ornn",
+  "summary": "Ornn is a blacksmith god who plays top. He's very tough, can buy items anywhere, and upgrades his team's items later.",
+  "abilities": {
+    "passive": "Gets extra armor and magic resist from all sources. He can buy items anywhere and later upgrades his allies' items.",
+    "q": "Makes a crack in the ground that [[slow|slows by 40%]] for 2 seconds and raises a pillar at the end.",
+    "w": "Breathes fire while [[unstoppable]], dealing [[magic|magic damage]] based on enemies' max health and making them brittle. His attacks [[knockback|knock back]] brittle enemies.",
+    "e": "Charges forward. If he hits a wall or pillar, it [[knockup|knocks up]] nearby enemies for 1.25 seconds.",
+    "r": "Calls a lava ram that charges at him, dealing [[magic|magic damage]] and [[slow|slowing by 40–60%]]. Headbutting it sends it back to [[knockup|knock up]] champions."
+  },
+  "tipsAgainst": [
+    "Staying away from walls and his pillars makes his charge (E) much weaker.",
+    "His ram (R) is big but slow, so moving sideways can dodge it."
+  ],
+  "watchOutFor": [
+    "Brittle enemies take extra damage from crowd control, so his knock-ups hurt more after W."
+  ],
+  "tipsWith": [
+    "Ornn upgrades your items for free later in the game."
+  ],
+  "howToPlay": {
+    "combo": "Q, then E into the pillar, then W, and R.",
+    "basics": [
+      "You can buy items without going back to base.",
+      "E into terrain knocks up everyone nearby.",
+      "R twice (the second as a headbutt) sends the ram back."
+    ]
+  }
+}

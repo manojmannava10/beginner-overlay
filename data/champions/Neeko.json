@@ -1,0 +1,30 @@
+{
+  "id": "Neeko",
+  "name": "Neeko",
+  "summary": "Neeko is a shapeshifter who plays mid or support. She can disguise herself as an ally and jump into fights to stun everyone.",
+  "abilities": {
+    "passive": "Can disguise herself as an ally champion or other units. Crowd control, damaging spells, or enough damage breaks it.",
+    "q": "Throws a seed that blooms for [[magic|magic damage]]. It blooms again if it hits a champion or kills.",
+    "w": "Every 3rd attack deals extra damage and gives [[movespeed|move speed]]. When used, she turns [[invisible]] briefly and sends out a clone.",
+    "e": "Throws a tangle that [[root|roots]] for 0.9–1.7 seconds. After hitting an enemy it grows and roots for 2–3 seconds.",
+    "r": "After a delay she leaps up, [[knockup|knocking up]] nearby enemies, then crashes down for [[magic|magic damage]] and [[stun|stuns]] them for 0.75 seconds."
+  },
+  "tipsAgainst": [
+    "An ally acting strangely might be Neeko in disguise.",
+    "When she leaps with her ultimate, moving away quickly avoids the stun."
+  ],
+  "watchOutFor": [
+    "Her ultimate stuns everyone close to her."
+  ],
+  "tipsWith": [
+    "Neeko's ultimate stuns groups. Following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "E to root, Q, then R.",
+    "basics": [
+      "Disguising as an ally can surprise enemies.",
+      "R is strongest on groups.",
+      "E through a first enemy roots the second for longer."
+    ]
+  }
+}

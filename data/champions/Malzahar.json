@@ -1,0 +1,30 @@
+{
+  "id": "Malzahar",
+  "name": "Malzahar",
+  "summary": "Malzahar is a void prophet who plays mid. He summons void creatures and can hold one enemy in place with his ultimate.",
+  "abilities": {
+    "passive": "When he hasn't taken damage for a while, he takes [[damagereduction|much less damage]] and ignores crowd control.",
+    "q": "Opens two portals that fire inward, dealing [[magic|magic damage]] and [[silence|silencing]] for 1–2 seconds.",
+    "w": "Summons voidlings that attack enemies for [[magic|magic damage]]. His other spells add more voidlings.",
+    "e": "Deals [[magic|magic damage]] over 4 seconds. If the target dies, it spreads to the nearest enemy.",
+    "r": "[[suppress|Suppresses]] an enemy champion for 2.5 seconds, dealing [[magic|magic damage]], and leaves a damaging zone around them."
+  },
+  "tipsAgainst": [
+    "Hitting him first breaks his passive, which makes his combo less safe for him.",
+    "Staying near teammates when his ultimate is ready means someone can help when you're held."
+  ],
+  "watchOutFor": [
+    "His ultimate holds you in place for 2.5 seconds."
+  ],
+  "tipsWith": [
+    "Malzahar's ultimate holds an enemy still. Jumping on them right then works well."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, W, then R.",
+    "basics": [
+      "E plus W clears minion waves quickly.",
+      "R works best on the enemy you most need to stop.",
+      "Keeping your passive up makes you safe in lane."
+    ]
+  }
+}

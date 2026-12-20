@@ -1,0 +1,30 @@
+{
+  "id": "Cassiopeia",
+  "name": "Cassiopeia",
+  "summary": "Cassiopeia is a snake mage who plays mid or top. She poisons enemies, then bites them over and over with a quick spell. She can't buy boots.",
+  "abilities": {
+    "passive": "Can't buy boots, but she gains extra [[movespeed|move speed]] as she levels.",
+    "q": "Poisons an area after a short delay, dealing [[magic|magic damage]] over 3 seconds. Hitting a champion gives her [[movespeed|30–50% move speed]].",
+    "w": "Spits clouds for 5 seconds that poison, [[slow|slow by 40–80%]], and [[ground]] enemies so they can't dash.",
+    "e": "Bites a target for [[magic|magic damage]]. Against poisoned enemies it deals extra damage and [[heal|heals]] her. It's very quick to use again.",
+    "r": "Stares in a cone, dealing [[magic|magic damage]]. Enemies facing her are [[stun|stunned]] for 2 seconds; others are [[slow|slowed by 40%]]."
+  },
+  "tipsAgainst": [
+    "Turning away from her when she uses her ultimate means you're only slowed, not stunned.",
+    "Dodging her Q matters, since her E is much weaker without poison."
+  ],
+  "watchOutFor": [
+    "Her clouds (W) stop dashes, so your dash may not work for escaping while you're inside."
+  ],
+  "tipsWith": [
+    "Cassiopeia's ultimate can stun a whole group. Jumping in right after works great."
+  ],
+  "howToPlay": {
+    "combo": "Q to poison, then E over and over. W keeps them from escaping.",
+    "basics": [
+      "Landing Q first makes your E hit much harder.",
+      "Last-hitting with E gives mana back.",
+      "R works best on enemies who are facing you."
+    ]
+  }
+}

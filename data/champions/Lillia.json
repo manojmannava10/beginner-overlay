@@ -1,0 +1,30 @@
+{
+  "id": "Lillia",
+  "name": "Lillia",
+  "summary": "Lillia is a shy fawn who plays jungle or top. She runs around very fast and puts enemies to sleep with her ultimate.",
+  "abilities": {
+    "passive": "Her spells cover enemies in dream dust, which deals extra damage over time based on their max health.",
+    "q": "Each spell hit gives her stacking [[movespeed|3–7% move speed]]. When used, she swings her censer for [[magic|magic damage]], plus [[true|true damage]] at the outer edge.",
+    "w": "Winds up a big strike in an area for [[magic|magic damage]], much more in the center.",
+    "e": "Lobs a seed that deals [[magic|magic damage]] and [[slow|slows by 40%]] for 3 seconds. If it misses, it keeps rolling until it hits something.",
+    "r": "Every enemy champion with dream dust becomes [[drowsy]] for 1.5 seconds, then falls [[sleep|asleep]] for 2.5–3 seconds."
+  },
+  "tipsAgainst": [
+    "Staying out of her spells keeps dream dust off you, which means her ultimate can't reach you.",
+    "Slows hurt her a lot, since she relies on speed."
+  ],
+  "watchOutFor": [
+    "Her ultimate can put several of you to sleep at once if you're covered in dream dust."
+  ],
+  "tipsWith": [
+    "Sleeping enemies wake up from damage, so one big hit works better than many small ones."
+  ],
+  "howToPlay": {
+    "combo": "E to slow, Q, W, then R.",
+    "basics": [
+      "Keeping moving and hitting spells stacks your speed.",
+      "The outer edge of Q deals true damage.",
+      "R works best after you've hit many enemies."
+    ]
+  }
+}

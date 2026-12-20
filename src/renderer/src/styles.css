@@ -1,17 +1,47 @@
+/*
+ * Look: dark arcane fantasy. Deep navy, aged-gold frames, engraved serif headings
+ * (Cinzel, bundled with the app), round framed portraits. Inspired by the game's style, but
+ * our own design: no Riot fonts, art, or logos (COMPLIANCE.md → Branding).
+ */
 :root {
   --panel-width: 112px;
-  --surface: rgba(14, 18, 24, 0.94);
-  --surface-raised: rgba(255, 255, 255, 0.05);
-  --border: rgba(255, 255, 255, 0.1);
-  --text: #e8edf2;
-  --text-muted: #9aa6b2;
-  --accent: #2db4c8;
-  --hazard: #f0b429;
-  /* Card-type accents: red = enemy, blue = ally, gold = you. */
-  --enemy: #e5534b;
-  --ally: #4c9aff;
-  --self: #e3b341;
-  --radius: 10px;
+
+  /* Surfaces */
+  --void: #010a13;
+  --surface: rgba(1, 10, 19, 0.95);
+  --surface-raised: rgba(30, 40, 45, 0.55);
+  --surface-glow: radial-gradient(120% 60% at 50% 0%, rgba(10, 200, 185, 0.08), transparent 70%);
+
+  /* Gold, darkest to brightest */
+  --gold-deep: #463714;
+  --gold-dark: #785a28;
+  --gold: #c8aa6e;
+  --gold-light: #f0e6d2;
+  --frame: linear-gradient(180deg, var(--gold) 0%, var(--gold-dark) 100%);
+
+  --text: #e8e2d2;
+  --text-muted: #a09b8c;
+  --hazard: #e0a43a;
+
+  /* Card-type accents: red = enemy, teal = ally, gold = you. */
+  --enemy: #d4473f;
+  --ally: #0ac8b9;
+  --self: #c8aa6e;
+
+  --heading: 'Cinzel', 'Times New Roman', serif;
+
+  /* Effect colors, close to the game's ability tooltips. */
+  --fx-cc: #f4c95d;
+  --fx-physical: #ff8c34;
+  --fx-magic: #5aa6ff;
+  --fx-true: #ffffff;
+  --fx-heal: #5fd068;
+  --fx-shield: #cfd8e3;
+  --fx-speed: #8fe3c8;
+  --fx-attackSpeed: #ffd27a;
+  --fx-stealth: #b896ff;
+  --fx-defense: #e3b26b;
+  --fx-special: #e9a0ff;
   color-scheme: dark;
 }
 
@@ -32,7 +62,7 @@ body,
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 13px;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--text);
   user-select: none;
   -webkit-user-select: none;
@@ -60,21 +90,46 @@ ul {
   height: 100%;
 }
 
+/* A gold frame drawn as a 1px gradient border plus a faint inner line. */
+.framed {
+  position: relative;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--void), var(--void)) padding-box,
+    var(--frame) border-box;
+  box-shadow:
+    inset 0 0 0 1px rgba(1, 10, 19, 0.9),
+    inset 0 0 0 2px rgba(200, 170, 110, 0.12),
+    0 6px 24px rgba(0, 0, 0, 0.55);
+}
+
+/* Small gold diamond centered on the top edge. */
+.framed::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translateX(-50%) rotate(45deg);
+  background: var(--void);
+  border: 1px solid var(--gold);
+  z-index: 1;
+}
+
 /* ---------- Panel ---------- */
 
 .panel {
   flex: 0 0 var(--panel-width);
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 8px 6px;
-}
-
-.panel--joined {
-  border-top-left-radius: 0;
-  border-bottom-left-radius: 0;
+  margin: 5px 0 1px; /* room for the diamond; keeps the bottom edge inside the window */
+  padding: 8px 6px 5px;
+  background:
+    var(--surface-glow) padding-box,
+    linear-gradient(180deg, #091428 0%, var(--void) 55%) padding-box,
+    var(--frame) border-box;
 }
 
 .panel__header {
@@ -83,7 +138,28 @@ ul {
   align-items: center;
   gap: 4px;
   padding-bottom: 6px;
-  border-bottom: 1px solid var(--border);
+}
+
+/* Drag grip: moves the panel up or down (double-click resets). */
+.panel__grip {
+  width: 100%;
+  height: 12px;
+  margin-top: -2px;
+  display: grid;
+  place-items: center;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.panel__grip span {
+  width: 30px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+}
+
+.panel__grip:hover span,
+.panel__grip:active span {
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
 }
 
 /* Stacked rows: two side-by-side labels don't fit legibly in a narrow panel. */
@@ -91,43 +167,64 @@ ul {
   display: flex;
   flex-direction: column;
   width: 100%;
-  gap: 2px;
-  padding: 2px;
-  border-radius: 7px;
-  background: rgba(255, 255, 255, 0.04);
+  gap: 3px;
 }
 
 .tab {
-  padding: 4px 6px;
-  border-radius: 5px;
-  font-size: 11px;
-  font-weight: 600;
+  padding: 4px 4px 3px;
+  font-family: var(--heading);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   line-height: 1.2;
+  text-transform: uppercase;
   white-space: nowrap;
   color: var(--text-muted);
-  border-left: 3px solid transparent;
+  border: 1px solid rgba(120, 90, 40, 0.45);
+  background: rgba(1, 10, 19, 0.6);
+  transition:
+    color 120ms,
+    border-color 120ms;
 }
 
 .tab:hover {
-  color: var(--text);
+  color: var(--gold-light);
+  border-color: var(--gold-dark);
 }
 
 .tab--active {
-  background: var(--surface-raised);
-  color: var(--text);
+  color: var(--gold-light);
+  border-color: var(--gold);
+  background: linear-gradient(180deg, rgba(200, 170, 110, 0.22), rgba(120, 90, 40, 0.12));
+  box-shadow: inset 0 0 8px rgba(200, 170, 110, 0.18);
 }
 
 .tab--enemies.tab--active {
-  border-left-color: var(--enemy);
+  box-shadow:
+    inset 0 -2px 0 var(--enemy),
+    inset 0 0 8px rgba(200, 170, 110, 0.18);
 }
 
 .tab--team.tab--active {
-  border-left-color: var(--ally);
+  box-shadow:
+    inset 0 -2px 0 var(--ally),
+    inset 0 0 8px rgba(200, 170, 110, 0.18);
 }
 
 .panel__phase {
-  font-size: 10px;
-  color: var(--text-muted);
+  font-family: var(--heading);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Gold rule that fades out at both ends. */
+.rule {
+  height: 1px;
+  flex: none;
+  background: linear-gradient(90deg, transparent, var(--gold-dark) 20%, var(--gold-dark) 80%, transparent);
 }
 
 .panel__list {
@@ -143,13 +240,8 @@ ul {
   flex-direction: column;
   align-items: center;
   gap: 3px;
-  padding: 5px 2px;
-  border-radius: 8px;
-  border: 1px solid transparent;
-}
-
-.slot:hover {
-  background: var(--surface-raised);
+  padding: 3px 2px;
+  --slot-accent: var(--gold-dark);
 }
 
 .slot--enemy {
@@ -160,56 +252,97 @@ ul {
   --slot-accent: var(--ally);
 }
 
-/* The player's own portrait is always highlighted. */
 .slot--self {
   --slot-accent: var(--self);
-  border-color: rgba(227, 179, 65, 0.45);
 }
 
-.slot--selected {
-  border-color: var(--slot-accent);
-  background: color-mix(in srgb, var(--slot-accent) 16%, transparent);
-}
-
+/* Round portrait in a two-ring frame: accent color inside, gold outside. */
 .slot__portrait {
   position: relative;
+  border-radius: 50%;
+  padding: 2px;
+  background: var(--frame);
+  box-shadow: 0 0 0 1px rgba(1, 10, 19, 0.9);
+  transition:
+    box-shadow 140ms,
+    transform 140ms;
+}
+
+.slot__portrait .portrait {
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--slot-accent) 70%, var(--void));
+}
+
+.slot:hover .slot__portrait {
+  box-shadow:
+    0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 0 10px color-mix(in srgb, var(--slot-accent) 55%, transparent);
+}
+
+.slot--selected .slot__portrait {
+  background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  box-shadow:
+    0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 0 14px color-mix(in srgb, var(--slot-accent) 75%, transparent);
+}
+
+/* The player's own portrait always glows gold. */
+.slot--self .slot__portrait {
+  box-shadow:
+    0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 0 10px rgba(200, 170, 110, 0.45);
 }
 
 .slot--self .slot__name {
-  margin-top: 3px;
+  margin-top: 4px;
 }
 
 .you-badge {
   position: absolute;
   left: 50%;
-  bottom: -5px;
+  bottom: -7px;
   transform: translateX(-50%);
-  padding: 0 5px;
-  border-radius: 4px;
-  background: var(--self);
-  color: #1a1405;
-  font-size: 9px;
+  padding: 0 6px;
+  border: 1px solid var(--gold);
+  background: linear-gradient(180deg, #2a2210, var(--void));
+  color: var(--gold-light);
+  font-family: var(--heading);
+  font-size: 8px;
   font-weight: 700;
-  line-height: 13px;
+  letter-spacing: 0.1em;
+  line-height: 12px;
   text-transform: uppercase;
 }
 
 .slot--empty {
-  opacity: 0.5;
+  opacity: 0.55;
+}
+
+.slot--empty .slot__portrait {
+  background: var(--gold-deep);
 }
 
 .slot__name {
   max-width: 100%;
   font-size: 11px;
+  font-weight: 600;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  color: var(--text);
+}
+
+.slot--selected .slot__name {
+  color: var(--gold-light);
 }
 
 .panel__hint {
-  padding-top: 6px;
-  border-top: 1px solid var(--border);
-  font-size: 10px;
+  padding-top: 5px;
+  font-family: var(--heading);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   text-align: center;
   color: var(--text-muted);
 }
@@ -219,33 +352,35 @@ ul {
 .portrait {
   display: block;
   flex: none;
-  border-radius: 6px;
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  background: var(--void);
 }
 
 .portrait--placeholder {
   display: grid;
   place-items: center;
-  background: #2a323c;
-  color: var(--text-muted);
-  font-weight: 600;
+  background: radial-gradient(circle, #1e2328, var(--void));
+  color: var(--gold-dark);
+  font-family: var(--heading);
+  font-weight: 700;
   text-transform: uppercase;
 }
 
 /* ---------- Card ---------- */
 
 .card {
-  --card-accent: var(--accent);
+  --card-accent: var(--gold);
   flex: 1;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--card-accent);
-  border-right: none;
-  border-radius: var(--radius) 0 0 var(--radius);
+  margin: 5px 6px 1px 0; /* room for the diamond; small gap before the panel */
+  background:
+    var(--surface-glow) padding-box,
+    linear-gradient(180deg, #091428 0%, var(--void) 45%) padding-box,
+    var(--frame) border-box;
 }
 
 .card--enemy {
@@ -260,6 +395,24 @@ ul {
   --card-accent: var(--self);
 }
 
+.card__header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 12px 10px;
+}
+
+.card__portrait {
+  border-radius: 50%;
+  padding: 2px;
+  background: var(--frame);
+}
+
+.card__portrait .portrait {
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--card-accent) 70%, var(--void));
+}
+
 .card__title {
   flex: 1;
   min-width: 0;
@@ -268,61 +421,84 @@ ul {
 }
 
 .card__kind {
-  font-size: 10px;
+  font-family: var(--heading);
+  font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--card-accent);
 }
 
-.card__header {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--border);
-}
-
 .card__name {
   margin: 0;
-  font-size: 16px;
-  font-weight: 600;
+  font-family: var(--heading);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  color: var(--gold-light);
+  text-shadow: 0 1px 8px rgba(200, 170, 110, 0.25);
 }
 
 .card__close {
-  width: 26px;
-  height: 26px;
-  border-radius: 6px;
-  color: var(--text-muted);
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold-dark);
+  color: var(--gold);
+  font-size: 12px;
+  background: rgba(1, 10, 19, 0.7);
+  transform: rotate(45deg); /* a diamond, like the frame ornaments */
+}
+
+.card__close span {
+  transform: rotate(-45deg);
 }
 
 .card__close:hover {
-  background: var(--surface-raised);
-  color: var(--text);
+  border-color: var(--gold);
+  color: var(--gold-light);
+  box-shadow: 0 0 8px rgba(200, 170, 110, 0.35);
 }
 
 .card__body {
   flex: 1;
   overflow-y: auto;
-  padding: 4px 14px 12px;
+  padding: 2px 14px 12px;
 }
 
 .card__body::-webkit-scrollbar {
   width: 6px;
 }
 
-.card__body::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.15);
-  border-radius: 3px;
+.card__body::-webkit-scrollbar-track {
+  background: rgba(70, 55, 20, 0.25);
 }
 
+.card__body::-webkit-scrollbar-thumb {
+  background: var(--gold-dark);
+}
+
+/* Section heading with a gold rule running to the right. */
 .card__body h2 {
-  margin: 12px 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 7px;
+  font-family: var(--heading);
   font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--card-accent);
+  color: var(--gold);
+}
+
+.card__body h2::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold-dark), transparent);
 }
 
 .card__body p {
@@ -332,44 +508,48 @@ ul {
 .abilities li,
 .icon-list li {
   display: flex;
-  gap: 8px;
+  gap: 9px;
   align-items: flex-start;
-  margin-bottom: 6px;
+  margin-bottom: 7px;
 }
 
+/* Ability key: a small gold-framed tile. */
 .key {
   flex: none;
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   display: grid;
   place-items: center;
-  border-radius: 4px;
-  background: var(--surface-raised);
-  border: 1px solid var(--border);
+  border: 1px solid var(--gold-dark);
+  background: linear-gradient(180deg, #1e2328, var(--void));
+  box-shadow: inset 0 0 0 1px rgba(1, 10, 19, 0.9);
+  font-family: var(--heading);
   font-size: 11px;
   font-weight: 700;
+  color: var(--gold-light);
 }
 
 .tips li {
   position: relative;
-  padding-left: 14px;
-  margin-bottom: 6px;
+  padding-left: 16px;
+  margin-bottom: 7px;
 }
 
+/* Bullet: a tiny diamond in the card's accent color. */
 .tips li::before {
   content: '';
   position: absolute;
   left: 2px;
-  top: 7px;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
+  top: 6px;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
   background: var(--card-accent);
+  box-shadow: 0 0 4px color-mix(in srgb, var(--card-accent) 60%, transparent);
 }
 
 .icon-list li {
-  padding: 6px 8px;
-  border-radius: 6px;
+  padding: 7px 9px;
 }
 
 .icon-list__icon {
@@ -377,30 +557,30 @@ ul {
 }
 
 .hazards li {
-  background: rgba(240, 180, 41, 0.1);
-  border-left: 3px solid var(--hazard);
+  background: linear-gradient(90deg, rgba(224, 164, 58, 0.14), rgba(224, 164, 58, 0.03));
+  border-left: 2px solid var(--hazard);
 }
 
 .teamwork li {
-  background: rgba(76, 154, 255, 0.1);
-  border-left: 3px solid var(--ally);
+  background: linear-gradient(90deg, rgba(10, 200, 185, 0.12), rgba(10, 200, 185, 0.02));
+  border-left: 2px solid var(--ally);
 }
 
 .combo {
-  margin-bottom: 8px !important;
-  padding: 7px 9px;
-  border-radius: 6px;
-  background: rgba(227, 179, 65, 0.1);
-  border-left: 3px solid var(--self);
+  margin-bottom: 9px !important;
+  padding: 8px 10px;
+  background: linear-gradient(90deg, rgba(200, 170, 110, 0.14), rgba(200, 170, 110, 0.03));
+  border-left: 2px solid var(--gold);
 }
 
 .combo__label {
   display: block;
-  font-size: 10px;
+  font-family: var(--heading);
+  font-size: 9px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--self);
+  color: var(--gold);
 }
 
 /* Stays visible at the bottom of the card while the rest scrolls. */
@@ -410,25 +590,36 @@ ul {
   margin: 14px -14px -12px;
   padding: 10px 14px;
   text-align: center;
-  background: #12171e;
-  border-top: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(1, 10, 19, 0.9), var(--void));
+  border-top: 1px solid rgba(120, 90, 40, 0.5);
 }
 
+/* Gold-framed button with an engraved label. */
 .builds__button {
   width: 100%;
-  padding: 8px 10px;
-  border-radius: 7px;
-  background: var(--self);
-  color: #1a1405;
+  padding: 8px 10px 7px;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #1e2328, var(--void)) padding-box,
+    var(--frame) border-box;
+  font-family: var(--heading);
+  font-size: 11px;
   font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  transition: box-shadow 140ms;
 }
 
 .builds__button:hover {
-  filter: brightness(1.1);
+  background:
+    linear-gradient(180deg, #2a2618, #0e1216) padding-box,
+    linear-gradient(180deg, var(--gold-light), var(--gold)) border-box;
+  box-shadow: 0 0 12px rgba(200, 170, 110, 0.35);
 }
 
 .builds__note {
-  margin-top: 4px !important;
+  margin-top: 5px !important;
   font-size: 10px;
   color: var(--text-muted);
 }
@@ -438,9 +629,97 @@ ul {
 }
 
 .disclaimer {
-  padding: 8px 12px;
-  border-top: 1px solid var(--border);
+  padding: 8px 12px 9px;
   font-size: 9px;
   line-height: 1.35;
+  color: #6e6a5e;
+}
+
+/* ---------- Effects in card text ---------- */
+
+/* An effect term: colored like the game's tooltips, dotted underline, explained on hover. */
+.fx {
+  color: var(--fx);
+  text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, var(--fx) 65%, transparent);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+.fx:hover {
+  text-decoration-style: solid;
+}
+
+.fx--cc {
+  --fx: var(--fx-cc);
+}
+.fx--physical {
+  --fx: var(--fx-physical);
+}
+.fx--magic {
+  --fx: var(--fx-magic);
+}
+.fx--true {
+  --fx: var(--fx-true);
+}
+.fx--heal {
+  --fx: var(--fx-heal);
+}
+.fx--shield {
+  --fx: var(--fx-shield);
+}
+.fx--speed {
+  --fx: var(--fx-speed);
+}
+.fx--attackSpeed {
+  --fx: var(--fx-attackSpeed);
+}
+.fx--stealth {
+  --fx: var(--fx-stealth);
+}
+.fx--defense {
+  --fx: var(--fx-defense);
+}
+.fx--special {
+  --fx: var(--fx-special);
+}
+
+/* Hover explanation: stays inside the card (the window is only as big as panel + card). */
+.fx-tip {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 9px 8px;
+  border: 1px solid var(--gold-dark);
+  background: linear-gradient(180deg, #0f1a2b, var(--void));
+  box-shadow:
+    inset 0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 6px 18px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.fx-tip--above {
+  transform: translateY(-100%);
+}
+
+.fx-tip__name {
+  font-family: var(--heading);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--fx);
+}
+
+.fx-tip__text {
+  color: var(--text);
+}
+
+.abilities__note {
+  margin: -3px 0 7px !important;
+  font-size: 10px;
   color: var(--text-muted);
 }

@@ -1,0 +1,30 @@
+{
+  "id": "Varus",
+  "name": "Varus",
+  "summary": "Varus is a corrupted archer who plays bottom or mid. He charges long arrows and roots groups with his ultimate.",
+  "abilities": {
+    "passive": "Takedowns give him a burst of attack damage and ability power.",
+    "q": "Charges an arrow; longer charges fly farther and hit harder.",
+    "w": "His attacks add blight stacks. His spells pop them for extra [[magic|magic damage]] based on max health.",
+    "e": "Rains arrows on an area that [[slow|slow]] enemies and apply [[grievous|40% healing reduction]] for 4 seconds.",
+    "r": "Throws a tendril that [[root|roots]] the first champion for 2 seconds, then spreads to nearby champions and roots them too."
+  },
+  "tipsAgainst": [
+    "His ultimate spreads to anyone close to the target, so spacing out helps.",
+    "Minions in front of you block some of his charged arrow's damage."
+  ],
+  "watchOutFor": [
+    "His ultimate can root several of you at once."
+  ],
+  "tipsWith": [
+    "Varus's ultimate roots enemies, which is a great time to jump on them."
+  ],
+  "howToPlay": {
+    "combo": "Attack three times, Q to pop the blight, then R.",
+    "basics": [
+      "Attacking first stacks blight for your spells.",
+      "Q pokes from very far away.",
+      "R works well to start fights."
+    ]
+  }
+}

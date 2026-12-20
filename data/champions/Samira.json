@@ -1,0 +1,30 @@
+{
+  "id": "Samira",
+  "name": "Samira",
+  "summary": "Samira is a daredevil marksman who plays bottom. She builds style by mixing attacks and spells, then unleashes a spinning ultimate.",
+  "abilities": {
+    "passive": "Mixing different attacks and spells builds style. Her attacks on [[knockup|knocked-up]] or stuck enemies [[dash|dash]] her to them.",
+    "q": "Shoots for [[physical|physical damage]], or slashes if the enemy is close.",
+    "w": "Spins her sword for 0.75 seconds, hitting nearby enemies twice and destroying enemy projectiles.",
+    "e": "[[dash|Dashes]] through an enemy for [[magic|magic damage]] and gains [[attackspeed|20–40% attack speed]]. Kills reset it.",
+    "r": "At max style, shoots all around her 10 times over 2 seconds, with full [[lifesteal|life steal]] on each shot."
+  },
+  "tipsAgainst": [
+    "A stun or knock-up stops her ultimate.",
+    "Her W destroys projectiles, so waiting until it's used makes your spells count."
+  ],
+  "watchOutFor": [
+    "When her style is full, her ultimate does big damage around her."
+  ],
+  "tipsWith": [
+    "Samira loves diving onto knocked-up enemies, so crowd control from you sets her up."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, W, attack, then R.",
+    "basics": [
+      "Mixing spells and attacks builds style.",
+      "W can block a big projectile.",
+      "R needs full style, so it takes a few hits to set up."
+    ]
+  }
+}

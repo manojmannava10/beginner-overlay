@@ -1,0 +1,30 @@
+{
+  "id": "Twitch",
+  "name": "Twitch",
+  "summary": "Twitch is a rat marksman who plays bottom or jungle. He goes invisible, sneaks up, and shoots through groups.",
+  "abilities": {
+    "passive": "His attacks poison enemies, dealing [[true|true damage]] every second.",
+    "q": "Becomes [[camouflage|camouflaged]] for 10–14 seconds with [[movespeed|move speed]]. Coming out gives [[attackspeed|40–60% attack speed]] for 6 seconds.",
+    "w": "Throws a cask that adds poison and leaves a cloud that [[slow|slows by 30–50%]] for 3 seconds.",
+    "e": "Deals damage to all poisoned enemies nearby, more per poison stack.",
+    "r": "For 6 seconds his attacks reach much farther and pierce through every enemy in a line."
+  },
+  "tipsAgainst": [
+    "A Control Ward or Oracle Lens can [[reveal]] him.",
+    "He's fragile once he shows himself, so jumping on him works well."
+  ],
+  "watchOutFor": [
+    "He can sneak up camouflaged and appear behind you."
+  ],
+  "tipsWith": [
+    "Twitch sneaks up on enemies, so starting fights where he's hiding helps him."
+  ],
+  "howToPlay": {
+    "combo": "Q to sneak in, W to slow, attack, then E.",
+    "basics": [
+      "Q lets you sneak into position.",
+      "More poison stacks make E stronger.",
+      "R hits a whole line of enemies."
+    ]
+  }
+}

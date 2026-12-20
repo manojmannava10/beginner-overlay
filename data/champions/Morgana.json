@@ -1,0 +1,30 @@
+{
+  "id": "Morgana",
+  "name": "Morgana",
+  "summary": "Morgana is a fallen angel who plays support or mid. She roots enemies from far away and blocks crowd control with her shield.",
+  "abilities": {
+    "passive": "[[heal|Heals]] from the damage she deals to champions and big monsters.",
+    "q": "Fires a bolt that [[root|roots]] the first enemy hit for 2–3 seconds and deals [[magic|magic damage]].",
+    "w": "Makes a pool for 5 seconds that deals [[magic|magic damage]], more to low-health enemies.",
+    "e": "Gives an ally a magic [[shield]] for 5 seconds that blocks crowd control until it breaks.",
+    "r": "Chains herself to nearby enemies, [[slow|slowing by 20%]]. If the chains hold for 3 seconds, they're [[stun|stunned]] for 1.5–2 seconds. She gains [[movespeed|20–60% move speed]]."
+  },
+  "tipsAgainst": [
+    "Standing behind minions blocks her long root (Q).",
+    "Walking away from her ultimate chains breaks them before the stun."
+  ],
+  "watchOutFor": [
+    "Her Q roots you for up to 3 seconds, which usually means taking a lot of damage."
+  ],
+  "tipsWith": [
+    "Morgana's shield (E) blocks stuns, so diving in while it's on you is safer."
+  ],
+  "howToPlay": {
+    "combo": "Q to root, W under them, then R.",
+    "basics": [
+      "Landing Q sets up kills for your team.",
+      "E on the ally about to be stunned can save them.",
+      "R works best in the middle of several enemies."
+    ]
+  }
+}

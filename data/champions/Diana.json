@@ -1,0 +1,30 @@
+{
+  "id": "Diana",
+  "name": "Diana",
+  "summary": "Diana is a moon warrior who plays jungle or mid. She dashes to enemies marked by her moonlight and pulls groups together with her ultimate.",
+  "abilities": {
+    "passive": "Every third attack hits nearby enemies for extra [[magic|magic damage]]. After a spell she gains [[attackspeed|attack speed]].",
+    "q": "Throws a curved moonbeam that deals [[magic|magic damage]] and marks enemies with moonlight for 3 seconds.",
+    "w": "Creates three orbiting spheres that explode on contact, and gains a [[shield]]. When the last sphere pops, she gets a second shield.",
+    "e": "[[dash|Dashes]] to an enemy for [[magic|magic damage]]. If they were marked by moonlight, its cooldown resets.",
+    "r": "[[pull|Pulls]] nearby enemies to her, [[slow|slowing by 40–60%]] for 2 seconds, then slams down for [[magic|magic damage]], more for each extra champion pulled."
+  },
+  "tipsAgainst": [
+    "Dodging her moonbeam (Q) keeps her to one dash instead of two.",
+    "Spreading out from teammates makes her ultimate much weaker."
+  ],
+  "watchOutFor": [
+    "If her moonbeam marks you, she can dash to you quickly."
+  ],
+  "tipsWith": [
+    "Diana pulls enemies together. Area damage spells work great right after."
+  ],
+  "howToPlay": {
+    "combo": "Q to mark, E to dash in, W, then R to pull and slam.",
+    "basics": [
+      "Q before E lets you dash twice.",
+      "W gives you a shield that helps in trades.",
+      "R is strongest when many enemies are close together."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Vex",
+  "name": "Vex",
+  "summary": "Vex is a gloomy mage who plays mid. She scares enemies who dash near her and flies to enemies she marks with her ultimate.",
+  "abilities": {
+    "passive": "Every so often her next spell [[fear|scares]] enemies and stops dashes. Enemies who dash near her are marked for extra damage.",
+    "q": "Fires a wave of mist for [[magic|magic damage]] that speeds up after a moment.",
+    "w": "Gets a [[shield]] and sends out a shockwave for [[magic|magic damage]].",
+    "e": "Sends her shadow to an area, dealing [[magic|magic damage]] and [[slow|slowing by 30–50%]] for 2 seconds. It marks enemies.",
+    "r": "Fires a bolt that marks the first champion. Using it again [[dash|dashes]] to them. If they die soon after, it resets."
+  },
+  "tipsAgainst": [
+    "Dashing near her marks you for extra damage.",
+    "A glow around her means her next spell scares, so waiting it out helps."
+  ],
+  "watchOutFor": [
+    "When her passive is ready, her next spell scares you."
+  ],
+  "tipsWith": [
+    "Vex's ultimate lets her fly to an enemy, which can start a fight."
+  ],
+  "howToPlay": {
+    "combo": "E to mark, Q, then W when they come close. R to fly in.",
+    "basics": [
+      "Your scare is great against enemies who dash at you.",
+      "W blocks damage and hits nearby enemies.",
+      "R can chain if your target dies quickly."
+    ]
+  }
+}

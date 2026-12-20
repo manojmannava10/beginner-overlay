@@ -1,0 +1,30 @@
+{
+  "id": "Mel",
+  "name": "Mel",
+  "summary": "Mel is a mage who plays mid or support. She reflects enemy projectiles back at them and stacks damage until enemies are executed.",
+  "abilities": {
+    "passive": "Each spell gives her next attack 3 extra projectiles. Her damage stacks Overwhelm on enemies; enough of it [[execute|executes]] them.",
+    "q": "Fires 6–10 missiles at an area for [[magic|magic damage]].",
+    "w": "Sends out a nova that destroys enemy projectiles and fires back. It gives her and allies a [[shield]] and [[movespeed|move speed]].",
+    "e": "Fires an orb that [[root|roots]] enemies in the center for 0.8–2.2 seconds, and leaves an area that [[slow|slows by 20–40%]].",
+    "r": "Strikes every enemy with Overwhelm, anywhere, for [[magic|magic damage]], more per stack."
+  },
+  "tipsAgainst": [
+    "Her W reflects projectiles, so waiting until it's used saves your spells.",
+    "Her orb (E) roots in the center, so stepping out of the middle avoids it."
+  ],
+  "watchOutFor": [
+    "Her Overwhelm stacks build up as she hits you. Backing off when you've taken a lot helps avoid the execute."
+  ],
+  "tipsWith": [
+    "Mel's W protects your team from projectiles, so staying close when it's ready helps."
+  ],
+  "howToPlay": {
+    "combo": "E to root, Q, then attack and R.",
+    "basics": [
+      "W can reflect enemy projectiles back.",
+      "Stacking Overwhelm before R makes it hit harder.",
+      "Q is your main poke."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Thresh",
+  "name": "Thresh",
+  "summary": "Thresh is a warden support. He hooks enemies and throws a lantern that allies can click to fly to him.",
+  "abilities": {
+    "passive": "Collects souls from enemies that die near him, permanently gaining armor and ability power.",
+    "q": "Throws a hook that [[stun|stuns]] and [[pull|pulls]] the first unit for 1.5 seconds. He can then pull himself to them.",
+    "w": "Throws a lantern that [[shield|shields]] him and the first ally to touch it. Allies can click it to fly to him.",
+    "e": "Sweeps his chain, [[pull|pulling]] or [[knockback|pushing]] enemies and [[slow|slowing by 20–40%]] for 1 second.",
+    "r": "Makes a box of walls. The first wall an enemy breaks [[slow|slows them by 99%]] for 2 seconds."
+  },
+  "tipsAgainst": [
+    "Standing behind minions blocks his hook.",
+    "Waiting for his box walls to fade avoids the big slow."
+  ],
+  "watchOutFor": [
+    "His hook pulls him to you, and his team usually follows."
+  ],
+  "tipsWith": [
+    "Clicking Thresh's lantern flies you to him when you're in danger."
+  ],
+  "howToPlay": {
+    "combo": "Q to hook, Q again to fly in, E to pull, then R.",
+    "basics": [
+      "The lantern can save allies from far away.",
+      "Collecting souls makes you stronger.",
+      "E stops enemies who chase you."
+    ]
+  }
+}

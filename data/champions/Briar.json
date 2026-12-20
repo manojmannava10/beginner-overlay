@@ -1,0 +1,30 @@
+{
+  "id": "Briar",
+  "name": "Briar",
+  "summary": "Briar is a hungry jungler. She goes into a frenzy, chases her target nonstop, and heals from the damage she deals.",
+  "abilities": {
+    "passive": "Her attacks and spells make enemies bleed, and the bleed [[heal|heals]] her. She heals more the lower her health, but has no natural health regen.",
+    "q": "Leaps to a target, [[stun|stunning]] it for 0.85 seconds and lowering its [[armorshred|armor and magic resist by 10–20%]] for 5 seconds.",
+    "w": "Enters a frenzy for 5 seconds and chases the nearest enemy on her own, with [[attackspeed|55–95% attack speed]] and [[movespeed|24–60% move speed]]. Using it again powers up her next bite, which [[heal|heals her for 24–40%]] of its damage.",
+    "e": "Stops the frenzy and charges a scream, taking [[damagereduction|35% less damage]] and healing. The scream [[slow|slows by 80%]]; fully charged it [[knockback|knocks enemies back]] and [[stun|stuns]] those hitting a wall for 1.5 seconds.",
+    "r": "Kicks a gem that marks the first champion hit, flies to them, and makes other nearby enemies [[fear|flee]] for 1.5 seconds. She then chases her prey until one of them dies, with extra [[lifesteal|life steal]] and [[movespeed|move speed]]."
+  },
+  "tipsAgainst": [
+    "During her frenzy she can't stop chasing, so leading her into your team can turn the fight around.",
+    "Items that reduce healing hurt her a lot."
+  ],
+  "watchOutFor": [
+    "Her ultimate can come from far away. If she marks you, getting to your team quickly is often the safest move."
+  ],
+  "tipsWith": [
+    "Briar dives deep, so following her in keeps her from fighting alone."
+  ],
+  "howToPlay": {
+    "combo": "Q to jump in, W to frenzy, then W again for a big bite.",
+    "basics": [
+      "E ends the frenzy, which is how you get out of a bad chase.",
+      "You heal more when low, so fights can turn in your favor late.",
+      "Frenzying into the whole enemy team alone is usually risky."
+    ]
+  }
+}

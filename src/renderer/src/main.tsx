@@ -2,6 +2,9 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { LAYOUT } from '@shared/constants'
 import { App } from './App'
+// Headings font (Cinzel, SIL Open Font License), bundled so the app needs no font downloads.
+import '@fontsource/cinzel/latin-600.css'
+import '@fontsource/cinzel/latin-700.css'
 import './styles.css'
 
 // Main sizes the window from the same constant, so the panel fits it exactly.

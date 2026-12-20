@@ -1,0 +1,30 @@
+{
+  "id": "Milio",
+  "name": "Milio",
+  "summary": "Milio is a gentle fire support. He heals and shields allies, gives them extra range, and removes crowd control.",
+  "abilities": {
+    "passive": "His spells power up allies so their next hit deals extra damage and burns.",
+    "q": "Kicks a fireball that [[knockback|knocks back]] the first enemy, then explodes for [[magic|magic damage]] and [[slow|slows by 40–60%]] for 1.5 seconds.",
+    "w": "Makes a campfire that follows an ally for 6 seconds, giving nearby allies [[heal|healing]] and 10–20% more attack range.",
+    "e": "Gives an ally a [[shield]] and [[movespeed|12–20% move speed]] for 2.5 seconds. He has 2 charges.",
+    "r": "[[cleanse|Removes crowd control]] from nearby allies, [[heal|heals]] them, and gives [[tenacity|65% tenacity]] for 3 seconds."
+  },
+  "tipsAgainst": [
+    "His ultimate removes crowd control, so saving your big stun until after it can work better.",
+    "He's fragile, so catching him alone works well."
+  ],
+  "watchOutFor": [
+    "His ultimate frees his team from stuns, so a fight can turn quickly."
+  ],
+  "tipsWith": [
+    "Milio's ultimate frees you from stuns, so staying in his range helps."
+  ],
+  "howToPlay": {
+    "combo": "E to shield, W on your carry, then R when they're stunned.",
+    "basics": [
+      "R is best saved for when an ally is stunned.",
+      "Shielding your carry often keeps them alive.",
+      "Q can knock away divers."
+    ]
+  }
+}

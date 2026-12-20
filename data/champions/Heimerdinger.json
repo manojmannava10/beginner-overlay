@@ -1,0 +1,30 @@
+{
+  "id": "Heimerdinger",
+  "name": "Heimerdinger",
+  "summary": "Heimerdinger is an inventor who plays mid, top, or support. He builds turrets that shoot enemies and control an area.",
+  "abilities": {
+    "passive": "Gains [[movespeed|move speed]] near his turrets and allied towers.",
+    "q": "Builds a small turret that shoots nearby enemies. He can have 3 at once.",
+    "w": "Fires 5 rockets at enemies for [[magic|magic damage]].",
+    "e": "Throws a grenade that deals [[magic|magic damage]] and [[slow|slows]] for 2 seconds. Enemies in the middle are [[stun|stunned]] for 1.5 seconds.",
+    "r": "Upgrades his next spell: a big turret that [[slow|slows by 25%]], more rockets, or a grenade that bounces several times."
+  },
+  "tipsAgainst": [
+    "Fighting next to his turrets is risky, since they deal lots of damage together.",
+    "Long-range spells can break his turrets safely."
+  ],
+  "watchOutFor": [
+    "The middle of his grenade (E) stuns, so stepping out of it helps."
+  ],
+  "tipsWith": [
+    "Heimerdinger controls an area. Fighting near his turrets helps your team."
+  ],
+  "howToPlay": {
+    "combo": "Q turrets, E to stun, then W rockets.",
+    "basics": [
+      "Placing turrets before a fight gives you the advantage.",
+      "R on Q makes a big turret for fights.",
+      "Your power comes from staying near your turrets."
+    ]
+  }
+}

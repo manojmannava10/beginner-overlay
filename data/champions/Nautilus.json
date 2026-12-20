@@ -1,0 +1,30 @@
+{
+  "id": "Nautilus",
+  "name": "Nautilus",
+  "summary": "Nautilus is a deep sea diver tank who plays support or jungle. He hooks enemies and stuns them again and again.",
+  "abilities": {
+    "passive": "His first attack on each target deals extra damage and [[root|roots]] them briefly.",
+    "q": "Throws his anchor. If it hits an enemy, he and the target are [[pull|pulled]] together and the target is briefly [[stun|stunned]].",
+    "w": "Gets a [[shield]] for 6 seconds. While it lasts, his attacks deal extra [[magic|magic damage]] around the target.",
+    "e": "Makes three waves around him that deal [[magic|magic damage]] and [[slow|slow by 30–50%]].",
+    "r": "Sends a shockwave that chases a champion, [[knockup|knocking them up]] and [[stun|stunning]] them for 1–2 seconds. Others it passes are knocked up too."
+  },
+  "tipsAgainst": [
+    "Standing behind minions blocks his anchor (Q).",
+    "His ultimate chases its target, so staying out of its range is the best defense."
+  ],
+  "watchOutFor": [
+    "If his anchor hits you, his passive root comes right after."
+  ],
+  "tipsWith": [
+    "When Nautilus's anchor lands, that's the moment to jump in."
+  ],
+  "howToPlay": {
+    "combo": "Q to pull in, attack to root, then E and R.",
+    "basics": [
+      "Aiming Q around minions is the main skill.",
+      "R on the enemy carry works well.",
+      "W shields you while you fight."
+    ]
+  }
+}

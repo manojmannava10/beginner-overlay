@@ -1,0 +1,30 @@
+{
+  "id": "Olaf",
+  "name": "Olaf",
+  "summary": "Olaf is a berserker who plays top or jungle. He throws axes and can't be stopped by crowd control during his ultimate.",
+  "abilities": {
+    "passive": "Gains [[attackspeed|attack speed]] and [[lifesteal|life steal]] the lower his health is.",
+    "q": "Throws an axe that deals [[physical|physical damage]], [[slow|slows by 30–50%]], and lowers champions' [[armorshred|armor by 20%]]. Picking it up lowers the cooldown.",
+    "w": "Gains [[attackspeed|40–80% attack speed]] for 5 seconds and a [[shield]] that's bigger the more health he's missing.",
+    "e": "Swings for [[true|true damage]]. His attacks lower the cooldown.",
+    "r": "[[cleanse|Removes crowd control]] and is [[unstoppable]] for 3 seconds (longer if he keeps hitting champions), with extra attack damage."
+  },
+  "tipsAgainst": [
+    "During his ultimate stuns don't work on him, so stepping back until it ends helps.",
+    "Slows that happen before his ultimate keep him from reaching you."
+  ],
+  "watchOutFor": [
+    "His ultimate makes him immune to stuns and slows while he chases you."
+  ],
+  "tipsWith": [
+    "Olaf runs straight into fights. Following him in keeps the enemies busy."
+  ],
+  "howToPlay": {
+    "combo": "Q, E, then W and R.",
+    "basics": [
+      "Picking up your axe lowers its cooldown.",
+      "R ignores stuns, so it's best used right before diving in.",
+      "You get stronger when you're low on health."
+    ]
+  }
+}

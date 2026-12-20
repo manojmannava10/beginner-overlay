@@ -1,0 +1,30 @@
+{
+  "id": "Maokai",
+  "name": "Maokai",
+  "summary": "Maokai is a tree tank who plays support or jungle. He roots enemies and throws saplings that chase them.",
+  "abilities": {
+    "passive": "Every so often his attack deals extra damage and [[heal|heals]] him. Spells lower the wait.",
+    "q": "Smashes the ground for [[magic|magic damage]], briefly [[slow|slowing]] and [[knockback|knocking back]] nearby enemies.",
+    "w": "Becomes [[untargetable]] and travels to an enemy, then [[root|roots]] them for 1–1.4 seconds.",
+    "e": "Throws a sapling that waits 30 seconds, chases nearby enemies, and explodes, [[slow|slowing by 45%]] for 2 seconds. It's stronger in bushes.",
+    "r": "Sends a huge wave of roots that [[root|roots]] enemies for 0.75–2.25 seconds (longer the farther it traveled)."
+  },
+  "tipsAgainst": [
+    "Saplings in bushes explode when you get close, so checking bushes helps.",
+    "His ultimate is wide but slow, so moving to the side can dodge it."
+  ],
+  "watchOutFor": [
+    "His W travels to you and roots you."
+  ],
+  "tipsWith": [
+    "Maokai's roots hold enemies still, which sets up your spells."
+  ],
+  "howToPlay": {
+    "combo": "W to root, Q to push them, then R.",
+    "basics": [
+      "Saplings in bushes give vision and a bigger blast.",
+      "R from far away roots for longer.",
+      "W is great for catching enemies."
+    ]
+  }
+}

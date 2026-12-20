@@ -1,6 +1,7 @@
 import { sameCard, type CardRef, type OverlayState } from '@shared/types'
 import { championName } from '../lib/champions'
 import { PHASE_LABELS } from '../lib/cardSections'
+import { usePanelDrag } from '../lib/usePanelDrag'
 import { Portrait } from './Portrait'
 
 export type PanelTab = 'enemies' | 'team'
@@ -21,6 +22,7 @@ interface Props {
  * on a 1080p screen and not fit at all at 125% display scaling.
  */
 export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortraitClick }: Props): React.JSX.Element {
+  const drag = usePanelDrag()
   const hint =
     state.phase === 'inGame' ? (state.pinned ? '📌 F1 unpin' : 'F1 to pin') : 'F1 to hide'
 
@@ -33,14 +35,18 @@ export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortr
         ]
 
   return (
-    <nav className={`panel${joined ? ' panel--joined' : ''}`} aria-label="Teams">
+    <nav className={`panel framed${joined ? ' panel--joined' : ''}`} aria-label="Teams">
       <header className="panel__header">
+        <div className="panel__grip" title="Drag to move up or down · double-click to reset" {...drag}>
+          <span aria-hidden />
+        </div>
         <div className="tabs" role="tablist">
           <TabButton tab="enemies" label="Enemies" current={tab} onSelect={onTabChange} />
           <TabButton tab="team" label="Your team" current={tab} onSelect={onTabChange} />
         </div>
         <span className="panel__phase">{PHASE_LABELS[state.phase]}</span>
       </header>
+      <div className="rule" aria-hidden />
 
       <ul className="panel__list" role="tabpanel" aria-label={tab === 'enemies' ? 'Enemies' : 'Your team'}>
         {slots.map(({ kind, championId }, slot) => {
@@ -64,7 +70,7 @@ export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortr
                 onClick={() => onPortraitClick(card)}
               >
                 <span className="slot__portrait">
-                  <Portrait championId={championId} name={championName(championId)} ddragonVersion={ddragonVersion} size={48} />
+                  <Portrait championId={championId} name={championName(championId)} ddragonVersion={ddragonVersion} size={44} />
                   {isSelf && <span className="you-badge">You</span>}
                 </span>
                 <span className="slot__name">{championName(championId)}</span>
@@ -74,6 +80,7 @@ export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortr
         })}
       </ul>
 
+      <div className="rule" aria-hidden />
       <footer className="panel__hint">{hint}</footer>
     </nav>
   )

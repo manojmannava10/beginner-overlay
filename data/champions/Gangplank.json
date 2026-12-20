@@ -1,0 +1,30 @@
+{
+  "id": "Gangplank",
+  "name": "Gangplank",
+  "summary": "Gangplank is a pirate who plays top lane. He shoots powder kegs to blow up enemies and fires a cannon barrage anywhere on the map.",
+  "abilities": {
+    "passive": "Every few seconds his next attack sets the enemy on fire and gives him [[movespeed|move speed]].",
+    "q": "Shoots a target. Kills give him extra gold.",
+    "w": "Eats citrus, [[cleanse|removing all crowd control]] and [[heal|healing]] (more when he's missing health).",
+    "e": "Places a powder keg. When he shoots it, it explodes for [[physical|physical damage]] that ignores 40% armor and [[slow|slows by 40–80%]] for 2 seconds. Linked kegs explode together.",
+    "r": "Fires cannonballs at any spot on the map for 8 seconds, dealing [[magic|magic damage]] and [[slow|slowing by 30%]]."
+  },
+  "tipsAgainst": [
+    "Keeping away from his kegs, and from the chain they form, avoids most of his damage.",
+    "Your attacks can break his kegs too, which stops the explosion."
+  ],
+  "watchOutFor": [
+    "His ultimate can come from anywhere on the map. Getting out of the cannon rain helps."
+  ],
+  "tipsWith": [
+    "Gangplank's ultimate can help in any fight, even far from him."
+  ],
+  "howToPlay": {
+    "combo": "E to place a keg, then Q the keg to blow it up on enemies.",
+    "basics": [
+      "Chaining kegs together makes huge explosions.",
+      "Last-hitting with Q gives extra gold.",
+      "W removes stuns and slows."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Talon",
+  "name": "Talon",
+  "summary": "Talon is an assassin who plays mid or jungle. He jumps over walls to roam fast and makes his targets bleed.",
+  "abilities": {
+    "passive": "Hitting a champion with three spells makes his next attack cause a heavy bleed.",
+    "q": "Leaps to a target for [[physical|physical damage]]. Up close, it crits instead. Kills [[heal]] him.",
+    "w": "Throws blades out and back. On the way back they [[slow|slow by 40–60%]] for 1 second.",
+    "e": "Vaults over the nearest wall or terrain.",
+    "r": "Throws a ring of blades, gains [[movespeed|40–70% move speed]], and turns [[invisible]] for 2.5 seconds. The blades return to him, hitting again."
+  },
+  "tipsAgainst": [
+    "Wards at the edges of your lane help spot him jumping over walls.",
+    "Staying near your team makes his burst less deadly."
+  ],
+  "watchOutFor": [
+    "After three of his spells hit you, his next attack causes a big bleed."
+  ],
+  "tipsWith": [
+    "Talon roams to other lanes often. Being ready when he arrives helps."
+  ],
+  "howToPlay": {
+    "combo": "W, then Q to leap in, attack to bleed, then R.",
+    "basics": [
+      "E over walls lets you roam quickly.",
+      "Three spells start the bleed.",
+      "R can make you vanish to escape."
+    ]
+  }
+}

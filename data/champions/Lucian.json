@@ -1,0 +1,30 @@
+{
+  "id": "Lucian",
+  "name": "Lucian",
+  "summary": "Lucian is a gunslinger who plays bottom or mid. He shoots twice after each spell and dashes a lot.",
+  "abilities": {
+    "passive": "After each spell, his next attack fires twice. Being healed or shielded by an ally powers up his next attacks.",
+    "q": "Fires a beam through a target for [[physical|physical damage]].",
+    "w": "Fires a shot that explodes for [[magic|magic damage]] and marks enemies. Hitting marked enemies gives him a burst of [[movespeed|move speed]].",
+    "e": "[[dash|Dashes]] a short distance. His double shots lower its cooldown.",
+    "r": "Fires many shots in a direction for 3 seconds, each dealing [[physical|physical damage]] to the first enemy hit."
+  },
+  "tipsAgainst": [
+    "He's easier to catch once his dash (E) is used.",
+    "Minions in front of you block his ultimate's shots."
+  ],
+  "watchOutFor": [
+    "He hits very hard in the early game, so lane fights with him are risky."
+  ],
+  "tipsWith": [
+    "Lucian is strong early, and shields or heals on him make his attacks stronger."
+  ],
+  "howToPlay": {
+    "combo": "E, attack, Q, attack, W, attack.",
+    "basics": [
+      "An attack after every spell gets you the double shot.",
+      "E can dodge skillshots.",
+      "R is good for chasing a fleeing enemy."
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+# Packaging for the Windows tester build: `npm run dist:win` (see TESTING.md).
+# Unsigned: we have no code-signing certificate, so Windows SmartScreen will warn.
+appId: com.beginneroverlay.app
+productName: Beginner Overlay # working name, same as APP_NAME in src/shared/constants.ts
+
+directories:
+  output: dist
+
+# Only the built app. src/, data/ (Vite bundles the champion JSON into out/renderer), tests,
+# scripts and docs stay out. Production dependencies under node_modules are added automatically.
+files:
+  - out/**/*
+  - '!**/*.map'
+  - package.json
+  # React is bundled into out/renderer by Vite; main only requires electron and uiohook-napi.
+  - '!node_modules/{react,react-dom,scheduler}/**'
+  # uiohook-napi: keep only its JS and the win32-x64 prebuild (no C sources, no other platforms).
+  - '!node_modules/uiohook-napi/{libuiohook,src,binding.gyp,README.md}'
+  - '!node_modules/uiohook-napi/prebuilds/{darwin-*,linux-*,win32-arm64}/**'
+  # koffi is only loaded on macOS (src/main/macPanel.ts), so the Windows build leaves it out.
+  # A future macOS build must keep it and asarUnpack its darwin binaries.
+  - '!node_modules/koffi/**'
+
+# Native .node files can't load from inside app.asar, so unpack the prebuild next to it.
+asarUnpack:
+  - node_modules/uiohook-napi/prebuilds/win32-x64/**
+
+# uiohook-napi is N-API and ships prebuilds: never rebuild native modules (a Mac can't compile
+# a Windows binary anyway).
+npmRebuild: false
+nodeGypRebuild: false
+buildDependenciesFromSource: false
+
+win:
+  target:
+    - target: portable
+      arch: [x64]
+
+portable:
+  artifactName: Beginner-Overlay-${version}-portable-x64.${ext}

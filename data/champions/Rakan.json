@@ -1,0 +1,30 @@
+{
+  "id": "Rakan",
+  "name": "Rakan",
+  "summary": "Rakan is a charming bird support. He dashes into enemies to knock them up, then dashes back to protect his allies.",
+  "abilities": {
+    "passive": "Gets a [[shield]] every so often.",
+    "q": "Throws a feather for [[magic|magic damage]]. If it hits a champion, he and nearby allies [[heal]] a little after 3 seconds.",
+    "w": "[[dash|Dashes]] to a spot and leaps, [[knockup|knocking up]] enemies for 1 second.",
+    "e": "[[dash|Flies]] to an ally and gives them a [[shield]]. He can do it twice.",
+    "r": "Gains [[movespeed|75% move speed]] for 4 seconds and [[charm|charms]] each enemy he touches for 1–1.5 seconds."
+  },
+  "tipsAgainst": [
+    "Spreading out makes his ultimate and W hit fewer of you.",
+    "A stun when he dashes in can stop his combo."
+  ],
+  "watchOutFor": [
+    "His ultimate charms everyone he runs past."
+  ],
+  "tipsWith": [
+    "Rakan can fly to you with E and shield you, so staying in his range helps."
+  ],
+  "howToPlay": {
+    "combo": "R to run in, W to knock up, then E back to an ally.",
+    "basics": [
+      "W or R is how you start fights.",
+      "E is your way back to safety.",
+      "Hitting Q on champions heals your allies."
+    ]
+  }
+}

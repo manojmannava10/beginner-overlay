@@ -1,0 +1,30 @@
+{
+  "id": "Yorick",
+  "name": "Yorick",
+  "summary": "Yorick is a gravedigger who plays top. He raises ghouls and a maiden to push lanes and break towers.",
+  "abilities": {
+    "passive": "Can raise ghouls that attack nearby enemies.",
+    "q": "His next attack hits harder and [[heal|heals]] him. It can leave a grave; with 3 graves, he can raise ghouls.",
+    "w": "Summons a ring of spirits that blocks enemies (but not allies) for 4 seconds.",
+    "e": "Throws mist for [[magic|magic damage]] that [[slow|slows by 30%]], lowers [[armorshred|armor by 13–25%]], and sends his ghouls at the target.",
+    "r": "Summons the Maiden of the Mist, who fights with him, raises ghouls, and can be sent down a lane on her own."
+  },
+  "tipsAgainst": [
+    "Area spells clear his ghouls, which lowers his damage a lot.",
+    "Attacking his wall (W) breaks you out of it."
+  ],
+  "watchOutFor": [
+    "His wall ring traps you with him and his ghouls."
+  ],
+  "tipsWith": [
+    "Yorick pushes lanes well, so letting him take a side lane pulls enemies toward him."
+  ],
+  "howToPlay": {
+    "combo": "E to mark, W to trap, then attack with Q.",
+    "basics": [
+      "Raising ghouls before fighting adds lots of damage.",
+      "R's maiden can push a lane on her own.",
+      "W traps enemies with you."
+    ]
+  }
+}

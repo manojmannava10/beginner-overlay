@@ -1,0 +1,30 @@
+{
+  "id": "Skarner",
+  "name": "Skarner",
+  "summary": "Skarner is a giant scorpion tank who plays jungle or top. He charges through walls, drags enemies, and grabs them with his tails.",
+  "abilities": {
+    "passive": "His attacks and spells add quake stacks. At max stacks, enemies take [[magic|magic damage]] based on their max health.",
+    "q": "Rips up a boulder: his next 3 attacks gain [[attackspeed|20–40% attack speed]], and the last [[slow|slows by 40%]]. He can throw the boulder instead to slow.",
+    "w": "Gets a [[shield]] and makes an earthquake that deals [[magic|magic damage]] and [[slow|slows]] nearby enemies.",
+    "e": "Charges forward through walls. A champion he runs into is dragged along, and [[stun|stunned]] for 1.1 seconds if he slams them into a wall.",
+    "r": "Lashes his tails forward, [[suppress|suppressing]] up to 3 champions for 1.5 seconds and dragging them with him."
+  },
+  "tipsAgainst": [
+    "Staying away from walls makes his E stun much harder.",
+    "His ultimate grabs the first 3 champions it hits, so spreading out helps."
+  ],
+  "watchOutFor": [
+    "His ultimate drags you toward his team."
+  ],
+  "tipsWith": [
+    "Skarner can drag enemies into your team. Being ready to fight when he does helps."
+  ],
+  "howToPlay": {
+    "combo": "E to slam into a wall, W, Q, then R.",
+    "basics": [
+      "E through walls surprises enemies.",
+      "R works best on carries.",
+      "W protects you as you dive in."
+    ]
+  }
+}

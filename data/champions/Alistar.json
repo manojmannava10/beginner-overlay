@@ -1,0 +1,30 @@
+{
+  "id": "Alistar",
+  "name": "Alistar",
+  "summary": "Alistar is a big minotaur tank who plays support. He knocks enemies into the air, pushes them around, and becomes very hard to kill with his ultimate.",
+  "abilities": {
+    "passive": "Stunning or moving enemy champions charges a roar that [[heal|heals]] him and nearby allies.",
+    "q": "Smashes the ground, [[knockup|knocking up]] nearby enemies for 1 second and dealing [[magic|magic damage]].",
+    "w": "Rams an enemy, [[knockback|knocking them back]] and dealing [[magic|magic damage]].",
+    "e": "Tramples the ground for 5 seconds, hurting nearby enemies. After 5 hits on champions, his next attack [[stun|stuns]] for 1 second.",
+    "r": "Instantly [[cleanse|removes all crowd control]] on himself and takes [[damagereduction|55–75% less damage]] for 7 seconds."
+  },
+  "tipsAgainst": [
+    "Spreading out from your teammates means his knock-up (Q) can only catch one of you.",
+    "Having your back to your own tower is safer, since his headbutt (W) can push you toward his team."
+  ],
+  "watchOutFor": [
+    "When Alistar dashes at you, a headbutt and knock-up usually follow. Keeping your distance helps."
+  ],
+  "tipsWith": [
+    "Alistar starts fights by knocking enemies up. That's a great moment to hit them."
+  ],
+  "howToPlay": {
+    "combo": "W to headbutt, then Q right away while you slide into them to knock them up.",
+    "basics": [
+      "Pressing Q quickly after W lands is what makes the combo work.",
+      "Your ultimate is best when the enemy team is focusing you.",
+      "W can also push enemies away from your carry."
+    ]
+  }
+}

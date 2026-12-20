@@ -1,33 +1,33 @@
 {
   "id": "Garen",
   "name": "Garen",
-  "summary": "Garen is a simple, tough fighter with a big sword. He runs at enemies, spins to hit everyone around him, and finishes them with a giant sword from the sky. He's a great first champion to learn.",
+  "summary": "Garen is a sturdy warrior with a big sword, usually played in the top lane. He's simple to play: he runs in, spins, and finishes enemies with a giant sword from the sky.",
   "abilities": {
-    "passive": "If he hasn't been hurt for a few seconds, Garen slowly heals.",
-    "q": "Gets a burst of speed. His next attack hits harder and stops the enemy from using spells for a moment.",
-    "w": "Gets a bit tougher over time as he kills enemies. When used, he takes less damage for a short time and gets a shield.",
-    "e": "Spins his sword for a few seconds, hurting every enemy around him.",
-    "r": "Drops a giant sword on one enemy. It hurts more the less health they have left."
+    "passive": "If he hasn't taken damage for a few seconds, he slowly [[heal|heals]] a part of his max health each second.",
+    "q": "Removes [[slow|slows]] on himself and gains [[movespeed|35% move speed]]. His next attack [[silence|silences]] the target for 1.5 seconds and deals extra [[physical|physical damage]].",
+    "w": "Slowly gains [[resists|armor and magic resist]] as he kills units. When used, he takes [[damagereduction|25–41% less damage]] for 4 seconds and gets a [[shield]] and [[tenacity|60% tenacity]] for a moment.",
+    "e": "Spins his sword for 3 seconds, dealing [[physical|physical damage]] to everyone around him. Champions hit by 6 spins lose [[armorshred|25% armor]] for 6 seconds.",
+    "r": "Drops a giant sword on one enemy, dealing [[true|true damage]] plus 25–35% of their missing health. The lower their health, the more it hurts."
   },
   "tipsAgainst": [
-    "Garen has no ranged attacks. Keep your distance and hit him from range.",
-    "Walk away while he spins (E). The spin ends after a few seconds.",
-    "Slows and stuns stop him from running you down."
+    "Ranged champions can often hit him from a distance before his speed boost (Q) brings him close.",
+    "Fighting him outside his spin (E) tends to work better, since standing in it lowers your armor.",
+    "Damaging him every few seconds stops his passive healing, which can make long trades easier."
   ],
   "watchOutFor": [
-    "His Q stops you from using spells for a moment. Don't count on a spell to escape once he reaches you.",
-    "His ultimate hurts more the lower your health is. Back off when you're low."
+    "His ultimate deals more damage the lower your health is. Backing off early when you're low can keep you safe.",
+    "His Q [[silence|silences]] you, so your abilities may not be there to escape right after he hits you."
   ],
   "tipsWith": [
-    "Garen runs in fast with his Q. Follow him into fights.",
-    "Help him get enemies low. His ultimate is great for finishing them."
+    "Garen is good at walking into fights first and soaking damage. Following him in can work well.",
+    "His ultimate finishes low enemies, so damaging an enemy he's chasing often sets up a kill for him."
   ],
   "howToPlay": {
-    "combo": "Q to run in and hit them, E to spin, then R to finish them when they're low.",
+    "combo": "Q to run in and [[silence]], E to spin, then R once they're low.",
     "basics": [
-      "Step out of fights for a few seconds so your passive can heal you.",
-      "Use W right before you take a lot of damage.",
-      "Use your ultimate (R) only when the enemy is low. It does much more damage then."
+      "Stepping out of fights for a few seconds lets your passive heal you, which helps a lot in lane.",
+      "W is often best saved for when the enemy uses their big damage, since it only lasts a few seconds.",
+      "R hits harder on low-health enemies, so it tends to work best as a finisher."
     ]
   }
 }

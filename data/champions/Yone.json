@@ -1,0 +1,30 @@
+{
+  "id": "Yone",
+  "name": "Yone",
+  "summary": "Yone is a swordsman who plays mid or top. He leaves his body to fight as a spirit, then snaps back to where he started.",
+  "abilities": {
+    "passive": "Every second attack deals [[magic|magic damage]], and his crit chance is higher.",
+    "q": "Stabs for [[physical|physical damage]]. After two hits, the next [[dash|dashes]] with a wave that [[knockup|knocks up]] for 0.75 seconds.",
+    "w": "Cleaves in a cone for damage based on enemies' max health and gets a [[shield]].",
+    "e": "Leaves his body as a spirit for 5 seconds with [[movespeed|10–30% move speed]]. When it ends, he snaps back and deals part of his damage again.",
+    "r": "Strikes everyone in a line, then [[blink|teleports]] behind the last champion hit and [[knockup|knocks them up]] toward him."
+  },
+  "tipsAgainst": [
+    "His body stays where he started his E, and he snaps back there when it ends.",
+    "Spreading out keeps his ultimate from hitting several of you."
+  ],
+  "watchOutFor": [
+    "His ultimate knocks up everyone in its line."
+  ],
+  "tipsWith": [
+    "Yone's ultimate starts fights, so following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, Q, Q to dash and knock up, then R.",
+    "basics": [
+      "E lets you dive and snap back to safety.",
+      "R works best on groups.",
+      "W gives you a shield in trades."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "AurelionSol",
+  "name": "Aurelion Sol",
+  "summary": "Aurelion Sol is a space dragon mage who plays mid lane. He collects stardust over the game, which makes his spells grow bigger and stronger.",
+  "abilities": {
+    "passive": "His damaging spells collect stardust from enemies. Stardust permanently makes all his spells stronger.",
+    "q": "Breathes starfire at the first enemy for [[magic|magic damage]] every second, and half that to enemies near them.",
+    "w": "Flies in a direction over walls. While flying, his breath (Q) has no time limit and hurts more. Takedowns refund most of the cooldown.",
+    "e": "Creates a black hole for 5 seconds that deals [[magic|magic damage]] and [[pull|pulls]] enemies to the middle. Weak enemies in the very center are [[execute|executed]].",
+    "r": "Drops a star that deals [[magic|magic damage]] and [[stun|stuns]] for 1 second. With enough stardust, it becomes a huge star that [[knockup|knocks up]] for 1 second and sends out a shockwave."
+  },
+  "tipsAgainst": [
+    "Leaving his black hole (E) quickly avoids being pulled to the middle.",
+    "He's much weaker early, so pressuring him then can slow down his stardust."
+  ],
+  "watchOutFor": [
+    "His falling star (R) lands after a short delay. Moving out of the circle on the ground dodges it."
+  ],
+  "tipsWith": [
+    "Aurelion Sol is weak early and very strong late, so helping him stay safe early pays off."
+  ],
+  "howToPlay": {
+    "combo": "E to pull them in, R on top of them, then hold Q.",
+    "basics": [
+      "Hitting champions with Q and E gives the most stardust.",
+      "W can fly you over walls to escape or to join fights.",
+      "You keep getting stronger, so long games favor you."
+    ]
+  }
+}

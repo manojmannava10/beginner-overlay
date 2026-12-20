@@ -1,0 +1,30 @@
+{
+  "id": "Aphelios",
+  "name": "Aphelios",
+  "summary": "Aphelios is a bottom lane marksman with five different moon guns. He holds two at a time, and each gun has its own ability.",
+  "abilities": {
+    "passive": "Instead of ranking up a normal skill, he picks bonus attack damage, [[attackspeed|attack speed]], or lethality as he levels.",
+    "q": "Each gun has its own ability: a long-range shot, a [[heal|healing]] scythe, a [[slow|slowing]] cannon that can [[root]], a bouncing flamethrower, or a turret.",
+    "w": "Swaps between his main gun and his side gun.",
+    "e": "Shows which gun comes next. Guns run out of ammo and switch out on their own.",
+    "r": "Fires a moonlight blast that hits nearby enemies for [[physical|physical damage]], then hits each champion with his current gun's special attack."
+  },
+  "tipsAgainst": [
+    "Watching which gun he holds helps: the red gun [[heal|heals]] him, so fights against it tend to be harder.",
+    "He has no dash, so catching him out of position works well."
+  ],
+  "watchOutFor": [
+    "His purple gun can [[root]] you after [[slow|slowing]] you. Stepping back when it's out keeps you safe."
+  ],
+  "tipsWith": [
+    "Aphelios has no escape, so staying close to protect him pays off."
+  ],
+  "howToPlay": {
+    "combo": "Use your current gun's Q, swap guns (W), then use the other gun's Q.",
+    "basics": [
+      "Each gun is good at different things, and learning them is most of the challenge.",
+      "Spending ammo on a gun you don't need brings the next one sooner.",
+      "Standing behind your team matters, since you have no dash."
+    ]
+  }
+}

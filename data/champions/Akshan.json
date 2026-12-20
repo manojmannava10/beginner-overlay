@@ -1,0 +1,30 @@
+{
+  "id": "Akshan",
+  "name": "Akshan",
+  "summary": "Akshan is a fast, ranged champion who plays mid or top. He swings around walls with a rope and can bring dead teammates back by taking down the enemy who killed them.",
+  "abilities": {
+    "passive": "Every third hit deals extra damage, and gives him a [[shield]] against champions. His attacks fire twice; canceling the second shot gives him [[movespeed|move speed]] instead.",
+    "q": "Throws a boomerang that deals [[physical|physical damage]] out and back. Hitting champions gives him [[movespeed|20% move speed]] that fades.",
+    "w": "Becomes [[camouflage|camouflaged]] near walls and bushes. Enemies who killed his allies are marked; taking them down revives those allies.",
+    "e": "Fires a rope at a wall and swings around it, shooting the nearest enemy for [[physical|physical damage]]. Takedowns reset its cooldown.",
+    "r": "Locks onto a champion and charges up to 5–7 bullets, then fires them. Each bullet deals more [[physical|physical damage]] the lower the target's health."
+  },
+  "tipsAgainst": [
+    "Hitting him with a stun or knock-up while he swings (E) cuts the swing short.",
+    "Minions and allies between you and him can block bullets from his ultimate."
+  ],
+  "watchOutFor": [
+    "If you killed one of his teammates, you're marked. If he takes you down, that teammate comes back to life."
+  ],
+  "tipsWith": [
+    "If you die, Akshan can bring you back by taking down the enemy who killed you."
+  ],
+  "howToPlay": {
+    "combo": "Q to hit them, attack twice, then E around a wall to keep shooting.",
+    "basics": [
+      "Your boomerang (Q) can hit minions and a champion at the same time.",
+      "Swinging (E) around walls works for escaping as well as chasing.",
+      "Hunting marked enemies brings your teammates back to life."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Anivia",
+  "name": "Anivia",
+  "summary": "Anivia is an ice bird mage who plays mid lane. She slows everything around her with a big storm and can block paths with an ice wall.",
+  "abilities": {
+    "passive": "When she would die, she turns into an egg. If the egg survives, she [[revive|comes back to life]] with full health.",
+    "q": "Fires a slow chunk of ice that deals [[magic|magic damage]] and [[slow|slows]]. At the end, or when used again, it bursts and [[stun|stuns]] for 1.1–1.5 seconds.",
+    "w": "Creates a wall of ice for 5 seconds that blocks movement.",
+    "e": "Blasts one enemy for [[magic|magic damage]]. It does double damage to chilled enemies (hit by her Q or standing in her storm).",
+    "r": "Creates a storm that [[slow|slows by 20–40%]] and deals [[magic|magic damage]]. Once fully grown, it slows by 30–60% and hurts more."
+  },
+  "tipsAgainst": [
+    "Breaking her egg before it hatches is often the key to beating her.",
+    "Her ice chunk (Q) is slow, so moving sideways usually dodges it.",
+    "Walking through narrow jungle paths alone is risky, since her wall (W) can trap you."
+  ],
+  "watchOutFor": [
+    "Her E does double damage if you're chilled. Leaving her storm quickly saves a lot of health."
+  ],
+  "tipsWith": [
+    "Anivia's wall (W) can trap enemies or block them from chasing you."
+  ],
+  "howToPlay": {
+    "combo": "Q to stun, then E for double damage while they're chilled.",
+    "basics": [
+      "Pressing Q again when the ice is on an enemy stuns them.",
+      "Turning your storm off when no one is inside saves mana.",
+      "W can block enemies from escaping, or from chasing you."
+    ]
+  }
+}

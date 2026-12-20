@@ -1,0 +1,30 @@
+{
+  "id": "Chogath",
+  "name": "Cho'Gath",
+  "summary": "Cho'Gath is a giant void monster who plays top lane. He grows bigger every time he eats an enemy with his ultimate.",
+  "abilities": {
+    "passive": "Killing a unit [[heal|heals]] him and restores mana.",
+    "q": "The ground bursts after a short delay, [[knockup|knocking up]] and [[slow|slowing]] enemies and dealing [[magic|magic damage]].",
+    "w": "Screams in a cone, [[silence|silencing]] enemies and dealing [[magic|magic damage]].",
+    "e": "His next 3 attacks shoot spikes in a line that deal [[magic|magic damage]] and [[slow|slow by 30–50%]].",
+    "r": "Eats a target, dealing big [[true|true damage]]. If it kills, he grows bigger and gains [[heal|80–160 max health]] per stack."
+  },
+  "tipsAgainst": [
+    "The ground cracks before his Q goes off, so stepping out of the circle avoids the knock-up.",
+    "His ultimate deals huge damage, so fighting him at low health is risky."
+  ],
+  "watchOutFor": [
+    "His ultimate deals heavy [[true|true damage]] and can finish you if you're low."
+  ],
+  "tipsWith": [
+    "Cho'Gath's Q knocks up groups. Hitting them while they're in the air works well."
+  ],
+  "howToPlay": {
+    "combo": "Q to knock up, W to silence, attack, then R to finish.",
+    "basics": [
+      "Using R on big monsters and champions makes you grow.",
+      "Aiming Q where the enemy will walk lands more often.",
+      "Killing minions heals you, which helps in lane."
+    ]
+  }
+}

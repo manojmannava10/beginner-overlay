@@ -1,0 +1,30 @@
+{
+  "id": "Graves",
+  "name": "Graves",
+  "summary": "Graves is an outlaw with a shotgun who plays jungle. His attacks spread out like a shotgun blast, and he reloads after two shots.",
+  "abilities": {
+    "passive": "Fires two shells before reloading. Each shot sprays 4 bullets that can't pass through units, so he hits hardest up close.",
+    "q": "Fires a round that explodes after 1 second (or when it hits a wall), dealing [[physical|physical damage]] along its path twice.",
+    "w": "Throws smoke for 4 seconds that [[slow|slows by 50%]] and [[nearsight|blocks the vision]] of enemies inside.",
+    "e": "[[dash|Dashes]] and reloads one shell. Each use stacks extra [[resists|armor and magic resist]].",
+    "r": "Fires an explosive shell that knocks him backward. It deals big [[physical|physical damage]] to the first enemy, then explodes in a cone."
+  },
+  "tipsAgainst": [
+    "His shotgun is weak from far away, so fighting him at range works better.",
+    "Walking out of his smoke (W) brings your vision back."
+  ],
+  "watchOutFor": [
+    "Graves does big damage up close. Keeping him from getting right next to you helps."
+  ],
+  "tipsWith": [
+    "Graves is strong in early fights, so joining his skirmishes can win them."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, attack, Q, attack, then R.",
+    "basics": [
+      "You deal the most damage up close.",
+      "E reloads you and stacks armor, so using it often pays off.",
+      "W can blind enemies before a fight."
+    ]
+  }
+}

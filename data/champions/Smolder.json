@@ -1,0 +1,30 @@
+{
+  "id": "Smolder",
+  "name": "Smolder",
+  "summary": "Smolder is a young dragon marksman who plays bottom. He stacks up power, and his fire breath gets much stronger over the game.",
+  "abilities": {
+    "passive": "Hitting champions with spells and killing with Q gives stacks that permanently power up his spells.",
+    "q": "Breathes fire on a target. With more stacks, it splashes, sends explosions, and eventually burns and can [[execute]] low champions.",
+    "w": "Sneezes fire that [[slow|slows by 35%]] for 1.5 seconds and explodes on champions.",
+    "e": "Flies over walls for 1.25 seconds with [[movespeed|75% move speed]], firing at the lowest-health enemy.",
+    "r": "His mom breathes fire from above. Enemies in the center are [[slow|slowed by 40%]] for 2 seconds. If it hits Smolder, it [[heal|heals]] him."
+  },
+  "tipsAgainst": [
+    "He's weak early, so pressuring him before he stacks pays off.",
+    "He's easier to catch once his flight (E) is used."
+  ],
+  "watchOutFor": [
+    "His mom's fire (R) can come from very far away."
+  ],
+  "tipsWith": [
+    "Smolder needs time to stack. Giving him a safe lane helps him reach his power."
+  ],
+  "howToPlay": {
+    "combo": "W to slow, Q, then R.",
+    "basics": [
+      "Q last hits build your stacks.",
+      "E can fly you over walls to escape.",
+      "R can heal you if you stand in it."
+    ]
+  }
+}

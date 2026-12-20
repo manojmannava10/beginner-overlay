@@ -1,0 +1,30 @@
+{
+  "id": "Sylas",
+  "name": "Sylas",
+  "summary": "Sylas is a rebel mage who plays mid or jungle. He chains himself to enemies and can steal their ultimates to use against them.",
+  "abilities": {
+    "passive": "After each spell, his next attack swings his chains around him for extra [[magic|magic damage]].",
+    "q": "Lashes two chains for [[magic|magic damage]] and [[slow|slows by 15–35%]]. Where they cross, it explodes.",
+    "w": "Lunges at an enemy for [[magic|magic damage]] and [[heal|heals]], more when his health is low.",
+    "e": "[[dash|Dashes]], then throws a chain that pulls him to the first enemy, [[knockup|knocking them up]] for 0.5 seconds.",
+    "r": "Steals an enemy champion's ultimate so he can use it himself."
+  },
+  "tipsAgainst": [
+    "He may be carrying an ultimate stolen from your team.",
+    "He's easier to catch once his two-part dash (E) is used."
+  ],
+  "watchOutFor": [
+    "His W heals a lot when he's low, so a fight isn't won until he's down."
+  ],
+  "tipsWith": [
+    "Sylas can use the enemy's best ultimate, which can win team fights."
+  ],
+  "howToPlay": {
+    "combo": "E to dash, E again to chain in, Q, attack, then W.",
+    "basics": [
+      "Stealing the ultimate that helps your team most pays off.",
+      "W heals more when you're low.",
+      "Attacking between spells uses your chain swing."
+    ]
+  }
+}

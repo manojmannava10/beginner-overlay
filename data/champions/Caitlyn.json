@@ -1,0 +1,30 @@
+{
+  "id": "Caitlyn",
+  "name": "Caitlyn",
+  "summary": "Caitlyn is a sheriff with a long-range rifle who plays bottom lane. She has very long attack range and sets traps.",
+  "abilities": {
+    "passive": "Every few attacks she fires a headshot for extra damage. Enemies caught in her trap or net get a headshot from twice as far.",
+    "q": "Fires a piercing shot in a line for [[physical|physical damage]], which widens after the first hit.",
+    "w": "Places a trap that [[root|roots]] the first champion who steps on it for 1.5 seconds and [[reveal|reveals]] them.",
+    "e": "Fires a net that knocks her backward and [[slow|slows]] the target by 50% for 1 second.",
+    "r": "Aims at one champion from far away, then fires a big shot for [[physical|physical damage]]. Other enemy champions can step in to block it."
+  },
+  "tipsAgainst": [
+    "Her traps sit on the ground for a long time, so watching where you step helps a lot.",
+    "A tanky teammate can block her ultimate by stepping in front of the shot."
+  ],
+  "watchOutFor": [
+    "Her traps hold you in place, and she gets a free headshot right after."
+  ],
+  "tipsWith": [
+    "Caitlyn has long range, so letting her shoot from behind you plays to her strength."
+  ],
+  "howToPlay": {
+    "combo": "W to trap, E to net them, then Q.",
+    "basics": [
+      "Your long range lets you hit enemies who can't hit you back.",
+      "Traps work well in bushes and under enemies who are stuck.",
+      "E can jump you away from danger."
+    ]
+  }
+}

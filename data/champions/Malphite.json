@@ -1,33 +1,30 @@
 {
   "id": "Malphite",
   "name": "Malphite",
-  "summary": "Malphite is a tough rock monster. He's very hard to hurt with attacks and can charge into the enemy team to knock everyone into the air.",
+  "summary": "Malphite is a giant made of rock, usually played in the top lane. He's very tough against physical damage and can slam into the whole enemy team.",
   "abilities": {
-    "passive": "Gets a rock shield when he hasn't been hurt for a while.",
-    "q": "Throws a rock at an enemy. It hurts and slows them, and he gets their speed.",
-    "w": "Gets tougher. When used, his next attacks hit harder and also hurt enemies near the target.",
-    "e": "Slams the ground, hurting nearby enemies and making their attacks slower.",
-    "r": "Charges to a spot, knocking every enemy there up into the air."
+    "passive": "Has a rock [[shield]] worth 10% of his max health. It comes back if he isn't hit for a few seconds.",
+    "q": "Throws a rock that deals [[magic|magic damage]] and [[slow|slows by 20–40%]] for 3 seconds. He gains the speed he stole as [[movespeed|move speed]].",
+    "w": "Gains [[resists|10–30% extra armor]] (much more while his shield is up). When used, his attacks send out aftershocks for 5 seconds.",
+    "e": "Slams the ground for [[magic|magic damage]] and lowers nearby enemies' [[attackspeed|attack speed by 30–50%]] for 3 seconds.",
+    "r": "Charges forward, [[unstoppable]], and [[knockup|knocks up]] everyone where he lands for 1.5 seconds."
   },
   "tipsAgainst": [
-    "Spread out so his ultimate can't knock up your whole team.",
-    "He's very tough against attacks. Magic damage works better against him.",
-    "Hit his rock shield to break it before a real fight starts."
+    "Spreading out keeps his ultimate from hitting your whole team.",
+    "Magic damage works much better against him than physical damage."
   ],
   "watchOutFor": [
-    "His ultimate charges in from far away and knocks up everyone it hits.",
-    "His ground slam (E) makes your attacks slower."
+    "His ultimate can come from far away and knock up many people at once."
   ],
   "tipsWith": [
-    "When Malphite charges in with his ultimate, follow up right away while enemies are in the air.",
-    "Let him go first in fights. He's built to take hits."
+    "When Malphite uses his ultimate, the enemies around him are stuck in the air. Area spells work great right then."
   ],
   "howToPlay": {
-    "combo": "R to charge in and knock them up, E to slam the ground, then Q anyone running away.",
+    "combo": "R into the group, then E to slow their attacks, then Q.",
     "basics": [
-      "Use Q from range to hurt and slow enemies before a fight.",
-      "Your shield comes back if you avoid damage for a while.",
-      "Aim your ultimate at a group of enemies, not just one."
+      "Q is a safe way to poke enemies in lane.",
+      "R works best when several enemies are close together.",
+      "Against attack-based champions, E lowers their damage a lot."
     ]
   }
 }

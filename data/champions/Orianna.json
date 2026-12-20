@@ -1,0 +1,30 @@
+{
+  "id": "Orianna",
+  "name": "Orianna",
+  "summary": "Orianna is a clockwork mage who plays mid. She controls a ball that she can send anywhere and pull enemies with.",
+  "abilities": {
+    "passive": "Her attacks deal extra [[magic|magic damage]], more with each hit on the same target.",
+    "q": "Sends her ball to a spot, dealing [[magic|magic damage]] along the way.",
+    "w": "The ball pulses for [[magic|magic damage]] and leaves a field for 3 seconds that [[slow|slows enemies by 20–40%]] and gives allies [[movespeed|20–40% move speed]].",
+    "e": "Sends the ball to an ally, giving them a [[shield]]. While the ball is on them, they have extra [[resists|armor and magic resist]].",
+    "r": "The ball releases a shockwave that deals [[magic|magic damage]] and [[pull|pulls]] nearby enemies toward it."
+  },
+  "tipsAgainst": [
+    "Staying away from her ball keeps you safe from all her spells.",
+    "When the ball is on her ally, her ultimate can come from wherever that ally goes."
+  ],
+  "watchOutFor": [
+    "Her ultimate pulls everyone near the ball."
+  ],
+  "tipsWith": [
+    "If Orianna puts her ball on you, diving into enemies lets her ultimate hit them."
+  ],
+  "howToPlay": {
+    "combo": "Q to move the ball into them, W, then R.",
+    "basics": [
+      "Most of your spells happen where the ball is.",
+      "E on a diving ally can set up a big ultimate.",
+      "R is strongest on groups."
+    ]
+  }
+}

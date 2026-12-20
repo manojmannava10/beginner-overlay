@@ -1,0 +1,30 @@
+{
+  "id": "Lissandra",
+  "name": "Lissandra",
+  "summary": "Lissandra is an ice witch who plays mid. She roots enemies, teleports with ice, and can freeze herself to avoid damage.",
+  "abilities": {
+    "passive": "Enemy champions who die near her become frozen thralls that [[slow]] nearby enemies, then shatter for [[magic|magic damage]].",
+    "q": "Throws an ice spear that shatters on the first enemy, dealing [[magic|magic damage]] and [[slow|slowing]] them and those behind for 1.5 seconds.",
+    "w": "[[root|Roots]] nearby enemies for 1.25–1.65 seconds and deals [[magic|magic damage]].",
+    "e": "Sends an ice claw for [[magic|magic damage]]. Using it again [[blink|teleports]] her to the claw.",
+    "r": "On an enemy: [[stun|stuns]] them for 1.5 seconds. On herself: [[stasis]] for 2.5 seconds and a [[heal]]. Either way, ice spreads that [[slow|slows]] enemies."
+  },
+  "tipsAgainst": [
+    "Her ice claw (E) shows where she can teleport.",
+    "Spreading out means her W roots fewer people."
+  ],
+  "watchOutFor": [
+    "Her ultimate can freeze you in place. Keeping distance when it's ready helps."
+  ],
+  "tipsWith": [
+    "Lissandra can freeze an enemy in place, which is a great time to hit them."
+  ],
+  "howToPlay": {
+    "combo": "E to move in, R on an enemy, then W and Q.",
+    "basics": [
+      "E works for starting fights or escaping.",
+      "R on yourself when you're low can save you.",
+      "W roots everyone around you."
+    ]
+  }
+}

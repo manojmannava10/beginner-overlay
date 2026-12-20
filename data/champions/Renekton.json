@@ -1,0 +1,30 @@
+{
+  "id": "Renekton",
+  "name": "Renekton",
+  "summary": "Renekton is a crocodile fighter who plays top. He builds fury to power up his spells and is very strong early.",
+  "abilities": {
+    "passive": "Builds fury by attacking (faster when low). With enough fury, his next spell is powered up.",
+    "q": "Swings around him for [[physical|physical damage]] and [[heal|heals]], more per champion hit.",
+    "w": "His next attack hits twice and [[stun|stuns]] for 0.75 seconds. With fury, it hits three times, breaks [[shield|shields]], and stuns for 1.5 seconds.",
+    "e": "[[dash|Dashes]], and can dash again if he hit someone. With fury, the second dash lowers [[armorshred|armor by 25–35%]].",
+    "r": "Grows bigger for 15 seconds, gaining [[heal|300–700 max health]] and dealing [[magic|magic damage]] around him."
+  },
+  "tipsAgainst": [
+    "He's strongest early, so playing safely in lane at the start helps.",
+    "His fury bar shows when his next spell is powered up."
+  ],
+  "watchOutFor": [
+    "His W stuns you, for longer when he has fury."
+  ],
+  "tipsWith": [
+    "Renekton is strong early, so joining his fights in the first minutes works well."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, W to stun, Q, then E back out.",
+    "basics": [
+      "Fury makes your next spell much stronger.",
+      "E in and out lets you trade safely.",
+      "R makes you much tougher in big fights."
+    ]
+  }
+}

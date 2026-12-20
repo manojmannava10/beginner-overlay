@@ -1,0 +1,30 @@
+{
+  "id": "Elise",
+  "name": "Elise",
+  "summary": "Elise is a spider queen who plays jungle. She switches between a human form with ranged spells and a spider form for biting up close.",
+  "abilities": {
+    "passive": "In human form her spells store baby spiders. In spider form they fight beside her, and her attacks deal extra [[magic|magic damage]] and [[heal]] her.",
+    "q": "Human: poison that deals more [[magic|magic damage]] the more health the target has. Spider: a bite that hurts more the less health the target has.",
+    "w": "Human: an exploding spider that runs to a spot. Spider: she and her spiders gain [[attackspeed|attack speed]] and heal.",
+    "e": "Human: a cocoon that [[stun|stuns]] and [[reveal|reveals]] the first enemy hit for 1.6–2.4 seconds. Spider: rappels into the air, becoming [[untargetable]].",
+    "r": "Switches between human and spider form."
+  },
+  "tipsAgainst": [
+    "Her cocoon (E) sets up most of her kills, and minions in the way block it.",
+    "She's strongest early, so warding and playing carefully then pays off."
+  ],
+  "watchOutFor": [
+    "Her cocoon stuns you, then she transforms and dives on you."
+  ],
+  "tipsWith": [
+    "Elise is strongest early. Fighting alongside her early gets her ahead."
+  ],
+  "howToPlay": {
+    "combo": "E to stun, Q, W, then R to spider form, Q and W again.",
+    "basics": [
+      "Using human spells before switching makes the most of both forms.",
+      "Spider E can dodge tower shots and spells.",
+      "Early ganks are where you're strongest."
+    ]
+  }
+}

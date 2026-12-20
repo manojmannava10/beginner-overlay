@@ -1,0 +1,30 @@
+{
+  "id": "Viego",
+  "name": "Viego",
+  "summary": "Viego is the ruined king who plays jungle. When an enemy dies near him, he can take over their body and use their spells.",
+  "abilities": {
+    "passive": "Enemies he takes down leave wraiths. Attacking one lets him take over that body for a while, [[heal|healing]] and using their spells and items.",
+    "q": "His attacks deal extra damage based on 2–6% of current health. When used, stabs forward for [[physical|physical damage]].",
+    "w": "Charges up, then [[dash|dashes]] and throws mist that [[stun|stuns]] the first enemy for 0.25–1.25 seconds.",
+    "e": "Sends a spectre to a wall, filling the area with mist for 8 seconds. Inside, he's [[camouflage|camouflaged]] with [[movespeed|25–35% move speed]] and [[attackspeed|30–50% attack speed]].",
+    "r": "[[blink|Teleports]] and strikes the lowest-health champion nearby, briefly [[slow|slowing]] them. Other enemies are [[knockback|knocked back]]."
+  },
+  "tipsAgainst": [
+    "Taking him down quickly stops him from taking over your teammates' bodies.",
+    "Staying grouped makes it harder for him to pick up takedowns in fights."
+  ],
+  "watchOutFor": [
+    "When he takes over a fallen ally's body, he uses their spells."
+  ],
+  "tipsWith": [
+    "Viego gets stronger as fights go on, so fighting alongside him helps."
+  ],
+  "howToPlay": {
+    "combo": "W to stun, Q, attack, then R.",
+    "basics": [
+      "Taking over enemies who die lets you keep fighting.",
+      "E mist helps you hide and move fast.",
+      "R finishes the lowest-health champion."
+    ]
+  }
+}

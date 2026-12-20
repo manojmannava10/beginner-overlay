@@ -1,0 +1,30 @@
+{
+  "id": "Brand",
+  "name": "Brand",
+  "summary": "Brand is a fire mage who plays support or mid. He sets everyone on fire, and his spells do lots of damage to groups.",
+  "abilities": {
+    "passive": "His spells set enemies on fire. At 3 stacks on a champion or big monster, the fire explodes after 2 seconds, hurting everyone nearby.",
+    "q": "Throws a fireball for [[magic|magic damage]]. If the target is on fire, it [[stun|stuns]] for 1.75 seconds.",
+    "w": "After a short delay, a pillar of fire bursts in an area for [[magic|magic damage]], more against burning enemies.",
+    "e": "Blasts a target for [[magic|magic damage]] and spreads to nearby enemies, twice as far if the target is on fire.",
+    "r": "Throws a fireball that bounces up to 5 times between enemies for [[magic|magic damage]]. Burning targets are [[slow|slowed by 30–60%]]."
+  },
+  "tipsAgainst": [
+    "Keeping some space from your teammates stops his fire and ultimate from spreading between you.",
+    "He has no escape, so catching him out of position works well."
+  ],
+  "watchOutFor": [
+    "His Q stuns if you're on fire. Moving away while you're burning is safer."
+  ],
+  "tipsWith": [
+    "Brand does lots of damage to groups, so pulling enemies together sets up his combo."
+  ],
+  "howToPlay": {
+    "combo": "E first to set them on fire, then Q to stun, then W.",
+    "basics": [
+      "E before Q makes the Q stun.",
+      "Your ultimate bounces more when enemies stand close together.",
+      "Staying behind your team matters, since you have no escape."
+    ]
+  }
+}

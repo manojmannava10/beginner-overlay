@@ -1,0 +1,30 @@
+{
+  "id": "Ezreal",
+  "name": "Ezreal",
+  "summary": "Ezreal is a marksman who plays bottom. He fires skillshots from far away and teleports short distances.",
+  "abilities": {
+    "passive": "Gets [[attackspeed|attack speed]] each time a spell hits, stacking up to 5 times.",
+    "q": "Fires a bolt for [[physical|physical damage]] at the first enemy hit. Hitting lowers all his cooldowns by 1.5 seconds.",
+    "w": "Fires an orb that sticks to an enemy for 4 seconds. Hitting them again pops it for [[magic|magic damage]] and gives mana back.",
+    "e": "[[blink|Teleports]] a short distance and shoots the nearest enemy for [[magic|magic damage]].",
+    "r": "Fires a huge wave across the map that deals [[magic|magic damage]] to everything it passes through."
+  },
+  "tipsAgainst": [
+    "Standing behind minions blocks his bolt (Q).",
+    "Waiting until his teleport (E) is used makes him easier to catch."
+  ],
+  "watchOutFor": [
+    "His ultimate can hit you from across the map."
+  ],
+  "tipsWith": [
+    "Ezreal is safe with his teleport and pokes well from far away."
+  ],
+  "howToPlay": {
+    "combo": "W to mark, then Q to pop it.",
+    "basics": [
+      "Landing Q often is most of your damage.",
+      "E is your main escape.",
+      "R works on groups or on low-health enemies far away."
+    ]
+  }
+}

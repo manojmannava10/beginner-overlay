@@ -1,0 +1,30 @@
+{
+  "id": "MonkeyKing",
+  "name": "Wukong",
+  "summary": "Wukong is a monkey fighter who plays top or jungle. He makes clones, dashes in, and spins to knock up enemies.",
+  "abilities": {
+    "passive": "Gains stacking armor and health regen while fighting champions and monsters.",
+    "q": "His next attack reaches farther, hits harder, and lowers [[armorshred|armor by 10–30%]] for 3 seconds.",
+    "w": "[[dash|Dashes]] and turns [[invisible]] for 1 second, leaving a clone behind that attacks for 4 seconds.",
+    "e": "[[dash|Dashes]] to an enemy for [[magic|magic damage]] while clones hit up to 2 more. He gains [[attackspeed|40–60% attack speed]] for 5 seconds.",
+    "r": "Spins his staff, [[knockup|knocking up]] nearby enemies for 0.6 seconds and dealing [[physical|physical damage]]. He can spin a second time within 8 seconds."
+  },
+  "tipsAgainst": [
+    "Spreading out keeps his spin from knocking up several of you.",
+    "After his W, the clone stays still, while the real Wukong is invisible and moving."
+  ],
+  "watchOutFor": [
+    "His ultimate can be used twice, so a second knock-up often follows the first."
+  ],
+  "tipsWith": [
+    "Wukong's ultimate knocks up a group, which is a great time to use area spells."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, R, R again, then Q.",
+    "basics": [
+      "E is your main way into fights.",
+      "W can trick enemies or dodge spells.",
+      "Using R twice keeps enemies in the air longer."
+    ]
+  }
+}

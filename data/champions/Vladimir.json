@@ -1,0 +1,30 @@
+{
+  "id": "Vladimir",
+  "name": "Vladimir",
+  "summary": "Vladimir is a blood mage who plays mid or top. He uses health instead of mana and can sink into a pool of blood to avoid damage.",
+  "abilities": {
+    "passive": "Bonus health gives him ability power, and ability power gives him health.",
+    "q": "Drains an enemy for [[magic|magic damage]] and [[heal|heals]]. Every third use is stronger and heals more.",
+    "w": "Sinks into a pool for 2 seconds, becoming [[untargetable]], [[slow|slowing]] enemies in it and draining them.",
+    "e": "Charges up, then fires blood all around him for [[magic|magic damage]]. A full charge [[slow|slows by 40–60%]].",
+    "r": "Infects an area: enemies take 10% more damage for 4 seconds, then take [[magic|magic damage]] and he [[heal|heals]]."
+  },
+  "tipsAgainst": [
+    "Items that reduce healing hurt him a lot.",
+    "He's easier to catch once his pool (W) is used."
+  ],
+  "watchOutFor": [
+    "His pool makes him untargetable for 2 seconds, so spells aimed at him then are wasted."
+  ],
+  "tipsWith": [
+    "Vladimir does huge damage late. Keeping him alive pays off."
+  ],
+  "howToPlay": {
+    "combo": "R, then E and Q.",
+    "basics": [
+      "Q heals you in lane.",
+      "W can dodge a big spell.",
+      "R in the middle of a fight boosts everyone's damage."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Galio",
+  "name": "Galio",
+  "summary": "Galio is a stone giant who plays mid or support. He blocks magic damage and can fly across the map to help a teammate.",
+  "abilities": {
+    "passive": "Every few seconds his next attack deals [[magic|magic damage]] in an area.",
+    "q": "Fires two wind blasts for [[magic|magic damage]]. Where they meet, they form a tornado.",
+    "w": "Gets a magic [[shield]] when not taking damage. When charging it, he takes [[damagereduction|25–45% less magic damage]], then [[taunt|taunts]] nearby enemies for 0.5–1.5 seconds.",
+    "e": "Lunges forward, [[knockup|knocking up]] the first champion for 0.75 seconds.",
+    "r": "Picks an ally's spot, gives allies there a [[shield]], then flies over and lands, [[knockup|knocking up]] enemies for 0.75 seconds."
+  },
+  "tipsAgainst": [
+    "When he flies in with his ultimate, stepping out of the landing circle avoids the knock-up.",
+    "Physical damage works better against him than magic."
+  ],
+  "watchOutFor": [
+    "Galio can fly to any ally's fight. His landing circle shows where he'll land."
+  ],
+  "tipsWith": [
+    "Galio's ultimate can come to save you. Fighting near him when it's ready is safer."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, W to taunt, then Q.",
+    "basics": [
+      "R can bring you to fights across the map.",
+      "W blocks a lot of magic damage.",
+      "Q is good for poking from a distance."
+    ]
+  }
+}

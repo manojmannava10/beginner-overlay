@@ -1,33 +1,30 @@
 {
   "id": "Amumu",
   "name": "Amumu",
-  "summary": "Amumu is a sad little mummy who is very tough. He's usually played in the jungle. He jumps onto enemies with his bandages and can freeze the whole enemy team with his ultimate.",
+  "summary": "Amumu is a sad mummy who plays jungle or support. He jumps on enemies with his bandages and can stun the whole enemy team at once.",
   "abilities": {
-    "passive": "His attacks curse enemies. Cursed enemies take extra damage from magic spells.",
-    "q": "Throws a bandage in a line. If it hits, he pulls himself to that enemy and stuns them.",
-    "w": "Turn it on to cry, hurting all enemies around him every second. Turn it off to save mana.",
-    "e": "Always takes a bit less damage from attacks. When used, hurts all enemies around him.",
-    "r": "Wraps every enemy around him in bandages. They can't move or attack for a moment."
+    "passive": "His attacks curse enemies. Cursed enemies take extra [[true|true damage]] whenever they take [[magic|magic damage]].",
+    "q": "Throws a bandage. If it hits, he pulls himself to the enemy, [[stun|stunning]] them for 1 second. He can hold 2 charges.",
+    "w": "Cries, dealing [[magic|magic damage]] to nearby enemies every second while it's on.",
+    "e": "Takes less [[physical|physical damage]] from attacks. When used, it deals [[magic|magic damage]] around him.",
+    "r": "Wraps everyone around him in bandages, [[stun|stunning]] them for 1.5 seconds and dealing [[magic|magic damage]]."
   },
   "tipsAgainst": [
-    "Stand behind minions so his bandage (Q) hits them instead of you.",
-    "Spread out in fights so his ultimate can't catch your whole team.",
-    "He's usually the jungler. Place wards so you can see him coming."
+    "Standing behind minions can block his bandage (Q).",
+    "Spreading out keeps his ultimate from stunning several of you at once."
   ],
   "watchOutFor": [
-    "If his bandage hits you, he flies to you and stuns you.",
-    "His ultimate holds everyone around him in place. Don't bunch up close to him."
+    "When he flies at you with his bandage, his ultimate often follows. Moving away from your teammates helps."
   ],
   "tipsWith": [
-    "When Amumu uses his ultimate on several enemies, jump in and use your strongest spells.",
-    "Fight next to him. He's built to take hits for your team."
+    "When Amumu uses his ultimate, the enemies around him are stuck. Area damage spells work great right then."
   ],
   "howToPlay": {
-    "combo": "Q to fly in and stun, R to hold everyone around you, then E and W for damage.",
+    "combo": "Q to fly in, R to stun everyone, then E and keep W on.",
     "basics": [
-      "Turn on W during fights and turn it off after, so you don't run out of mana.",
-      "Try to catch several enemies with your ultimate, not just one.",
-      "You're tough. Go in first so your team can follow."
+      "Turning W off when there are no enemies around saves your mana.",
+      "Saving R for when many enemies stand close together makes the most of it.",
+      "Your bandage (Q) can also jump you over walls to escape."
     ]
   }
 }

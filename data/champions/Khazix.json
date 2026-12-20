@@ -1,0 +1,30 @@
+{
+  "id": "Khazix",
+  "name": "Kha'Zix",
+  "summary": "Kha'Zix is a bug assassin who plays jungle. He hunts enemies who are alone and evolves his abilities as the game goes on.",
+  "abilities": {
+    "passive": "Enemies alone with no allies nearby are marked. When enemies can't see him, his next attack deals extra [[magic|magic damage]] and [[slow|slows]].",
+    "q": "Slashes an enemy for [[physical|physical damage]], much more if they're alone.",
+    "w": "Fires spikes for [[physical|physical damage]]. If he's in the blast, he [[heal|heals]].",
+    "e": "Leaps to a spot, dealing [[physical|physical damage]] where he lands.",
+    "r": "Turns [[invisible]] for 1.25 seconds with [[movespeed|40% move speed]]; he can do it twice. Ranking it up lets him evolve one of his other spells."
+  },
+  "tipsAgainst": [
+    "Staying near teammates or minions makes his Q much weaker.",
+    "Wards in the jungle help you see him coming."
+  ],
+  "watchOutFor": [
+    "If you're alone, he deals extra damage. Walking around by yourself is risky."
+  ],
+  "tipsWith": [
+    "Kha'Zix is great at picking off lonely enemies. Pinging enemies who wander off helps him."
+  ],
+  "howToPlay": {
+    "combo": "E to leap in, Q on a lone target, W, then R to vanish.",
+    "basics": [
+      "Enemies alone are your best targets.",
+      "Evolving abilities at levels 6, 11, and 16 changes how you play.",
+      "R can get you out after a kill."
+    ]
+  }
+}

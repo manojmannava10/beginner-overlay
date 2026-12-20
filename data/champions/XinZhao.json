@@ -1,0 +1,30 @@
+{
+  "id": "XinZhao",
+  "name": "Xin Zhao",
+  "summary": "Xin Zhao is a spear fighter who plays jungle. He charges at enemies, knocks them up, and pushes everyone out of a circle.",
+  "abilities": {
+    "passive": "Every third attack deals extra damage and [[heal|heals]] him.",
+    "q": "His next 3 attacks deal extra damage. The third [[knockup|knocks up]] for 0.75 seconds.",
+    "w": "Slashes then thrusts, [[slow|slowing]] enemies hit by the thrust and [[reveal|revealing]] champions.",
+    "e": "Charges at an enemy, dealing [[magic|magic damage]] around them, briefly [[slow|slowing by 30%]], and gaining [[attackspeed|attack speed]].",
+    "r": "Sweeps around him, dealing damage based on 15% of current health and [[knockback|knocking back]] everyone except his target. He then blocks damage from enemies outside the circle for 4 seconds."
+  },
+  "tipsAgainst": [
+    "Staying together makes his one-target damage less effective.",
+    "Fighting him from range can work, since his ultimate blocks damage from outside his circle."
+  ],
+  "watchOutFor": [
+    "His charge (E) brings him to you, and the third Q knocks you up."
+  ],
+  "tipsWith": [
+    "Xin Zhao starts fights, so following his charge in works well."
+  ],
+  "howToPlay": {
+    "combo": "E to charge in, Q, attack, then R.",
+    "basics": [
+      "E starts most of your fights.",
+      "The third Q knocks up.",
+      "R separates your target from their team."
+    ]
+  }
+}

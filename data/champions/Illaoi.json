@@ -1,0 +1,30 @@
+{
+  "id": "Illaoi",
+  "name": "Illaoi",
+  "summary": "Illaoi is a priestess who plays top lane. She spawns tentacles that slam enemies, and she gets very strong inside her ultimate.",
+  "abilities": {
+    "passive": "Tentacles appear on walls near her. They slam enemies for [[physical|physical damage]], and [[heal]] her when they hit champions.",
+    "q": "Makes a tentacle slam forward in a line.",
+    "w": "Her next attack leaps at the target, and nearby tentacles slam them too.",
+    "e": "Pulls an enemy's spirit out for 7 seconds. Hitting the spirit hurts the enemy. If it dies or they move away, they're [[slow|slowed by 80%]] for 1.5 seconds and tentacles keep slamming them.",
+    "r": "Slams the ground for [[physical|physical damage]], spawning a tentacle for each champion hit. For 8 seconds her tentacles are [[untargetable]] and slam faster."
+  },
+  "tipsAgainst": [
+    "Dodging her E takes away most of her damage.",
+    "Tentacles can be destroyed, which weakens her area."
+  ],
+  "watchOutFor": [
+    "Her ultimate creates many tentacles, so fighting her inside it is very risky."
+  ],
+  "tipsWith": [
+    "Illaoi is very strong in her ultimate's area. Fighting there with her works well."
+  ],
+  "howToPlay": {
+    "combo": "E to pull the spirit, Q, W, then R.",
+    "basics": [
+      "Landing E before fighting gives you a big advantage.",
+      "Fighting near your tentacles is where you're strongest.",
+      "R is best when several enemies are close."
+    ]
+  }
+}

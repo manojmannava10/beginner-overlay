@@ -1,0 +1,30 @@
+{
+  "id": "Irelia",
+  "name": "Irelia",
+  "summary": "Irelia is a blade dancer who plays top or mid. She dashes again and again between enemies and minions.",
+  "abilities": {
+    "passive": "Hitting enemies with spells stacks [[attackspeed|attack speed]]. At full stacks her attacks deal extra damage.",
+    "q": "[[dash|Dashes]] to an enemy for [[physical|physical damage]] and [[heal|heals]] a little. If the target dies or is marked, the cooldown resets.",
+    "w": "Charges up for 1.5 seconds, taking [[damagereduction|much less damage]], then slashes. Longer charges hit harder.",
+    "e": "Places two blades that fly together, [[stun|stunning]] enemies between them for 0.75 seconds and marking them.",
+    "r": "Throws a wave of blades that marks enemies, then forms a cage that [[slow|slows by 90%]] anyone who crosses it."
+  },
+  "tipsAgainst": [
+    "The blades floating around her show her passive. Fighting her at full stacks is risky.",
+    "Low-health minions near her let her dash again and again."
+  ],
+  "watchOutFor": [
+    "Her E stuns you if you're between the two blades."
+  ],
+  "tipsWith": [
+    "Irelia's ultimate marks enemies. Fighting right after it works well."
+  ],
+  "howToPlay": {
+    "combo": "E to stun and mark, Q to dash in, attack, then W to block.",
+    "basics": [
+      "Q on low-health minions can bring you close to enemies.",
+      "Marked enemies reset your Q.",
+      "Fighting with full passive stacks makes you much stronger."
+    ]
+  }
+}

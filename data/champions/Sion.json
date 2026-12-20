@@ -1,0 +1,30 @@
+{
+  "id": "Sion",
+  "name": "Sion",
+  "summary": "Sion is an undead tank who plays top. He charges across the map with his ultimate and keeps fighting for a while after he dies.",
+  "abilities": {
+    "passive": "After he dies, he comes back as a zombie for a few seconds, attacking fast and [[heal|healing]].",
+    "q": "Charges an axe slam. Charged for 1+ second, it [[knockup|knocks up]] and [[stun|stuns]] for 1.25–2.25 seconds.",
+    "w": "Gains max health from kills. When used, gets a [[shield]]; after 3 seconds he can explode it for [[magic|magic damage]] based on max health.",
+    "e": "Roars a shockwave that [[slow|slows by 40–60%]] for 2.5 seconds and lowers [[armorshred|armor by 25%]].",
+    "r": "Charges forward, [[unstoppable]], for up to 8 seconds. When he hits a champion or wall, he [[stun|stuns]] nearby enemies for 0.75–1.75 seconds and [[slow|slows]] others."
+  },
+  "tipsAgainst": [
+    "Stepping out of the area in front of him while he charges Q avoids the stun.",
+    "Keeping your distance right after killing him avoids his zombie form."
+  ],
+  "watchOutFor": [
+    "A fully charged Q stuns you for over 2 seconds."
+  ],
+  "tipsWith": [
+    "Sion's ultimate can start fights from very far away."
+  ],
+  "howToPlay": {
+    "combo": "E to slow, then a fully charged Q, then W.",
+    "basics": [
+      "A full Q charge works best when enemies are slowed.",
+      "R starts fights from far away.",
+      "W shields you before damage comes in."
+    ]
+  }
+}

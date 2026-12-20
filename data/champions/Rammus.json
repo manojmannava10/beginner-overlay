@@ -1,0 +1,30 @@
+{
+  "id": "Rammus",
+  "name": "Rammus",
+  "summary": "Rammus is an armored jungler. He rolls in very fast, taunts enemies, and hurts those who attack him.",
+  "abilities": {
+    "passive": "Gains attack damage based on his armor and magic resist.",
+    "q": "Rolls into a ball, speeding up over 6 seconds. Hitting an enemy [[knockback|knocks them back]] and [[slow|slows by 40–80%]] for 1 second.",
+    "w": "Curls up for 7 seconds, gaining [[resists|armor and magic resist]]. Enemies who attack him take [[magic|magic damage]].",
+    "e": "[[taunt|Taunts]] an enemy for 1.2–2 seconds.",
+    "r": "Leaps and slams down, [[slow|slowing by 30–50%]] for 1.5 seconds with aftershocks. During his roll it also [[knockup|knocks up]] for 0.75 seconds."
+  },
+  "tipsAgainst": [
+    "Attacking him while he's curled up (W) hurts you, so waiting it out helps.",
+    "[[magic|Magic damage]] works better against him than physical."
+  ],
+  "watchOutFor": [
+    "His roll comes fast from the jungle."
+  ],
+  "tipsWith": [
+    "Rammus taunts enemies, so hitting them while they're stuck on him works well."
+  ],
+  "howToPlay": {
+    "combo": "Q to roll in, R mid-roll to knock up, E to taunt, then W.",
+    "basics": [
+      "Rolling in from the jungle starts fights.",
+      "Taunting the enemy carry stops their damage.",
+      "W makes attackers hurt themselves."
+    ]
+  }
+}

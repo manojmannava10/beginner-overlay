@@ -1,0 +1,30 @@
+{
+  "id": "Kassadin",
+  "name": "Kassadin",
+  "summary": "Kassadin is a void mage who plays mid. He's weak early but very strong late, and he teleports short distances very often.",
+  "abilities": {
+    "passive": "Takes less [[magic|magic damage]] and can walk through units.",
+    "q": "Fires an orb that deals [[magic|magic damage]], interrupts channels, and gives him a magic [[shield]] for 1.5 seconds.",
+    "w": "His attacks deal extra [[magic|magic damage]]. When used, his next attack hits harder and restores mana.",
+    "e": "Blasts a cone for [[magic|magic damage]], [[slow|slowing by 50–70%]] for 1 second.",
+    "r": "[[blink|Teleports]] a short distance for [[magic|magic damage]]. Using it again soon costs more mana but deals more damage."
+  },
+  "tipsAgainst": [
+    "He's weak before level 6, so pressuring him early slows him down a lot.",
+    "[[physical|Physical damage]] works better against him than magic."
+  ],
+  "watchOutFor": [
+    "Late in the game he can teleport in again and again. Staying close to your team helps."
+  ],
+  "tipsWith": [
+    "Kassadin is weak early. Helping him reach the late game makes him very strong."
+  ],
+  "howToPlay": {
+    "combo": "R to teleport in, E, Q, then attack with W.",
+    "basics": [
+      "Playing safe early and farming with W pays off later.",
+      "R lets you jump around in fights.",
+      "Q blocks magic damage."
+    ]
+  }
+}

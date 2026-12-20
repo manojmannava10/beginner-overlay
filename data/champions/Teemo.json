@@ -1,0 +1,30 @@
+{
+  "id": "Teemo",
+  "name": "Teemo",
+  "summary": "Teemo is a little scout who plays top. He blinds enemies, poisons them with his attacks, and places hidden mushroom traps.",
+  "abilities": {
+    "passive": "Turns [[invisible]] after standing still for a moment (or while moving in bushes). Coming out gives him [[attackspeed|attack speed]].",
+    "q": "Shoots a dart that [[blind|blinds]] an enemy for 2–3 seconds and deals [[magic|magic damage]].",
+    "w": "Gains [[movespeed|12–28% move speed]] when not hit recently. When used, sprints with [[movespeed|24–56% move speed]] for 3 seconds.",
+    "e": "His attacks poison enemies, dealing extra [[magic|magic damage]] over 4 seconds.",
+    "r": "Places a hidden mushroom that lasts 5 minutes. Stepping on it deals [[magic|magic damage]] and [[slow|slows by 30–50%]]."
+  },
+  "tipsAgainst": [
+    "A Control Ward or Oracle Lens can find his mushrooms.",
+    "When you're blinded, your spells still work; only your attacks miss."
+  ],
+  "watchOutFor": [
+    "His hidden mushrooms explode when you step on them, so walking carefully in his areas helps."
+  ],
+  "tipsWith": [
+    "Teemo's mushrooms slow enemies, so leading enemies into them helps."
+  ],
+  "howToPlay": {
+    "combo": "Q to blind, then keep attacking.",
+    "basics": [
+      "Mushrooms in bushes and paths control the map.",
+      "Blinding the enemy who attacks you most stops their damage.",
+      "W helps you escape."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Kled",
+  "name": "Kled",
+  "summary": "Kled is a yordle riding a lizard who plays top. If his lizard runs out of health, he fights on foot until he gets enough courage to call it back.",
+  "abilities": {
+    "passive": "Rides Skaarl, who takes damage for him. When Skaarl's health runs out, Kled fights on foot until he builds enough courage to remount.",
+    "q": "Throws a bear trap on a rope that hooks the first champion. If he stays close for 1.75 seconds, he [[pull|yanks]] them and [[slow|slows]] them for 2.5 seconds.",
+    "w": "His next 4 attacks get [[attackspeed|150% attack speed]], and the fourth deals extra damage.",
+    "e": "[[dash|Dashes]] through enemies. Hitting a champion gives [[movespeed|50% move speed]] and lets him dash back.",
+    "r": "Charges a long way, leaving a trail that gives allies [[movespeed|move speed]]. He gets a [[shield]] and [[knockback|knocks back]] the first champion he reaches."
+  },
+  "tipsAgainst": [
+    "Moving away from him after his trap hooks you avoids the yank.",
+    "Fighting him while Skaarl is gone is much easier."
+  ],
+  "watchOutFor": [
+    "His ultimate can charge at you from very far away."
+  ],
+  "tipsWith": [
+    "Following Kled's ultimate trail makes you much faster."
+  ],
+  "howToPlay": {
+    "combo": "Q to hook, stay close to yank, E, E again, then W.",
+    "basics": [
+      "Staying near a hooked enemy pulls them in.",
+      "R is great for starting fights.",
+      "Fighting on foot builds courage to get Skaarl back."
+    ]
+  }
+}

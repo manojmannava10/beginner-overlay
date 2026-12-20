@@ -1,0 +1,30 @@
+{
+  "id": "Syndra",
+  "name": "Syndra",
+  "summary": "Syndra is a mage who plays mid. She places dark spheres around her, throws them, and blasts one enemy with all of them at once.",
+  "abilities": {
+    "passive": "Collects shards from leveling and hitting enemies, which upgrade each of her spells.",
+    "q": "Creates a dark sphere for [[magic|magic damage]]. It stays for 6 seconds.",
+    "w": "Grabs a sphere, minion, or small monster and throws it, dealing [[magic|magic damage]] and [[slow|slowing by 25%]].",
+    "e": "[[knockback|Knocks enemies and spheres back]]. Enemies hit by a pushed sphere are [[stun|stunned]] for 1.25 seconds.",
+    "r": "Throws all her spheres at one champion for [[magic|magic damage]] each. Upgraded, it [[execute|executes]] enemies under 15% health."
+  },
+  "tipsAgainst": [
+    "Standing in line with her spheres lets her E push them into you, so stepping out of that line helps.",
+    "She has no dash, so reaching her after her stun is used works well."
+  ],
+  "watchOutFor": [
+    "Her ultimate hurts more with more spheres around her."
+  ],
+  "tipsWith": [
+    "Syndra can stun enemies from a distance. Jumping on stunned enemies works well."
+  ],
+  "howToPlay": {
+    "combo": "Q, then E through the sphere to stun, W, then R.",
+    "basics": [
+      "More spheres make R hit harder.",
+      "E through a sphere stuns from far away.",
+      "Staying behind your team matters, since you can't dash."
+    ]
+  }
+}

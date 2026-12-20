@@ -1,0 +1,30 @@
+{
+  "id": "KogMaw",
+  "name": "Kog'Maw",
+  "summary": "Kog'Maw is a void creature who plays bottom. He attacks from long range and does huge damage late in the game.",
+  "abilities": {
+    "passive": "4 seconds after dying, he explodes for [[true|true damage]] around him.",
+    "q": "Gives him [[attackspeed|5–25% attack speed]]. When used, spits acid for [[magic|magic damage]] that lowers [[armorshred|armor and magic resist by 16–32%]].",
+    "w": "For 8 seconds his attack range grows and his attacks deal extra [[magic|magic damage]] based on the target's health.",
+    "e": "Spits a trail of ooze that [[slow|slows by 40–60%]] for 3 seconds.",
+    "r": "Fires acid at an area from very far away, dealing more [[magic|magic damage]] the lower the target's health."
+  },
+  "tipsAgainst": [
+    "After he dies, moving away from his body avoids the explosion.",
+    "He has no dash, so reaching him often wins the fight."
+  ],
+  "watchOutFor": [
+    "During his W, his range and damage are very high. Staying out of reach helps."
+  ],
+  "tipsWith": [
+    "Kog'Maw does huge damage late. Protecting him in fights pays off."
+  ],
+  "howToPlay": {
+    "combo": "W, then attack, then E and R.",
+    "basics": [
+      "Staying behind your team keeps you alive.",
+      "W is when you deal most of your damage.",
+      "R can poke from very far away."
+    ]
+  }
+}

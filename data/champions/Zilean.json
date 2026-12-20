@@ -1,0 +1,30 @@
+{
+  "id": "Zilean",
+  "name": "Zilean",
+  "summary": "Zilean is a time mage who plays support or mid. He stuns with time bombs and can bring an ally back to life.",
+  "abilities": {
+    "passive": "Stores experience over time and can give it to an ally to help them level up.",
+    "q": "Throws a bomb that sticks and explodes after 3 seconds for [[magic|magic damage]]. A second bomb on the same target [[stun|stuns]] for 1.1–1.5 seconds.",
+    "w": "Lowers his other cooldowns by 10 seconds.",
+    "e": "[[slow|Slows an enemy by 40–99%]] or gives an ally [[movespeed|40–99% move speed]] for 2.5 seconds.",
+    "r": "Gives an ally a rune for 5 seconds. If they would die, they go into [[stasis]] and [[revive|come back]] with health."
+  },
+  "tipsAgainst": [
+    "His ultimate can save an ally from death, so waiting for it before using big spells helps.",
+    "Two bombs on you stun, so moving away after the first helps."
+  ],
+  "watchOutFor": [
+    "A second bomb on you stuns you."
+  ],
+  "tipsWith": [
+    "Zilean's ultimate can bring you back, so fighting a bit harder when it's on you is safer."
+  ],
+  "howToPlay": {
+    "combo": "Q, W, then Q again to stun.",
+    "basics": [
+      "Two bombs on one target stuns.",
+      "R can save an ally about to die.",
+      "E can speed up an ally or slow an enemy."
+    ]
+  }
+}

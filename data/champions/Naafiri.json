@@ -1,0 +1,30 @@
+{
+  "id": "Naafiri",
+  "name": "Naafiri",
+  "summary": "Naafiri is a pack of darkin dogs who plays mid. She sends her pack at enemies, dashes in, and can chase from one kill to the next.",
+  "abilities": {
+    "passive": "Spawns packmates that attack whatever she attacks or hits with spells.",
+    "q": "Throws daggers that make enemies bleed. A second hit on a bleeding enemy deals more [[physical|physical damage]] the lower their health, and [[heal|heals]] her.",
+    "w": "Becomes [[untargetable]] for 1 second, calls 2 more packmates, and gains damage and [[movespeed|20–30% move speed]] for 5 seconds.",
+    "e": "[[dash|Dashes]] and slashes around her for [[physical|physical damage]], then calls her packmates back and [[heal|heals]] them.",
+    "r": "She and her pack [[dash]] at a champion, [[slow|slowing]] them. After a takedown within 7 seconds, she can do it once more with a [[shield]]."
+  },
+  "tipsAgainst": [
+    "Area spells can clear her packmates, which lowers her damage a lot.",
+    "Staying near your team makes her dives much harder."
+  ],
+  "watchOutFor": [
+    "After a takedown she can use her ultimate again right away."
+  ],
+  "tipsWith": [
+    "Naafiri dives quickly onto one target. Following her in helps finish the fight."
+  ],
+  "howToPlay": {
+    "combo": "Q twice, E to dash in, then R. R again after a takedown.",
+    "basics": [
+      "Your packmates add a lot of damage.",
+      "E can get you out after a kill.",
+      "W can dodge a big spell."
+    ]
+  }
+}

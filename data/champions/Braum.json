@@ -1,0 +1,30 @@
+{
+  "id": "Braum",
+  "name": "Braum",
+  "summary": "Braum is a friendly support with a big shield. He jumps to protect allies and blocks enemy projectiles with his shield.",
+  "abilities": {
+    "passive": "His attacks stack frost on enemies, and his allies' attacks add more. At 4 stacks the target is [[stun|stunned]].",
+    "q": "Throws ice that deals [[magic|magic damage]] and [[slow|slows by 70%]], fading over 2 seconds.",
+    "w": "Leaps to an ally, giving them and himself extra [[resists|armor and magic resist]] for 3 seconds.",
+    "e": "Raises his shield for 3–4 seconds, blocking projectiles from the front. The first one does nothing; later ones deal [[damagereduction|35–55% less damage]].",
+    "r": "Slams the ground, sending a fissure that [[knockup|knocks up]] enemies and leaves an area that [[slow|slows by 40–60%]] for 4 seconds."
+  },
+  "tipsAgainst": [
+    "His shield (E) blocks projectiles, so waiting for it to drop saves your spells.",
+    "Getting hit four times by Braum and his team stuns you, so short trades are safer."
+  ],
+  "watchOutFor": [
+    "The frost marks above your head show how close you are to being stunned."
+  ],
+  "tipsWith": [
+    "After Braum's Q lands, attacking the same enemy helps finish his stun."
+  ],
+  "howToPlay": {
+    "combo": "Q to slow, attack, and let your teammate finish the stun.",
+    "basics": [
+      "W lets you jump to an ally who's being attacked.",
+      "E is great for blocking shots aimed at your carry.",
+      "Hitting the same target as your ally builds the stun faster."
+    ]
+  }
+}

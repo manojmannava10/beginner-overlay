@@ -1,0 +1,30 @@
+{
+  "id": "Sett",
+  "name": "Sett",
+  "summary": "Sett is a brawler who plays top or support. He punches hard, builds grit from damage he takes, and slams enemies into the ground.",
+  "abilities": {
+    "passive": "Alternates left and right punches; the right is stronger. He regenerates more health the more he's missing.",
+    "q": "Gains [[movespeed|30% move speed]] toward enemy champions, and his next two punches hit harder.",
+    "w": "Stores damage taken as grit. When used, he turns it into a [[shield]] and punches in a line. The center deals [[true|true damage]].",
+    "e": "Pulls enemies on both sides of him together, [[slow|slowing by 70%]]. If he grabbed someone on each side, they're all [[stun|stunned]] for 1 second.",
+    "r": "Grabs a champion, [[suppress|suppressing]] them, and slams them down, dealing damage around him based on 40–60% of the grabbed enemy's bonus health."
+  },
+  "tipsAgainst": [
+    "The center of his punch (W) deals [[true|true damage]], so stepping out of the middle avoids most of it.",
+    "Standing on only one side of him keeps his E from stunning you."
+  ],
+  "watchOutFor": [
+    "His W hurts more the more damage he's taken recently."
+  ],
+  "tipsWith": [
+    "Sett's ultimate slams an enemy into their own team, which is a great time to follow up."
+  ],
+  "howToPlay": {
+    "combo": "E to stun, Q, attack, W, then R.",
+    "basics": [
+      "Letting enemies hit you first builds grit for W.",
+      "E stuns only with enemies on both sides.",
+      "R on a tanky enemy hurts their whole team."
+    ]
+  }
+}

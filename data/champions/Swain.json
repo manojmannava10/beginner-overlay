@@ -1,0 +1,30 @@
+{
+  "id": "Swain",
+  "name": "Swain",
+  "summary": "Swain is a general mage who plays mid, support, or top. He roots enemies, pulls them in, and drains health from everyone near him with his ultimate.",
+  "abilities": {
+    "passive": "His ravens collect soul fragments from enemies that [[heal]] him and permanently raise his max health.",
+    "q": "Fires 5 bolts in a cone for [[magic|magic damage]], more up close.",
+    "w": "Opens an eye that [[reveal|reveals]] an area, then deals [[magic|magic damage]] and [[slow|slows]] there for 1.5 seconds.",
+    "e": "Sends a wave out and back. On the way back it [[root|roots]] enemies for 1.5 seconds. He can then [[pull]] rooted champions toward him.",
+    "r": "Becomes a demon, dealing [[magic|magic damage]] and [[lifesteal|draining 15–45 health]] per second from nearby enemies. Later he can fire a blast that [[slow|slows by 50%]]."
+  },
+  "tipsAgainst": [
+    "His wave (E) roots on the way back, so watching its return path helps.",
+    "Staying away from him during his ultimate stops him from healing off you."
+  ],
+  "watchOutFor": [
+    "When his E roots you, he can pull you closer."
+  ],
+  "tipsWith": [
+    "Swain is very hard to kill during his ultimate. Fighting next to him works well."
+  ],
+  "howToPlay": {
+    "combo": "E to root, pull them in, then Q and R.",
+    "basics": [
+      "Landing E starts most of your fights.",
+      "Staying in the middle during R keeps you draining.",
+      "W can scout far away."
+    ]
+  }
+}

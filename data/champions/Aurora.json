@@ -1,0 +1,30 @@
+{
+  "id": "Aurora",
+  "name": "Aurora",
+  "summary": "Aurora is a witch who plays mid or top. She hops around, turns invisible, and is hard to pin down.",
+  "abilities": {
+    "passive": "Her attacks and spells pull spirits out of enemies. The spirits follow her and [[heal]] her.",
+    "q": "Fires a curse that deals [[magic|magic damage]]. Using it again pulls the curses back, dealing more damage the lower the enemy's health.",
+    "w": "Hops in a direction, then turns [[invisible]] for 1–1.6 seconds and gains [[movespeed|20–40% move speed]]. Takedowns reset it.",
+    "e": "Blasts spirit magic in front of her for [[magic|magic damage]] and a fading [[slow]], then hops backward.",
+    "r": "Leaps and sends out a pulse that deals [[magic|magic damage]] and [[slow|slows]]. For 3–4 seconds she can jump from one edge of the area to the other, and enemies crossing its edge are slowed."
+  },
+  "tipsAgainst": [
+    "Leaving her ultimate's area quickly stops her from jumping around you.",
+    "She's slippery, so waiting until her hops (W, E) are used makes her easier to catch."
+  ],
+  "watchOutFor": [
+    "When she turns invisible (W), she's still close by and may reappear to hit you."
+  ],
+  "tipsWith": [
+    "Aurora's ultimate traps enemies in a slowing area. Fighting inside it with her works well."
+  ],
+  "howToPlay": {
+    "combo": "Q, E, attack, then Q again to pull the curses back.",
+    "basics": [
+      "E slows enemies and hops you to safety at the same time.",
+      "W is great for dodging spells or escaping.",
+      "Your ultimate can trap enemies and keep them slowed."
+    ]
+  }
+}

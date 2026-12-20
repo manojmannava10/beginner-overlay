@@ -1,0 +1,31 @@
+{
+  "id": "Nami",
+  "name": "Nami",
+  "summary": "Nami is a mermaid support. She traps enemies in bubbles, heals allies, and sends a huge wave that knocks enemies up.",
+  "abilities": {
+    "passive": "Her spells give allies they touch a burst of [[movespeed|move speed]].",
+    "q": "Throws a bubble that [[stun|stuns]] enemies for 1.5 seconds and deals [[magic|magic damage]].",
+    "w": "A stream that bounces between allies and enemies, [[heal|healing]] allies and dealing [[magic|magic damage]] to enemies.",
+    "e": "Powers up an ally's next 3 hits to [[slow|slow by 15–35%]] and deal extra [[magic|magic damage]].",
+    "r": "Sends a huge wave that [[knockup|knocks up]] for 0.5 seconds and [[slow|slows by 70%]] for up to 4 seconds (longer the farther it traveled)."
+  },
+  "tipsAgainst": [
+    "Her bubble (Q) falls slowly, so watching where it lands helps you step away.",
+    "Her wave (R) is wide but slow, so moving sideways can dodge it."
+  ],
+  "watchOutFor": [
+    "Her bubble stuns you in place, and her team usually follows up."
+  ],
+  "tipsWith": [
+    "Nami's E makes your attacks slow enemies, which helps when chasing.",
+    "When her bubble traps an enemy, it's a great moment to attack."
+  ],
+  "howToPlay": {
+    "combo": "Q to trap, E on your carry, W to heal and hurt, then R in big fights.",
+    "basics": [
+      "Bouncing W between an enemy and an ally heals and hurts at once.",
+      "E on the ally who's attacking works best.",
+      "R from the side hits more enemies."
+    ]
+  }
+}

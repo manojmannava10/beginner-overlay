@@ -1,0 +1,30 @@
+{
+  "id": "Gragas",
+  "name": "Gragas",
+  "summary": "Gragas is a jolly brewer who plays jungle, top, or support. He bumps into enemies and throws barrels that blow them around.",
+  "abilities": {
+    "passive": "Every so often, using a spell [[heal|heals]] him.",
+    "q": "Rolls a barrel that explodes for [[magic|magic damage]] and [[slow|slows by 40–90%]] (more if it waits longer). He can blow it up early.",
+    "w": "Drinks, taking [[damagereduction|10–26% less damage]] for 2.5 seconds. His next attack deals extra [[magic|magic damage]] around the target.",
+    "e": "Charges forward, [[knockup|knocking up]] enemies where he collides for 1 second.",
+    "r": "Throws a cask that explodes for [[magic|magic damage]] and [[knockback|knocks enemies away]] from where it lands."
+  },
+  "tipsAgainst": [
+    "His ultimate can push you toward his team, so watching his position helps.",
+    "Standing behind minions blocks his body slam (E)."
+  ],
+  "watchOutFor": [
+    "His ultimate can knock you into his team."
+  ],
+  "tipsWith": [
+    "Gragas's ultimate can push enemies toward your team."
+  ],
+  "howToPlay": {
+    "combo": "E to knock up, Q, attack, then R to push them toward your team.",
+    "basics": [
+      "W before a fight lowers the damage you take.",
+      "E works for starting fights or escaping.",
+      "Throwing R behind enemies pushes them toward you."
+    ]
+  }
+}

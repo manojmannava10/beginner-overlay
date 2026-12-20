@@ -1,0 +1,30 @@
+{
+  "id": "TwistedFate",
+  "name": "Twisted Fate",
+  "summary": "Twisted Fate is a card master who plays mid. He picks a card to stun enemies and can teleport across the map.",
+  "abilities": {
+    "passive": "Gets a little extra gold for each kill.",
+    "q": "Throws three cards in a fan, each dealing [[magic|magic damage]].",
+    "w": "Shuffles cards: gold [[stun|stuns]], red deals area damage and [[slow|slows]], blue restores mana.",
+    "e": "Gains [[attackspeed|15–55% attack speed]]. Every 4th attack deals extra [[magic|magic damage]].",
+    "r": "[[reveal|Reveals]] all enemy champions on the map, then lets him teleport to a spot nearby anywhere."
+  },
+  "tipsAgainst": [
+    "When he leaves his lane, a warning to your team helps, since he might teleport to them.",
+    "His gold card stuns, so keeping some distance when he's holding it is safer."
+  ],
+  "watchOutFor": [
+    "When his ultimate reveals you, he may teleport right next to you."
+  ],
+  "tipsWith": [
+    "Twisted Fate can teleport to your lane. Being ready to fight when he arrives helps."
+  ],
+  "howToPlay": {
+    "combo": "W gold card, R to teleport, attack with the card to stun, then Q.",
+    "basics": [
+      "R lets you join fights in other lanes.",
+      "Gold card is your main way to catch enemies.",
+      "Q is good for farming and poking."
+    ]
+  }
+}

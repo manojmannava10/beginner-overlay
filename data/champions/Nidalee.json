@@ -1,0 +1,30 @@
+{
+  "id": "Nidalee",
+  "name": "Nidalee",
+  "summary": "Nidalee is a huntress who plays jungle. She throws long spears as a human and pounces as a cougar.",
+  "abilities": {
+    "passive": "Moves faster in bushes. Hitting with a spear or trap marks the target as hunted, [[reveal|revealing]] them and powering up her cougar attacks on them.",
+    "q": "Human: throws a spear that deals more [[magic|magic damage]] the farther it flies. Cougar: a strike that hurts more on low-health enemies.",
+    "w": "Human: places a hidden trap that deals [[magic|magic damage]] over 4 seconds. Cougar: [[dash|pounces]] forward, farther onto hunted targets.",
+    "e": "Human: [[heal|heals]] an ally and gives [[attackspeed|20–60% attack speed]]. Cougar: swipes in front of her.",
+    "r": "Switches between human and cougar form."
+  },
+  "tipsAgainst": [
+    "Minions between you and her block her spears.",
+    "Wards in the jungle help, since she can pounce over walls."
+  ],
+  "watchOutFor": [
+    "Her spear hurts more the farther it flies, so standing at the edge of her range is risky."
+  ],
+  "tipsWith": [
+    "Nidalee's spear marks enemies, which makes them much easier for her to finish."
+  ],
+  "howToPlay": {
+    "combo": "Q to mark, R to cougar, W to pounce, then Q and E.",
+    "basics": [
+      "Spears thrown from far away hit hardest.",
+      "Pounce goes farther on hunted targets.",
+      "Human E can heal an ally."
+    ]
+  }
+}

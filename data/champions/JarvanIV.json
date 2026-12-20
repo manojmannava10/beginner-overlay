@@ -1,0 +1,30 @@
+{
+  "id": "JarvanIV",
+  "name": "Jarvan IV",
+  "summary": "Jarvan IV is a prince who plays jungle. He throws his flag, dashes to it to knock enemies up, and traps them in a ring of walls.",
+  "abilities": {
+    "passive": "His first attack on each enemy deals extra damage based on their current health.",
+    "q": "Thrusts his spear for [[physical|physical damage]], lowering [[armorshred|armor by 10–26%]]. If aimed at his flag, he dashes to it and [[knockup|knocks up]] enemies on the way for 0.75 seconds.",
+    "w": "Gets a [[shield]] and [[slow|slows nearby enemies by 15–35%]].",
+    "e": "Gives him [[attackspeed|20–30% attack speed]]. When used, throws a flag that hurts enemies and gives nearby allies the same attack speed.",
+    "r": "Leaps onto an enemy champion and creates a ring of walls around them for 3.5 seconds."
+  },
+  "tipsAgainst": [
+    "When his flag (E) lands near you, moving away helps, since he's about to dash to it.",
+    "Inside his ring (R), a dash or Flash can get you out."
+  ],
+  "watchOutFor": [
+    "Flag plus spear (E then Q) knocks you up from a long way off."
+  ],
+  "tipsWith": [
+    "Jarvan's ring traps enemies. Fighting them inside it, while they can't run, works well."
+  ],
+  "howToPlay": {
+    "combo": "E to throw the flag behind the enemy, Q to dash and knock up, then R to trap.",
+    "basics": [
+      "E plus Q is your main gank tool.",
+      "R works best on a carry so they can't escape.",
+      "E plus Q can also take you over walls to escape."
+    ]
+  }
+}

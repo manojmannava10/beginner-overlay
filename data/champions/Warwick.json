@@ -1,0 +1,30 @@
+{
+  "id": "Warwick",
+  "name": "Warwick",
+  "summary": "Warwick is a wolf-like monster who plays jungle or top. He senses hurt enemies from far away and pins them with his ultimate.",
+  "abilities": {
+    "passive": "His attacks deal extra [[magic|magic damage]]. Below 50% health they [[heal]] him, three times more below 25%.",
+    "q": "Lunges and bites for [[magic|magic damage]] based on max health, [[heal|healing 25–75%]] of it. Holding it latches on and follows the target.",
+    "w": "Senses champions below 50% health and runs at them with [[movespeed|35–65% move speed]]. Attacks on low enemies gain [[attackspeed|70–110% attack speed]].",
+    "e": "Takes [[damagereduction|35–55% less damage]] for 2.75 seconds, then howls, [[fear|scaring]] nearby enemies for 1 second.",
+    "r": "Leaps forward and [[suppress|suppresses]] the first champion for 1.5 seconds, attacking and [[heal|healing]] from all damage."
+  },
+  "tipsAgainst": [
+    "Staying above half health keeps him from sensing you.",
+    "Waiting until his E ends before fighting helps."
+  ],
+  "watchOutFor": [
+    "His ultimate leaps very far and holds you in place."
+  ],
+  "tipsWith": [
+    "Warwick hunts low enemies. Damaging enemies helps him find them."
+  ],
+  "howToPlay": {
+    "combo": "R to leap in, Q, then E.",
+    "basics": [
+      "W lets you track hurt enemies.",
+      "Fighting low heals you a lot.",
+      "E can save you from burst damage."
+    ]
+  }
+}

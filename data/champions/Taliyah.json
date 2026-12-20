@@ -1,0 +1,30 @@
+{
+  "id": "Taliyah",
+  "name": "Taliyah",
+  "summary": "Taliyah is a stone weaver who plays mid or jungle. She throws rocks, flings enemies, and can ride a long wall across the map.",
+  "abilities": {
+    "passive": "Gains [[movespeed|move speed]] near walls.",
+    "q": "Throws 5 rocks for [[magic|magic damage]]. Casting on used ground throws one boulder that [[slow|slows by 20–40%]].",
+    "w": "Makes the ground erupt after a moment, [[knockback|throwing enemies]] in the direction she picks.",
+    "e": "Scatters stones that [[slow|slow by 20%]]. Enemies who dash or are thrown over them take more damage and are [[stun|stunned]].",
+    "r": "Creates a huge wall for 4 seconds. She can ride along it as it forms."
+  },
+  "tipsAgainst": [
+    "Dashing over her stones (E) gets you stunned, so walking around them helps.",
+    "Her wall can cut off your escape in big fights."
+  ],
+  "watchOutFor": [
+    "Her W can throw you into her stones."
+  ],
+  "tipsWith": [
+    "Taliyah's wall can trap enemies or block chases."
+  ],
+  "howToPlay": {
+    "combo": "E to place stones, W to throw enemies over them, then Q.",
+    "basics": [
+      "Throwing enemies over your stones stuns them.",
+      "Q is stronger on fresh ground, so moving between casts helps.",
+      "R lets you roam or block enemies."
+    ]
+  }
+}

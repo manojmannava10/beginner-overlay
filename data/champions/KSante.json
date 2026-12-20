@@ -1,0 +1,30 @@
+{
+  "id": "KSante",
+  "name": "K'Sante",
+  "summary": "K'Sante is a tank who plays top. He's very hard to kill, and his ultimate trades his toughness for a lot of damage.",
+  "abilities": {
+    "passive": "His spells mark enemies so his next attack deals extra damage.",
+    "q": "Slams forward for [[physical|physical damage]], [[slow|slowing by 80%]] briefly. After 2 hits, it sends a shockwave that [[stun|stuns]] and [[pull|pulls]] for 1 second.",
+    "w": "Braces, becoming [[unstoppable]] and taking [[damagereduction|25% less damage]], then rams forward, [[knockback|knocking back]] and [[stun|stunning]] for 0.5–1.75 seconds.",
+    "e": "[[dash|Dashes]] and gets a [[shield]]. Dashing to an ally goes farther and shields them too.",
+    "r": "[[knockback|Kicks a champion away]], through a wall if one is behind them, then goes All Out for 15 seconds: [[attackspeed|40–80% attack speed]] and much more damage, but much less health and armor."
+  },
+  "tipsAgainst": [
+    "Staying away from walls when his ultimate is ready avoids getting kicked through them.",
+    "During All Out he's much easier to kill, which is a good time to focus him."
+  ],
+  "watchOutFor": [
+    "His ultimate kicks you away from your team. Staying close to allies helps."
+  ],
+  "tipsWith": [
+    "K'Sante takes damage for your team, so letting him go first works well."
+  ],
+  "howToPlay": {
+    "combo": "Q, Q, then Q again to pull, W to charge in, then E to shield an ally.",
+    "basics": [
+      "W blocks damage and stuns.",
+      "E can shield your carry.",
+      "R can separate the enemy carry from their team."
+    ]
+  }
+}

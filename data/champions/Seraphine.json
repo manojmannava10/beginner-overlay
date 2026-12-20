@@ -1,0 +1,30 @@
+{
+  "id": "Seraphine",
+  "name": "Seraphine",
+  "summary": "Seraphine is a singer who plays support or mid. She shields and heals allies and charms enemies with her song.",
+  "abilities": {
+    "passive": "Every third spell casts twice. Spells near allies power up her next attack.",
+    "q": "Fires a note that deals [[magic|magic damage]], more the lower the enemy's health.",
+    "w": "Gives nearby allies a [[shield]] and [[movespeed|move speed]]. If she's already shielded, allies also [[heal|heal 8–16% of their missing health]].",
+    "e": "Fires a soundwave that deals [[magic|magic damage]] and [[slow|slows heavily]] for 1.1–1.5 seconds. Slowed enemies are [[root|rooted]]; stuck enemies are [[stun|stunned]].",
+    "r": "Sings a long wave that [[charm|charms]] enemies for 1.25–1.75 seconds. It travels farther each time it passes a champion, even an ally."
+  },
+  "tipsAgainst": [
+    "Her ultimate is a wide line, so moving out of it avoids the charm.",
+    "She's fragile, so catching her alone works well."
+  ],
+  "watchOutFor": [
+    "Her ultimate can charm your whole team if you're standing in a line."
+  ],
+  "tipsWith": [
+    "Seraphine's ultimate goes farther through allies, so standing in its path helps it reach enemies."
+  ],
+  "howToPlay": {
+    "combo": "E to slow, Q, then R.",
+    "basics": [
+      "Your third spell casts twice, so planning it matters.",
+      "W protects your team during fights.",
+      "R through an ally reaches farther."
+    ]
+  }
+}

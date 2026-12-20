@@ -1,0 +1,30 @@
+{
+  "id": "Blitzcrank",
+  "name": "Blitzcrank",
+  "summary": "Blitzcrank is a robot support. He grabs enemies with a long rocket hand and pulls them to his team.",
+  "abilities": {
+    "passive": "Gets a [[shield]] based on his mana when his health gets low.",
+    "q": "Fires his hand, [[pull|pulling]] the first enemy hit to him and dealing [[magic|magic damage]].",
+    "w": "Gains [[movespeed|60–80% move speed]] and [[attackspeed|30–70% attack speed]] for 5 seconds, then is [[slow|slowed by 30%]] for 1.5 seconds.",
+    "e": "His next attack [[knockup|knocks up]] for 1 second.",
+    "r": "Zaps nearby enemies for [[magic|magic damage]], [[silence|silencing]] them for 0.5 seconds and breaking their shields."
+  },
+  "tipsAgainst": [
+    "Standing behind your minions blocks his grab (Q), since it hits the first thing it touches.",
+    "He likes to grab from bushes, so keeping an eye on nearby grass helps."
+  ],
+  "watchOutFor": [
+    "If his grab hits you, you'll be pulled to him and knocked up. Minions between you and him keep you safe."
+  ],
+  "tipsWith": [
+    "When Blitzcrank grabs someone, attacking them right away often gets a kill."
+  ],
+  "howToPlay": {
+    "combo": "Q to grab, E to knock them up, then R.",
+    "basics": [
+      "Aiming your grab around minions is the main skill.",
+      "Grabbing from bushes is harder for enemies to see coming.",
+      "W can help you catch up or get away."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Viktor",
+  "name": "Viktor",
+  "summary": "Viktor is a mage who plays mid. He fires lasers, stuns enemies with a gravity field, and creates a storm with his ultimate.",
+  "abilities": {
+    "passive": "Gains fragments from kills. Every 100 fragments upgrades one of his spells.",
+    "q": "Zaps an enemy for [[magic|magic damage]] and gets a [[shield]]. His next attack hits harder.",
+    "w": "Places a field for 4 seconds that [[slow|slows]] enemies. Those who stay 1.25 seconds are [[stun|stunned]] for 1.5 seconds.",
+    "e": "Fires a laser in a line for [[magic|magic damage]].",
+    "r": "Creates a storm for 6.5 seconds that deals [[magic|magic damage]] every second and follows champions it hit."
+  },
+  "tipsAgainst": [
+    "Leaving his gravity field (W) quickly avoids the stun.",
+    "Moving sideways can dodge his laser (E)."
+  ],
+  "watchOutFor": [
+    "Staying in his gravity field stuns you."
+  ],
+  "tipsWith": [
+    "Viktor's field can stun enemies, which sets up your spells."
+  ],
+  "howToPlay": {
+    "combo": "W to slow, E, Q, then R.",
+    "basics": [
+      "E pokes from a distance.",
+      "W stops divers.",
+      "R keeps hurting anyone it hits."
+    ]
+  }
+}

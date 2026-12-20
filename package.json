@@ -2,19 +2,25 @@
   "name": "beginner-overlay",
   "version": "0.1.0",
   "private": true,
+  "author": "Beginner Overlay contributors",
   "description": "Free, open-source overlay that explains enemy champions to new players. Static info only.",
   "main": "./out/main/index.js",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "npm run typecheck && electron-vite build",
+    "build:tester": "node scripts/build-tester.mjs",
+    "dist:win": "npm run typecheck && npm run build:tester && electron-builder --win portable --x64",
     "preview": "electron-vite preview",
     "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
     "typecheck:web": "tsc --noEmit -p tsconfig.web.json --composite false",
     "typecheck": "npm run typecheck:node && npm run typecheck:web",
-    "test": "npm run validate:data && node --test \"src/**/*.test.ts\"",
-    "validate:data": "node scripts/validate-champions.mjs"
+    "test": "npm run validate:data && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"src/**/*.test.ts\"",
+    "validate:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-champions.mjs",
+    "sync:champions": "node scripts/sync-champions.mjs"
   },
   "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "koffi": "^2.16.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "uiohook-napi": "^1.5.5"
@@ -26,6 +32,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "electron": "^45.8.2",
+    "electron-builder": "26.18.0",
     "electron-vite": "^6.0.0",
     "typescript": "^5.9.3",
     "vite": "^8.4.4"

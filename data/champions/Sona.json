@@ -1,0 +1,30 @@
+{
+  "id": "Sona",
+  "name": "Sona",
+  "summary": "Sona is a musician support. She plays songs that hurt enemies, heal and speed up allies, and stun a group with her ultimate.",
+  "abilities": {
+    "passive": "Every few spells, her next attack deals extra [[magic|magic damage]] with a bonus effect based on her last song.",
+    "q": "Hurts the two nearest enemies for [[magic|magic damage]]. Allies near her get extra damage on their next attack.",
+    "w": "[[heal|Heals]] her and the most hurt nearby ally. Allies near her get a [[shield]].",
+    "e": "Gives her [[movespeed|20% move speed]], and allies near her get [[movespeed|10–18% move speed]].",
+    "r": "Plays a chord that [[stun|stuns]] enemies in a line for 1.5 seconds."
+  },
+  "tipsAgainst": [
+    "She's fragile, so catching her alone works well.",
+    "Moving out of the line of her ultimate avoids the stun."
+  ],
+  "watchOutFor": [
+    "Her ultimate stuns everyone in a wide line."
+  ],
+  "tipsWith": [
+    "Sona's songs heal, shield, and speed you up when you're near her."
+  ],
+  "howToPlay": {
+    "combo": "Q to hurt, W to heal, then R to stun.",
+    "basics": [
+      "Your songs help allies near you.",
+      "W heals the most hurt ally.",
+      "R on several enemies can win a fight."
+    ]
+  }
+}

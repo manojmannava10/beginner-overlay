@@ -1,0 +1,30 @@
+{
+  "id": "Draven",
+  "name": "Draven",
+  "summary": "Draven is a bottom lane marksman who spins axes. He catches his axes to keep doing big damage.",
+  "abilities": {
+    "passive": "Catching axes and killing things earns fans. Champion kills give him extra gold based on how many fans he has.",
+    "q": "His next attack throws a spinning axe that hits harder and bounces up. Catching it readies another. He can juggle two.",
+    "w": "Becomes ghosted, gaining [[movespeed|50–70% move speed]] and [[attackspeed|20–40% attack speed]]. Catching an axe resets it.",
+    "e": "Throws axes to the side that [[knockback|knock enemies aside]] and [[slow|slow by 20–40%]] for 2 seconds.",
+    "r": "Throws two huge axes across the map for [[physical|physical damage]]. They come back after hitting a champion. If an enemy ends up low enough, he [[execute|executes]] them."
+  },
+  "tipsAgainst": [
+    "Standing where his axes land makes catching them risky for him.",
+    "Chasing axes can pull him out of position, which is a good time to catch him."
+  ],
+  "watchOutFor": [
+    "He hits very hard early, so early fights against him are risky."
+  ],
+  "tipsWith": [
+    "Draven does huge damage early. Helping him get kills in lane makes him very strong."
+  ],
+  "howToPlay": {
+    "combo": "Q, attack, catch the axe, attack again. E stops them from escaping.",
+    "basics": [
+      "The spot where your axe will land is shown on the ground.",
+      "Chasing an axe into danger usually isn't worth it.",
+      "W helps you reach axes faster."
+    ]
+  }
+}

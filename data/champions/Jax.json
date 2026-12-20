@@ -1,0 +1,30 @@
+{
+  "id": "Jax",
+  "name": "Jax",
+  "summary": "Jax is a weapon master who plays top or jungle. He jumps onto enemies, dodges their attacks, and gets stronger the longer the game goes.",
+  "abilities": {
+    "passive": "Each attack in a row makes him attack faster.",
+    "q": "Leaps to an enemy, ally, or ward. On enemies, it deals [[physical|physical damage]].",
+    "w": "His next attack or leap deals extra [[magic|magic damage]].",
+    "e": "For up to 2 seconds he dodges all attacks and takes [[damagereduction|25% less area damage]], then [[stun|stuns]] nearby enemies for 1 second.",
+    "r": "Every third attack deals extra [[magic|magic damage]]. When used, he slams the ground and gains [[resists|armor and magic resist]] for 8 seconds."
+  },
+  "tipsAgainst": [
+    "Attacking him while he's spinning his lamp (E) does nothing, so stepping back until it ends works better.",
+    "He's much stronger late, so early fights tend to go better."
+  ],
+  "watchOutFor": [
+    "His E dodges attacks, then stuns everyone near him."
+  ],
+  "tipsWith": [
+    "Jax is great alone in side lanes, where he pulls enemies away from your team."
+  ],
+  "howToPlay": {
+    "combo": "E to start dodging, Q to jump in, W, attack, then E again to stun.",
+    "basics": [
+      "E works best before the enemy attacks, not after.",
+      "Q to a ward or ally makes a good escape.",
+      "R gives you extra defense in fights."
+    ]
+  }
+}

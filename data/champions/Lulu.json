@@ -1,0 +1,30 @@
+{
+  "id": "Lulu",
+  "name": "Lulu",
+  "summary": "Lulu is a fairy support. She makes allies bigger, shields them, and turns enemies into harmless critters.",
+  "abilities": {
+    "passive": "Her fairy Pix fires extra bolts for [[magic|magic damage]] when the champion he's with attacks.",
+    "q": "She and Pix fire bolts that deal [[magic|magic damage]] and [[slow]] enemies (fading over 2 seconds).",
+    "w": "On an ally: [[movespeed|25% move speed]] and [[attackspeed|20–30% attack speed]]. On an enemy: [[polymorph|turns them into a critter]] for 1.2–2 seconds.",
+    "e": "On an ally: Pix joins them and gives a [[shield]]. On an enemy: deals [[magic|magic damage]] and [[reveal|reveals]] them.",
+    "r": "Makes an ally huge, [[knockup|knocking up]] nearby enemies for 1 second. The ally gains [[heal|275–575 max health]] and [[slow|slows nearby enemies by 30–60%]] for 7 seconds."
+  },
+  "tipsAgainst": [
+    "Her shield (E) makes her carry hard to kill, so waiting for it to drop helps.",
+    "She's fragile, so catching her alone works well."
+  ],
+  "watchOutFor": [
+    "Her W can turn you into a critter, so you can't attack or use spells for a moment."
+  ],
+  "tipsWith": [
+    "Lulu's ultimate makes you huge and knocks up enemies around you."
+  ],
+  "howToPlay": {
+    "combo": "E to shield, W to speed up, then R.",
+    "basics": [
+      "Protecting your carry is your main job.",
+      "W on the strongest enemy stops their damage.",
+      "R can save an ally who's being dived."
+    ]
+  }
+}

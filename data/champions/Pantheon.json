@@ -1,0 +1,30 @@
+{
+  "id": "Pantheon",
+  "name": "Pantheon",
+  "summary": "Pantheon is a spear warrior who plays top, mid, or support. He stuns, blocks damage from one side, and can drop in from far away.",
+  "abilities": {
+    "passive": "After a few attacks and spells, his next spell is powered up.",
+    "q": "Stabs or throws his spear for [[physical|physical damage]], more against enemies under 20% health.",
+    "w": "Leaps to an enemy and [[stun|stuns]] them for 1 second.",
+    "e": "Raises his shield in one direction for 1.5 seconds, blocking all damage from that side (except towers), then slams.",
+    "r": "Leaps into the sky and crashes down far away, dealing damage in a line and [[slow|slowing by 50%]] for 2 seconds."
+  },
+  "tipsAgainst": [
+    "His shield (E) blocks damage from the front, so hitting him from the side or behind works better.",
+    "A big circle on the ground means he's about to land with his ultimate."
+  ],
+  "watchOutFor": [
+    "His W stuns you as soon as he jumps on you."
+  ],
+  "tipsWith": [
+    "Pantheon's ultimate can bring him to your fight from far away."
+  ],
+  "howToPlay": {
+    "combo": "W to stun, Q, then E.",
+    "basics": [
+      "Powered-up spells come after a few attacks and spells.",
+      "R lets you join fights across the map.",
+      "E blocks damage from one side."
+    ]
+  }
+}

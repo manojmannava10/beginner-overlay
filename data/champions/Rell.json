@@ -1,0 +1,30 @@
+{
+  "id": "Rell",
+  "name": "Rell",
+  "summary": "Rell is an iron rider who plays support. She crashes into fights, links to allies, and pulls enemies together with magnets.",
+  "abilities": {
+    "passive": "Her attacks and spells steal [[resists|armor and magic resist]] from enemies.",
+    "q": "Thrusts her lance, [[stun|stunning]] for 0.65 seconds, breaking [[shield|shields]], and dealing [[magic|magic damage]].",
+    "w": "Leaps off her mount and crashes down, [[knockup|knocking up]] enemies. She gets a [[shield]] and becomes much tougher until she remounts.",
+    "e": "She and an ally charge with [[movespeed|15–30% move speed]] for 3 seconds. Her next attack explodes around the target.",
+    "r": "[[pull|Pulls]] nearby enemies to her, then keeps dragging them in for 2 seconds while dealing [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "Spreading out keeps her ultimate from pulling your whole team together.",
+    "Her crash (W) has a short wind-up, so moving away when she charges in can avoid it."
+  ],
+  "watchOutFor": [
+    "Her W crash knocks you up when she lands on you."
+  ],
+  "tipsWith": [
+    "Rell starts fights by crashing in, so following her works well."
+  ],
+  "howToPlay": {
+    "combo": "E with an ally, W to crash in, R, then Q to stun.",
+    "basics": [
+      "W is how you start most fights.",
+      "E with your carry helps you both get in or out.",
+      "R is best when several enemies are near you."
+    ]
+  }
+}

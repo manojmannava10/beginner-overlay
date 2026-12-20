@@ -1,0 +1,30 @@
+{
+  "id": "Leblanc",
+  "name": "LeBlanc",
+  "summary": "LeBlanc is a trickster who plays mid. She dashes in, bursts enemies, then dashes back, and can make copies of herself.",
+  "abilities": {
+    "passive": "When her health drops below 40%, she turns [[invisible]] for 1 second and leaves a copy of herself.",
+    "q": "Marks an enemy for [[magic|magic damage]]. Hitting them with another spell pops the mark for more.",
+    "w": "[[dash|Dashes]] to a spot for [[magic|magic damage]]. She can dash back within 4 seconds.",
+    "e": "Fires a chain at the first enemy. If they stay chained for 1.5 seconds, they're [[root|rooted]] for 1.5 seconds.",
+    "r": "Copies her last spell with extra damage."
+  },
+  "tipsAgainst": [
+    "Not every LeBlanc is real; her copy looks just like her.",
+    "Staying near your team makes her burst less deadly."
+  ],
+  "watchOutFor": [
+    "Her chain (E) roots you if you don't break it quickly by moving away."
+  ],
+  "tipsWith": [
+    "LeBlanc can take out one enemy very fast. Joining right after her burst often gets the kill."
+  ],
+  "howToPlay": {
+    "combo": "Q, then W to dash in, R, then E.",
+    "basics": [
+      "W lets you dash in and back out.",
+      "Your damage comes all at once, so timing matters.",
+      "R copies your best spell for that moment."
+    ]
+  }
+}

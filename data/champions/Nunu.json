@@ -1,0 +1,30 @@
+{
+  "id": "Nunu",
+  "name": "Nunu & Willump",
+  "summary": "Nunu & Willump are a boy and his yeti who play jungle. They roll a giant snowball into enemies and freeze an area with their ultimate.",
+  "abilities": {
+    "passive": "Gives Willump and a nearby ally [[attackspeed|attack speed]] and [[movespeed|move speed]].",
+    "q": "Willump bites a target. On monsters and minions it deals big [[true|true damage]] and [[heal|heals]]; on champions it deals [[magic|magic damage]] and heals less.",
+    "w": "Rolls a snowball that grows as it goes. Hitting a champion, big monster, or wall [[knockup|knocks up]] for 0.5–1.25 seconds.",
+    "e": "Throws snowballs (up to three times) that [[slow]] enemies. After 3 seconds, slowed enemies nearby are [[root|rooted]].",
+    "r": "Channels a blizzard for up to 3 seconds, [[slow|slowing]] enemies more and more and gaining a [[shield]], then explodes for big [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "A stun or knock-up stops his ultimate before it explodes.",
+    "His snowball is big and visible, so moving out of its path avoids the knock-up."
+  ],
+  "watchOutFor": [
+    "If his ultimate is charging around you, leaving the area quickly avoids huge damage."
+  ],
+  "tipsWith": [
+    "Nunu's snowball starts fights, and following it in works well."
+  ],
+  "howToPlay": {
+    "combo": "W snowball, E to root, then R.",
+    "basics": [
+      "Q is a strong way to secure big monsters.",
+      "Rolling W from far away hits harder.",
+      "R works best when enemies can't walk out."
+    ]
+  }
+}

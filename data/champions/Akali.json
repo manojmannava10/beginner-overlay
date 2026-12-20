@@ -1,0 +1,31 @@
+{
+  "id": "Akali",
+  "name": "Akali",
+  "summary": "Akali is a ninja assassin who plays in the mid or top lane. She dashes in, hides in a smoke cloud, and tries to take out one target fast.",
+  "abilities": {
+    "passive": "Hitting a champion with a spell makes a ring around them. Leaving the ring makes her next attack reach farther and deal more [[magic|magic damage]].",
+    "q": "Throws kunai in a fan, dealing [[magic|magic damage]] and [[slow|slowing]] enemies at the tip by 50% for 0.5 seconds.",
+    "w": "Drops a smoke cloud for 5–7 seconds. Inside it she is [[invisible]], and she gains [[movespeed|30–50% move speed]] that fades.",
+    "e": "Flips backward and throws a shuriken that deals [[magic|magic damage]]. Using it again [[dash|dashes]] her to whatever it hit.",
+    "r": "[[dash|Dashes]] through an enemy champion. After 2.5 seconds she can dash again, dealing more [[magic|magic damage]] the less health the enemies have."
+  },
+  "tipsAgainst": [
+    "A Control Ward or Oracle Lens can [[reveal]] her inside her smoke (W).",
+    "Her second ultimate dash hurts more when you're low, so staying healthy makes her burst weaker.",
+    "Staying near your team makes it harder for her to catch you alone."
+  ],
+  "watchOutFor": [
+    "When she disappears into her smoke, she's still nearby. Moving away from the cloud can keep you safe."
+  ],
+  "tipsWith": [
+    "Akali is good at catching one enemy. Being close by when she dashes in helps her finish the fight."
+  ],
+  "howToPlay": {
+    "combo": "E to mark, E again to dash, attack, Q, then W if they fight back.",
+    "basics": [
+      "Q can last-hit minions, but it uses a lot of energy.",
+      "Leaving your passive ring and stepping back in gives you a strong long-range attack.",
+      "W also works as an escape, not only for attacking."
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import { app, Menu, nativeImage, Tray, type MenuItemConstructorOptions } from 'electron'
 import { APP_NAME } from '@shared/constants'
 import { PHASES, type Phase } from '@shared/types'
+import type { LeagueStatus } from './league/detector'
 import type { OverlayStore } from './overlayStore'
 
 const PHASE_LABELS: Record<Phase, string> = {
@@ -9,6 +10,11 @@ const PHASE_LABELS: Record<Phase, string> = {
   loading: 'Loading screen',
   inGame: 'In game',
   postGame: 'Post game'
+}
+
+const STATUS_LABELS: Record<LeagueStatus, string> = {
+  notRunning: 'League: not running',
+  connected: 'League: connected'
 }
 
 /** A 16×16 teal dot, drawn in code so we don't need an icon file yet. */
@@ -29,45 +35,73 @@ function trayIcon(): Electron.NativeImage {
   return nativeImage.createFromBitmap(pixels, { width: size, height: size })
 }
 
+export interface TrayOptions {
+  isDev: boolean
+  isTesterBuild: boolean
+  keyboardOk: boolean
+  leagueStatus(): LeagueStatus
+  /** Phase controls only: true while phases come from League, false while set by hand. */
+  isAutoDetect(): boolean
+  setAutoDetect(): void
+  setManualPhase(phase: Phase): void
+  onResetPosition(): void
+}
+
 /**
  * Tray menu. The panel has no frame or taskbar entry, so this is how you quit.
- * In dev it also holds the phase switcher (same as Ctrl+Shift+1…5).
+ * In dev and in the tester build it also holds the manual phase switcher (same as Ctrl+Shift+1…5).
+ * Returns a function that rebuilds the menu (call it when something it shows changes).
  */
-export function createTray(
-  store: OverlayStore,
-  options: { isDev: boolean; keyboardOk: boolean }
-): Tray {
+export function createTray(store: OverlayStore, options: TrayOptions): () => void {
+  // Testers see "Test: …" and the version (so bug reports say which build they ran).
+  const prefix = options.isDev ? 'Dev' : 'Test'
+  const title = options.isTesterBuild ? `${APP_NAME} ${app.getVersion()} (test build)` : APP_NAME
+
   const tray = new Tray(trayIcon())
   tray.setToolTip(APP_NAME)
 
   const build = (): void => {
+    const phaseControls = options.isDev || options.isTesterBuild
+    const auto = !phaseControls || options.isAutoDetect()
     const items: MenuItemConstructorOptions[] = [
-      { label: APP_NAME, enabled: false },
-      { label: `Phase: ${PHASE_LABELS[store.currentPhase]}`, enabled: false }
+      { label: title, enabled: false },
+      { label: STATUS_LABELS[options.leagueStatus()], enabled: false },
+      { label: `Phase: ${PHASE_LABELS[store.currentPhase]}${auto ? '' : ' (set by hand)'}`, enabled: false }
     ]
     if (!options.keyboardOk) {
-      items.push({ label: '⚠ Keyboard listener failed (see console)', enabled: false })
+      const hint = options.isDev ? 'see console' : "Tab and F1 won't work"
+      items.push({ label: `⚠ Keyboard listener failed (${hint})`, enabled: false })
     }
-    if (options.isDev) {
+    if (phaseControls) {
       items.push(
         { type: 'separator' },
         {
-          label: 'Dev: switch phase',
+          label: `${prefix}: detect phase from League`,
+          type: 'checkbox',
+          checked: auto,
+          click: () => options.setAutoDetect()
+        },
+        {
+          label: `${prefix}: set phase by hand (mock teams)`,
           submenu: PHASES.map((phase, i) => ({
             label: `${PHASE_LABELS[phase]}    Ctrl+Shift+${i + 1}`,
             type: 'radio' as const,
-            checked: store.currentPhase === phase,
-            click: () => store.setPhase(phase)
+            checked: !auto && store.currentPhase === phase,
+            click: () => options.setManualPhase(phase)
           }))
         },
-        { label: 'Dev: press hotkey (same as F1)', click: () => store.pressHotkey() }
+        { label: `${prefix}: press hotkey (same as F1)`, click: () => store.pressHotkey() }
       )
     }
-    items.push({ type: 'separator' }, { label: `Quit ${APP_NAME}`, click: () => app.quit() })
+    items.push(
+      { type: 'separator' },
+      { label: 'Reset panel position', click: () => options.onResetPosition() },
+      { label: `Quit ${APP_NAME}`, click: () => app.quit() }
+    )
     tray.setContextMenu(Menu.buildFromTemplate(items))
   }
 
   build()
   store.subscribe(build)
-  return tray
+  return build
 }

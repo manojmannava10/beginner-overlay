@@ -1,0 +1,30 @@
+{
+  "id": "Ambessa",
+  "name": "Ambessa",
+  "summary": "Ambessa is a fighter who plays top lane or jungle. She dashes a little after every ability and chains quick combos to stay in fights.",
+  "abilities": {
+    "passive": "Pressing attack or move while casting a spell makes her [[dash|dash]] a short way afterward. Her next attack then reaches farther, hits harder, and gives back energy.",
+    "q": "Sweeps her blades in a half circle for [[physical|physical damage]]; enemies at the edge take the most. Hitting someone readies a slam in a line.",
+    "w": "Gets a [[shield]] and braces for 0.5 seconds, then slams the ground for [[physical|physical damage]]. It hits harder if she blocked damage while bracing.",
+    "e": "Whips her blades around her for [[physical|physical damage]], [[slow|slowing]] enemies heavily for a moment.",
+    "r": "Becomes [[unstoppable]] and [[blink|blinks]] to the farthest enemy champion in a line, [[suppress|suppressing]] them for 0.75 seconds, then slams them down and [[stun|stuns]] them. Her abilities also [[lifesteal|heal her for 15–20%]] of their damage."
+  },
+  "tipsAgainst": [
+    "She needs to be close to you, so ranged champions can do well by keeping their distance.",
+    "Hitting her during her W brace makes the slam stronger, so waiting until it ends often works better."
+  ],
+  "watchOutFor": [
+    "Her ultimate goes to the farthest enemy in the line, so even the back line isn't safe. Spreading out helps."
+  ],
+  "tipsWith": [
+    "Ambessa's ultimate grabs a back-line enemy, which is a great time for your team to jump on them."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, Q, then W when they hit back. Pressing attack after each spell gives the little dash.",
+    "basics": [
+      "Weaving attacks between spells is a big part of your damage.",
+      "W is strongest when the enemy is about to hit you.",
+      "Your ultimate works well on a carry hiding behind their team."
+    ]
+  }
+}

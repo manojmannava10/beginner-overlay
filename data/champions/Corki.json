@@ -1,0 +1,30 @@
+{
+  "id": "Corki",
+  "name": "Corki",
+  "summary": "Corki is a pilot in a tiny plane who plays mid. He fires rockets from far away and picks up a special package to fly into fights.",
+  "abilities": {
+    "passive": "Part of his attack damage is dealt as [[true|true damage]].",
+    "q": "Lobs a bomb that deals [[magic|magic damage]] and [[reveal|reveals]] the area and champions hit for 6 seconds.",
+    "w": "Flies over a path and leaves fire for 2.5 seconds that burns enemies for [[magic|magic damage]]. With his package, he [[knockback|knocks enemies back]] instead.",
+    "e": "Fires a gatling gun in front of him for 4 seconds, dealing [[physical|physical damage]] and lowering [[armorshred|armor and magic resist]].",
+    "r": "Fires a missile that explodes on the first enemy hit. Every third missile is a big one. He holds up to 4."
+  },
+  "tipsAgainst": [
+    "Minions between you and him block his missiles (R).",
+    "He's easier to catch once his flight (W) is used."
+  ],
+  "watchOutFor": [
+    "With his package, he can fly into your team and knock you back."
+  ],
+  "tipsWith": [
+    "Corki's package flight knocks enemies away. Being ready to fight when he uses it helps."
+  ],
+  "howToPlay": {
+    "combo": "Q, E, and rockets (R), then attack.",
+    "basics": [
+      "Rockets let you hurt enemies from far away.",
+      "Picking up the package makes W much stronger.",
+      "W without the package works as an escape."
+    ]
+  }
+}

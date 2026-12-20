@@ -1,0 +1,30 @@
+{
+  "id": "Nilah",
+  "name": "Nilah",
+  "summary": "Nilah is a fighter with a whip blade who plays bottom. She shares healing with allies and dodges attacks.",
+  "abilities": {
+    "passive": "Gets more experience from last-hitting minions and boosts healing and shields she shares with nearby allies.",
+    "q": "Cracks her whip for [[physical|physical damage]]. Hitting gives her attacks more range and [[attackspeed|attack speed]] for 4 seconds, and they hit in a cone.",
+    "w": "Wraps herself in mist for 2.25 seconds: dodges attacks, takes [[damagereduction|25% less magic damage]], and gains [[movespeed|15–25% move speed]]. Allies she touches get it too.",
+    "e": "[[dash|Dashes]] through a unit, hurting enemies on the way.",
+    "r": "Spins her whip for [[physical|physical damage]], then [[pull|pulls]] nearby enemies to her. She and nearby allies [[heal]] from the damage."
+  },
+  "tipsAgainst": [
+    "Her W dodges attacks, so waiting until it ends makes your attacks count.",
+    "Spreading out makes her ultimate pull fewer enemies."
+  ],
+  "watchOutFor": [
+    "Her ultimate pulls everyone nearby toward her."
+  ],
+  "tipsWith": [
+    "Nilah shares heals and shields, so fighting next to her makes you both tougher."
+  ],
+  "howToPlay": {
+    "combo": "E to dash in, Q, W, then R.",
+    "basics": [
+      "W can dodge an attacker's damage.",
+      "R works best on groups.",
+      "Last-hitting gives you extra experience."
+    ]
+  }
+}

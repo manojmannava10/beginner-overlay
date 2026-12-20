@@ -1,0 +1,30 @@
+{
+  "id": "Hwei",
+  "name": "Hwei",
+  "summary": "Hwei is a painter mage who plays mid or support. Each of his Q, W, and E opens three more spells, so he has nine to choose from.",
+  "abilities": {
+    "passive": "Hitting a champion with two different damaging spells leaves a mark that explodes after a moment for [[magic|magic damage]].",
+    "q": "Opens damage spells: a fast fireball, a long-range lightning bolt (stronger on lone or stuck targets), or a line of eruptions.",
+    "w": "Opens helpful spells: a current that gives allies [[movespeed|30–40% move speed]], a pool that gives [[shield|shields]], or lights that power up his next attacks.",
+    "e": "Opens control spells: a face that makes the first enemy [[fear|flee]] for 1–1.5 seconds, an eye that [[root|roots]] for 1.2–2 seconds, or jaws that [[slow]] and pull.",
+    "r": "Throws a painting that sticks to a champion for 3 seconds, [[slow|slowing]] nearby enemies more and more, then shatters for [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "He has no dash, so he's easy to catch when he's alone.",
+    "His eye (E then W) roots the first champion who walks near it, so going around it helps."
+  ],
+  "watchOutFor": [
+    "Getting hit by two of his spells leaves a mark under you that explodes."
+  ],
+  "tipsWith": [
+    "Hwei's control spells can lock enemies down. Following up right after works well."
+  ],
+  "howToPlay": {
+    "combo": "E then Q to scare, then Q then W (the long bolt) for big damage.",
+    "basics": [
+      "Picking between damage, help, and control is the core of Hwei.",
+      "Two spells on one enemy trigger your passive.",
+      "Staying behind your team matters, since you have no dash."
+    ]
+  }
+}

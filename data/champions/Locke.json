@@ -1,0 +1,30 @@
+{
+  "id": "Locke",
+  "name": "Locke",
+  "summary": "Locke is an exorcist who fights up close. He marks enemies with nails, teleports to them, and can seal away low-health enemies with his ultimate.",
+  "abilities": {
+    "passive": "His attacks deal extra [[magic|magic damage]] that grows the more health the enemy is missing.",
+    "q": "Throws soul nails for [[magic|magic damage]] that mark enemies and [[slow]] them (25–60%, more nails slow more). His attacks use up the nails for extra damage.",
+    "w": "Sets his soul on fire for 5 seconds: [[attackspeed|attack speed]] and [[movespeed|40% move speed]], but he takes [[true|2% of his current health]] each second. Then he [[heal|heals]] some of it back.",
+    "e": "[[blink|Teleports]] to a spot for [[magic|magic damage]]. His next attack [[dash|dashes]] to the target, hurting enemies on the way. Takedowns reset it.",
+    "r": "Throws an artifact that deals [[magic|magic damage]] and [[slow|slows heavily]], fading over 2 seconds. Marked champions brought low enough are sealed away ([[execute|executed]])."
+  },
+  "tipsAgainst": [
+    "His damage grows as your health drops, so staying healthy helps a lot.",
+    "A stun when he dashes in can stop his combo, since he has to be close."
+  ],
+  "watchOutFor": [
+    "His ultimate can finish you off if you're low. Backing off early is safer."
+  ],
+  "tipsWith": [
+    "Locke finishes low enemies. Damaging them first sets him up."
+  ],
+  "howToPlay": {
+    "combo": "Q to nail them, E to dash in, W, then attack and R to finish.",
+    "basics": [
+      "Q then attacks is where your damage comes from.",
+      "W costs you health, so it works best when you're winning the fight.",
+      "R is strongest on enemies who are already low."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Sejuani",
+  "name": "Sejuani",
+  "summary": "Sejuani is a tank who rides a boar and plays jungle. She charges into enemies, stuns them with frost, and starts big fights.",
+  "abilities": {
+    "passive": "Out of combat she gains frost armor: extra armor and magic resist and immunity to [[slow|slows]]. Hitting a stunned enemy shatters it for big damage.",
+    "q": "Charges forward, [[knockup|knocking up]] enemies for 0.5 seconds and dealing [[magic|magic damage]].",
+    "w": "Swings her flail twice for [[physical|physical damage]], briefly [[slow|slowing]].",
+    "e": "Nearby melee allies' attacks add frost stacks. At 4 stacks, she can [[stun]] the target for 1 second.",
+    "r": "Throws a bola that [[stun|stuns]] the first champion for 1–1.5 seconds, then makes a storm that [[slow|slows by 80%]] for 2 seconds."
+  },
+  "tipsAgainst": [
+    "Spreading out makes her ultimate's storm hit fewer people.",
+    "Leaving the ice storm quickly avoids the big slow."
+  ],
+  "watchOutFor": [
+    "Her R stuns you, then slows everyone around you."
+  ],
+  "tipsWith": [
+    "Sejuani starts fights, and melee allies help her build frost stacks for her stun."
+  ],
+  "howToPlay": {
+    "combo": "R to stun, Q to charge in, W, then E.",
+    "basics": [
+      "R is your best tool for starting fights.",
+      "E stuns once enemies have 4 frost stacks.",
+      "Q works for engaging or escaping."
+    ]
+  }
+}

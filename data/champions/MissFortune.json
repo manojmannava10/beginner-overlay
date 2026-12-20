@@ -1,33 +1,30 @@
 {
   "id": "MissFortune",
   "name": "Miss Fortune",
-  "summary": "Miss Fortune is a marksman with two pistols. She shoots from range and can fire a huge wave of bullets at the whole enemy team.",
+  "summary": "Miss Fortune is a pirate marksman who plays in the bottom lane. Her big strength is her ultimate, a wave of bullets that can hit the whole enemy team.",
   "abilities": {
-    "passive": "Her first attack on a new target deals extra damage.",
-    "q": "Shoots an enemy, and the bullet bounces to an enemy behind them.",
-    "w": "Moves faster when she hasn't been hurt for a while. When used, she also attacks much faster for a few seconds.",
-    "e": "Makes bullets rain on an area, hurting and slowing enemies inside it.",
-    "r": "Stands still and fires waves of bullets in a wide cone for a few seconds."
+    "passive": "Her attacks deal extra damage whenever she hits a new target.",
+    "q": "Fires a shot that bounces to an enemy behind the first. The bounce can crit, and always crits if the first shot kills.",
+    "w": "Gains [[movespeed|move speed]] when out of combat. When used, she gets full speed and [[attackspeed|40–100% attack speed]] for 4 seconds.",
+    "e": "Rains bullets on an area for 2 seconds, [[slow|slowing by 40%]] and dealing [[magic|magic damage]].",
+    "r": "Channels for 3 seconds, firing 14–18 waves of bullets in a cone. Each wave deals [[physical|physical damage]] and can crit."
   },
   "tipsAgainst": [
-    "Her Q bounces to whoever stands behind the target. Don't stand right behind a low-health minion.",
-    "Her ultimate needs her to stand still. A stun or knock-back stops it.",
-    "Walk out of the area when bullets rain from the sky (E)."
+    "Her ultimate stops if she's stunned, knocked up, or silenced.",
+    "Getting out of the cone in front of her avoids her ultimate."
   ],
   "watchOutFor": [
-    "Her ultimate fires a huge cone of bullets. Get out of the cone fast by moving sideways.",
-    "Her bouncing shot (Q) hurts a lot more if the first target dies from it."
+    "Her ultimate can hurt your whole team if you all stand in front of her."
   ],
   "tipsWith": [
-    "Hold enemies in place with stuns or roots so her ultimate hits them the whole time.",
-    "Protect her while she fires her ultimate. She can't move during it."
+    "Miss Fortune's ultimate is strongest when enemies are stuck. Stunning a group lets her hit them all."
   ],
   "howToPlay": {
-    "combo": "E to slow them, then R in a cone while they're stuck in the rain.",
+    "combo": "E to slow the group, then R while they're in the cone.",
     "basics": [
-      "Switch targets often. Your first hit on a new target does extra damage.",
-      "Shoot a minion with Q so the bullet bounces into the enemy behind it.",
-      "Fire your ultimate from a safe spot, when enemies are grouped or held in place."
+      "Q bouncing off a minion onto a champion is a good poke.",
+      "Your ultimate works best from a safe spot behind your team.",
+      "Standing still is part of the ultimate, so picking a safe moment matters."
     ]
   }
 }

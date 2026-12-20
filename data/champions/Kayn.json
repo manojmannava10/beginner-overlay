@@ -1,0 +1,30 @@
+{
+  "id": "Kayn",
+  "name": "Kayn",
+  "summary": "Kayn is a jungler with a living scythe. He walks through walls, and later picks one of two forms: a tanky darkin or a sneaky assassin.",
+  "abilities": {
+    "passive": "Fighting melee or ranged champions earns him one of two forms. The darkin form [[heal|heals]] from spell damage; the assassin form hits harder at the start of fights.",
+    "q": "[[dash|Dashes]] and spins his scythe for [[physical|physical damage]].",
+    "w": "Swipes upward in a line for [[physical|physical damage]] and a fading [[slow]]. In darkin form it also [[knockup|knocks up]].",
+    "e": "Walks through walls with [[movespeed|move speed]], [[heal|healing]] when he first enters a wall.",
+    "r": "Dives inside an enemy he recently hit, becoming [[untargetable]], then bursts out for [[physical|physical damage]] after 2.5 seconds."
+  },
+  "tipsAgainst": [
+    "Wards around walls in the jungle help spot him coming through them.",
+    "A stun when he pops out of a champion (R) can catch him."
+  ],
+  "watchOutFor": [
+    "He can come straight through walls, so the jungle near your lane isn't fully safe."
+  ],
+  "tipsWith": [
+    "Kayn can surprise enemies through walls. Fighting near him gives him openings."
+  ],
+  "howToPlay": {
+    "combo": "E through a wall, W to slow, Q, then R.",
+    "basics": [
+      "E is how you cross the jungle quickly.",
+      "Picking a form as soon as it's ready gives you a big power boost.",
+      "R can dodge incoming damage while you're inside an enemy."
+    ]
+  }
+}

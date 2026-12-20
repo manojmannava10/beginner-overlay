@@ -1,0 +1,30 @@
+{
+  "id": "DrMundo",
+  "name": "Dr. Mundo",
+  "summary": "Dr. Mundo is a big tank who plays top or jungle. He throws cleavers to slow enemies and heals a lot with his ultimate.",
+  "abilities": {
+    "passive": "Ignores the first crowd control that would stop his movement (he drops a canister he can pick up to heal). He also has very high health regen.",
+    "q": "Throws a cleaver that deals [[magic|20–30% of the target's current health]] as damage and [[slow|slows by 40%]] for 2 seconds. Hitting [[heal|heals]] him.",
+    "w": "Charges up electricity, hurting nearby enemies each second and storing damage taken as gray health. Using it again explodes and [[heal|heals]] him back the gray health.",
+    "e": "His next attack hits harder, up to 40% more the lower his health. If it kills, the target flies away and hits other enemies.",
+    "r": "Gains [[heal|15–25% of his missing health as max health]], [[movespeed|15–35% move speed]], and [[heal|heals 20–60% of his max health]] over 10 seconds."
+  },
+  "tipsAgainst": [
+    "Items that reduce healing hurt him a lot.",
+    "Minions between you and him block his cleaver."
+  ],
+  "watchOutFor": [
+    "During his ultimate he heals huge amounts, so fighting him then usually goes badly."
+  ],
+  "tipsWith": [
+    "Dr. Mundo is very tough. Letting him take the hits at the front helps your team."
+  ],
+  "howToPlay": {
+    "combo": "Q to slow, walk in with W, then E on your attack.",
+    "basics": [
+      "Your cleaver costs health instead of mana, and it heals you when it hits.",
+      "R is strongest in the middle of a big fight.",
+      "You're very tough, so going first is often your job."
+    ]
+  }
+}

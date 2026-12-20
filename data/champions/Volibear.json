@@ -1,0 +1,30 @@
+{
+  "id": "Volibear",
+  "name": "Volibear",
+  "summary": "Volibear is a thunder bear who plays top or jungle. He charges at enemies, stuns them, and can shut down towers with his ultimate.",
+  "abilities": {
+    "passive": "His attacks and spells stack [[attackspeed|attack speed]], and eventually his attacks chain lightning to nearby enemies.",
+    "q": "Gains [[movespeed|12–26% move speed]] (double toward champions). His next attack [[stun|stuns]] for 1 second.",
+    "w": "Mauls an enemy and marks them. Mauling a marked enemy hits harder and [[heal|heals]] him.",
+    "e": "Calls lightning that deals [[magic|magic damage]] based on max health and [[slow|slows by 40%]]. If he's in the blast, he gets a [[shield]].",
+    "r": "Leaps and lands, gaining health, disabling nearby towers for 2–4 seconds, and [[slow|slowing]] enemies."
+  },
+  "tipsAgainst": [
+    "When he runs at you fast (Q), a stun is coming.",
+    "His ultimate shuts off towers, so a tower dive is possible when it's ready."
+  ],
+  "watchOutFor": [
+    "His ultimate turns off your tower for a few seconds."
+  ],
+  "tipsWith": [
+    "Volibear can dive under towers. Following him in can win the fight."
+  ],
+  "howToPlay": {
+    "combo": "Q to stun, W, E, then W again.",
+    "basics": [
+      "R lets you dive towers.",
+      "Standing in your own E gives you a shield.",
+      "W twice on the same target heals you."
+    ]
+  }
+}

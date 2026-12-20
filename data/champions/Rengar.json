@@ -1,0 +1,30 @@
+{
+  "id": "Rengar",
+  "name": "Rengar",
+  "summary": "Rengar is a hunter who plays jungle or top. He leaps out of bushes and does a lot of damage quickly.",
+  "abilities": {
+    "passive": "Leaps at enemies from bushes. His spells build ferocity; at full ferocity his next spell is powered up.",
+    "q": "His next 2 attacks gain [[attackspeed|40% attack speed]], and the first hits harder.",
+    "w": "Roars for [[magic|magic damage]] and [[heal|heals]] 50% of recent damage taken. Powered up, it [[cleanse|removes crowd control]].",
+    "e": "Throws a bola for [[physical|physical damage]] that [[slow|slows by 30–90%]] and [[reveal|reveals]]. Powered up, it [[root|roots]] for 1.75 seconds.",
+    "r": "Gains [[movespeed|40–60% move speed]] and sees the nearest enemy champion. After 2 seconds he's [[camouflage|camouflaged]] and can leap from anywhere, lowering [[armorshred|armor]]."
+  },
+  "tipsAgainst": [
+    "Staying away from bushes when he's nearby limits his leaps.",
+    "A Control Ward or Oracle Lens can reveal him during his ultimate."
+  ],
+  "watchOutFor": [
+    "When his ultimate is on, an eye appears over your head. He's coming for you."
+  ],
+  "tipsWith": [
+    "Rengar jumps from bushes, so fights near grass suit him."
+  ],
+  "howToPlay": {
+    "combo": "Leap from a bush, Q, E, then W.",
+    "basics": [
+      "Leaping from bushes starts your combos.",
+      "Full ferocity spells are your strongest.",
+      "R helps you find and reach a target."
+    ]
+  }
+}

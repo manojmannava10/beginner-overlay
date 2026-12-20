@@ -1,0 +1,30 @@
+{
+  "id": "Mordekaiser",
+  "name": "Mordekaiser",
+  "summary": "Mordekaiser is an iron revenant who plays top. He takes one enemy into his own realm to fight them alone.",
+  "abilities": {
+    "passive": "After 3 attacks or spells on champions or monsters, he gets a damage aura and [[movespeed|move speed]].",
+    "q": "Smashes the ground for [[magic|magic damage]], more if it hits only one enemy.",
+    "w": "Stores damage he deals and takes. When used, he gets it as a [[shield]]; using it again turns some of the shield into [[heal|healing]].",
+    "e": "[[pull|Pulls]] enemies in a line toward him and deals [[magic|magic damage]].",
+    "r": "Takes one champion to his realm for 7 seconds, stealing 10% of their stats. If he wins there, he keeps the stats until they respawn."
+  },
+  "tipsAgainst": [
+    "Fighting him alone when his ultimate is ready is risky.",
+    "Staying out of his pull (E) line keeps you out of his Q."
+  ],
+  "watchOutFor": [
+    "His ultimate takes you away from your team for 7 seconds, where nobody can help."
+  ],
+  "tipsWith": [
+    "Mordekaiser takes one enemy away, which leaves the rest of the fight to your team."
+  ],
+  "howToPlay": {
+    "combo": "E to pull, Q, then R.",
+    "basics": [
+      "R on the strongest enemy removes them from the fight.",
+      "W shields you and can heal you.",
+      "Q hits hardest on a single target."
+    ]
+  }
+}

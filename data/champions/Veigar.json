@@ -1,0 +1,30 @@
+{
+  "id": "Veigar",
+  "name": "Veigar",
+  "summary": "Veigar is a tiny evil mage who plays mid. He gets permanently stronger every time his spells hit enemy champions.",
+  "abilities": {
+    "passive": "Hitting champions with spells or getting takedowns permanently gives him more ability power.",
+    "q": "Fires a bolt for [[magic|magic damage]] at the first two enemies. Kills give him permanent power.",
+    "w": "After a delay, dark matter falls on an area for [[magic|magic damage]].",
+    "e": "Creates a cage for 3 seconds. Enemies who touch the edge are [[stun|stunned]] for 1.5–2.5 seconds.",
+    "r": "Blasts an enemy champion for [[magic|magic damage]], up to double against enemies below 33% health."
+  },
+  "tipsAgainst": [
+    "Stepping away from the edge of his cage (E) avoids the stun.",
+    "His ultimate hits hardest at low health, so backing off early helps."
+  ],
+  "watchOutFor": [
+    "His cage stuns anyone who walks through its edge."
+  ],
+  "tipsWith": [
+    "Veigar's cage traps enemies, which sets up your spells."
+  ],
+  "howToPlay": {
+    "combo": "E to cage, W, Q, then R.",
+    "basics": [
+      "Last-hitting with Q makes you stronger forever.",
+      "The cage's edge is what stuns.",
+      "R works best on low enemies."
+    ]
+  }
+}

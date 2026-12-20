@@ -1,0 +1,30 @@
+{
+  "id": "Belveth",
+  "name": "Bel'Veth",
+  "summary": "Bel'Veth is a void empress who plays jungle. She attacks very fast and dashes in every direction, getting stronger the longer a fight goes.",
+  "abilities": {
+    "passive": "Gets lasting [[attackspeed|attack speed]] from takedowns on big minions, monsters, and champions, plus a short boost after each spell.",
+    "q": "[[dash|Dashes]] in a direction, dealing [[physical|physical damage]]. Each of the four directions has its own cooldown.",
+    "w": "Slams her tail, dealing [[magic|magic damage]], [[knockup|knocking up]] for 0.6–1 seconds, and [[slow|slowing by 30%]] for 2 seconds.",
+    "e": "Spins in place for 1.5 seconds, taking [[damagereduction|20–60% less damage]] and [[lifesteal|healing for 20–40%]] of her damage, hitting the lowest-health enemy.",
+    "r": "Eats Void Coral left by champion and epic monster takedowns, dealing [[true|true damage]] around her and taking her true form, which makes her much stronger. Her attacks also deal extra [[true|true damage]]."
+  },
+  "tipsAgainst": [
+    "Stuns and fighting together work well, because she wins long one-on-one fights.",
+    "Fighting near the coral she's about to eat is risky, since it powers her up."
+  ],
+  "watchOutFor": [
+    "She gets a powerful form after eating coral from champions or epic monsters like Baron."
+  ],
+  "tipsWith": [
+    "Bel'Veth wins long fights. Keeping her alive lets her do the rest."
+  ],
+  "howToPlay": {
+    "combo": "Q to dash in, W to knock up, attack, then E if they focus you.",
+    "basics": [
+      "Each Q direction has its own cooldown, so dashing in new directions keeps you moving.",
+      "Taking down big monsters makes you stronger.",
+      "Eating coral after kills unlocks your true form."
+    ]
+  }
+}

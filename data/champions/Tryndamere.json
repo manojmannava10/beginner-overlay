@@ -1,0 +1,30 @@
+{
+  "id": "Tryndamere",
+  "name": "Tryndamere",
+  "summary": "Tryndamere is a barbarian who plays top. He crits a lot and can't die for a few seconds with his ultimate.",
+  "abilities": {
+    "passive": "Builds fury by attacking and critting. Fury raises his crit chance.",
+    "q": "Gains attack damage the more health he's missing. When used, spends fury to [[heal]].",
+    "w": "Lowers nearby champions' attack damage for 4 seconds and [[slow|slows]] those walking away from him.",
+    "e": "Spins forward through enemies for [[physical|physical damage]]. Crits lower its cooldown.",
+    "r": "For 5 seconds he can't drop below a sliver of health, and he gains fury instantly."
+  },
+  "tipsAgainst": [
+    "During his ultimate he can't die, so stepping back or stunning him until it ends saves your damage.",
+    "Slows and keeping your distance keep him from reaching you."
+  ],
+  "watchOutFor": [
+    "Right after his ultimate ends, he often uses Q to heal, so saving damage for that moment works well."
+  ],
+  "tipsWith": [
+    "Tryndamere likes to push side lanes alone, which pulls enemies away from your team."
+  ],
+  "howToPlay": {
+    "combo": "E to spin in, W to slow, attack, then R when you're low.",
+    "basics": [
+      "R when you'd die, then Q to heal before it ends.",
+      "Pushing side lanes alone suits you.",
+      "Crits lower E's cooldown."
+    ]
+  }
+}

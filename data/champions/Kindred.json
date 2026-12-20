@@ -1,0 +1,30 @@
+{
+  "id": "Kindred",
+  "name": "Kindred",
+  "summary": "Kindred is a lamb and wolf duo who plays jungle. They mark enemies to hunt and can stop anyone in an area from dying for a few seconds.",
+  "abilities": {
+    "passive": "Marks enemies to hunt. Taking down marked targets permanently makes their spells stronger and their range longer.",
+    "q": "Vaults and fires arrows at up to 3 enemies for [[physical|physical damage]], gaining [[attackspeed|attack speed]] for 4 seconds.",
+    "w": "Wolf attacks enemies in an area for [[magic|magic damage]]. Moving and attacking also charges a [[heal]].",
+    "e": "[[slow|Slows an enemy by 30%]] for 1.5 seconds. The third attack on them makes Wolf pounce for extra damage.",
+    "r": "Blesses an area for 4 seconds where nobody can die, allies or enemies. At the end, everyone inside [[heal|heals]]."
+  },
+  "tipsAgainst": [
+    "Marks over enemies show who Kindred is hunting.",
+    "Their ultimate stops enemies from dying too, so stepping out until it ends saves your spells."
+  ],
+  "watchOutFor": [
+    "Their ultimate keeps everyone alive, including your target. Waiting it out usually works better."
+  ],
+  "tipsWith": [
+    "Kindred's ultimate keeps you alive inside the circle."
+  ],
+  "howToPlay": {
+    "combo": "W, E, then Q and attack.",
+    "basics": [
+      "Completing hunts makes you stronger over the game.",
+      "R can save an ally, or yourself.",
+      "Q also works as a small dash."
+    ]
+  }
+}

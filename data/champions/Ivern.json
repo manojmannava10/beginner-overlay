@@ -1,0 +1,31 @@
+{
+  "id": "Ivern",
+  "name": "Ivern",
+  "summary": "Ivern is a friendly tree who plays jungle. Instead of killing jungle monsters he frees them, and in fights he protects allies and roots enemies.",
+  "abilities": {
+    "passive": "Doesn't kill jungle camps. He grows a grove on them and frees them later for gold and experience.",
+    "q": "Throws a vine that [[root|roots]] the first enemy for 1.6–2 seconds. He and his allies can [[dash]] to that enemy.",
+    "w": "Grows bushes that [[reveal]] the area. His attacks deal extra [[magic|magic damage]] in and near bushes.",
+    "e": "Gives an ally a [[shield]]. After 2 seconds it bursts, [[slow|slowing by 40–60%]] nearby enemies.",
+    "r": "Summons Daisy to fight for 45 seconds. Her third hit in a row [[knockup|knocks enemies up]] for 1 second."
+  },
+  "tipsAgainst": [
+    "Dodging his vine (Q) matters, since his whole team can dash to a rooted enemy.",
+    "Daisy is slow, so ranged champions can walk away from her."
+  ],
+  "watchOutFor": [
+    "When his vine roots you, his teammates usually jump on you right away."
+  ],
+  "tipsWith": [
+    "When Ivern's vine roots an enemy, attacking them dashes you to them.",
+    "His shield (E) protects you and slows nearby enemies."
+  ],
+  "howToPlay": {
+    "combo": "Q to root, Q again to dash in, E on an ally, then R for Daisy.",
+    "basics": [
+      "Freeing camps quickly frees you up to help lanes early.",
+      "E on the ally about to get hit works best.",
+      "W bushes give your team vision in fights."
+    ]
+  }
+}

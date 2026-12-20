@@ -1,0 +1,30 @@
+{
+  "id": "Katarina",
+  "name": "Katarina",
+  "summary": "Katarina is an assassin who plays mid. She blinks to daggers on the ground, and her cooldowns reset when she gets takedowns.",
+  "abilities": {
+    "passive": "Picking up a dagger slashes nearby enemies for [[magic|magic damage]]. Takedowns greatly lower her cooldowns.",
+    "q": "Throws a dagger that bounces between enemies for [[magic|magic damage]], then lands behind the first target.",
+    "w": "Throws a dagger in the air and gains [[movespeed|50–90% move speed]] that fades.",
+    "e": "[[blink|Blinks]] to a unit or dagger and strikes the nearest enemy for [[magic|magic damage]].",
+    "r": "Spins, throwing knives at the 3 nearest champions for 2.5 seconds. Each knife applies [[grievous|40% healing reduction]]. Stuns and knock-ups stop it."
+  },
+  "tipsAgainst": [
+    "A stun or knock-up during her ultimate stops it.",
+    "Daggers on the ground show where she can blink, so staying away from them helps."
+  ],
+  "watchOutFor": [
+    "Her daggers on the ground mean she can blink there."
+  ],
+  "tipsWith": [
+    "Katarina gets kills when enemies are low, so fights where they're already hurt suit her."
+  ],
+  "howToPlay": {
+    "combo": "Q, E to the dagger, W, then R.",
+    "basics": [
+      "Picking up daggers is a big part of your damage.",
+      "E to an ally or minion makes a quick escape.",
+      "R works best when enemies can't stun you."
+    ]
+  }
+}

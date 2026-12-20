@@ -1,0 +1,30 @@
+{
+  "id": "Kennen",
+  "name": "Kennen",
+  "summary": "Kennen is a tiny ninja who plays top or mid. He stuns with lightning marks and starts big fights with his ultimate storm.",
+  "abilities": {
+    "passive": "His spells add lightning marks. Three marks [[stun|stun]] an enemy.",
+    "q": "Throws a shuriken that deals [[magic|magic damage]] and adds a mark.",
+    "w": "Every 5th attack deals extra [[magic|magic damage]]. When used, it zaps every marked enemy nearby.",
+    "e": "Turns into lightning for 2 seconds with [[movespeed|100% move speed]], hurting enemies he passes. Afterward he gains [[attackspeed|50–110% attack speed]].",
+    "r": "Creates a storm around him for 3 seconds that keeps hitting and marking nearby enemies. He also gains [[resists|armor and magic resist]]."
+  },
+  "tipsAgainst": [
+    "Spreading out when his ultimate is ready keeps him from stunning several people.",
+    "The marks over your head show how close you are to a stun, so backing off at two marks helps."
+  ],
+  "watchOutFor": [
+    "Three marks stun you. His ultimate can add them very quickly."
+  ],
+  "tipsWith": [
+    "Kennen's ultimate can stun a whole group. Jumping in right after works well."
+  ],
+  "howToPlay": {
+    "combo": "E to run in, R, Q, then W.",
+    "basics": [
+      "Stacking marks to stun is your main goal.",
+      "E works for running in or away.",
+      "R is strongest in big fights."
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Zoe",
+  "name": "Zoe",
+  "summary": "Zoe is a playful mage who plays mid. She puts enemies to sleep with a bubble and throws stars that hurt more the farther they fly.",
+  "abilities": {
+    "passive": "After using a spell, her next attack deals extra [[magic|magic damage]].",
+    "q": "Fires a star she can redirect once. It deals more [[magic|magic damage]] the farther it travels.",
+    "w": "Picks up summoner spells and item actives dropped by others to use once. Using it gives [[movespeed|30–70% move speed]].",
+    "e": "Kicks a bubble that puts the first enemy to [[sleep]] after a moment and lowers [[mrshred|magic resist by 30%]]. The next hit on them deals double damage.",
+    "r": "[[blink|Teleports]] a short distance for 1 second, then returns."
+  },
+  "tipsAgainst": [
+    "Dodging her bubble (E) is the key to beating her.",
+    "Minions in front of you block her star."
+  ],
+  "watchOutFor": [
+    "When you're asleep, the next hit deals double damage."
+  ],
+  "tipsWith": [
+    "Zoe can put enemies to sleep, which sets up a big hit."
+  ],
+  "howToPlay": {
+    "combo": "E to sleep, R forward, Q, then Q again to redirect.",
+    "basics": [
+      "R lets you throw Q from farther away.",
+      "Sleeping enemies take double damage from the next hit.",
+      "W gives you extra spells from the field."
+    ]
+  }
+}

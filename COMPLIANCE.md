@@ -36,6 +36,21 @@ When using the Live Client Data API, `playerlist` may only be used to know **whi
 each team** (to show the right portraits). Never read enemy or ally items, levels, or scores from it,
 and never build on `eventdata` for enemy timing.
 
+### League Client API and Live Client Data API (how the app knows the phase and teams)
+- **Read-only GET requests to 127.0.0.1 only.** Never POST, PUT, PATCH, or DELETE to the client
+  (no auto-accept, no auto-pick, no changing anything in the client).
+- The League client's password (from its lockfile or command line) is only used for those local
+  requests. Never log it, store it, or send it anywhere.
+- What's read, and nothing else (see `src/main/league/parse.ts`):
+  - Champ select session: champion ids, `cellId`, and `localPlayerCellId`. Your team's hovers are
+    shown (the client shows them to you); the enemy team only shows locked picks.
+  - Gameflow phase and session: the phase, the game mode, each player's champion id and team, and
+    your own `puuid` (from `/lol-summoner/v1/current-summoner`) only to find which entry is you.
+  - Live Client Data API: `gamestats` (the game clock, to tell loading from in game),
+    `activeplayername`, and `playerlist` limited to `championName`, `team`, and `riotId` (to find you).
+- Player names, Riot IDs, and puuids are never shown, stored, or sent anywhere.
+- The overlay stays hidden in TFT, Arena, Swarm, and Brawl.
+
 If a feature uses live data about **other players**, assume it is not allowed until we've
 checked the policy or asked Riot through the Developer Portal.
 
@@ -52,6 +67,17 @@ checked the policy or asked Riot through the Developer Portal.
 - Any future in-app item info must come from **Riot's own APIs** (Data Dragon, Riot API) and show
   **2–3 options with reasons**, never one forced build.
 
+### Ability numbers (open question for Riot)
+- The percentages and durations on the cards (e.g. "slows by 25–45%") are static numbers written
+  into `data/champions/*.json` by hand, checked against `scripts/ability-digest.mjs`.
+- That script reads Riot's ability text from **Data Dragon** (official), but the numbers from
+  **CommunityDragon** (a community mirror of the game's files), because Data Dragon leaves them out.
+  CommunityDragon is not an official Riot API.
+- It's a developer tool only: the app itself never contacts CommunityDragon, and the numbers are
+  the same static values the game shows in its own tooltips.
+- **To raise with Riot** when registering the product: confirm this is acceptable, or switch to an
+  official source if Riot offers one. If not acceptable, remove the numbers from the cards.
+
 ### Secrets
 - **Never put an API key in the code**, in the app bundle, or in the repo.
 - The Riot API key lives only on our backend proxy, read from an environment variable.
@@ -61,9 +87,10 @@ checked the policy or asked Riot through the Developer Portal.
 
 ### Money and privacy
 - **No ads**, anywhere, including in-game upsell prompts.
-- **No analytics, no telemetry, no tracking.** The only network request the app makes today
-  is to Data Dragon for champion portraits. (The builds button hands a URL to the user's browser;
-  the app itself never requests u.gg.)
+- **No analytics, no telemetry, no tracking.** The only internet request the app makes is to
+  Data Dragon for champion portraits. Everything else stays on the player's computer: read-only
+  requests to the League client and game on 127.0.0.1. (The builds button hands a URL to the
+  user's browser; the app itself never requests u.gg.)
 - No betting or gambling features.
 - Any donation or monetization method must be approved by Riot first.
 
@@ -74,6 +101,9 @@ checked the policy or asked Riot through the Developer Portal.
   > or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
   > associated properties are trademarks or registered trademarks of Riot Games, Inc."
 - Don't use the official Riot logo, and don't imply that Riot endorses the app.
+- The UI may echo the game's fantasy style, but with our own work only: no Riot fonts (Beaufort,
+  Spiegel), art, icons, or UI assets. Headings use Cinzel (SIL Open Font License), bundled with the
+  app. Champion portraits come from Data Dragon, which Riot provides for this purpose.
 - The app name must not use "League", "LoL", or "Riot".
 - Show Riot IDs (gameName#tagLine), not old summoner names.
 
@@ -87,5 +117,6 @@ Before approving a PR, check:
 - [ ] Ally and own-champion cards are static info only (no live stats, items, levels, cooldowns)
 - [ ] No data fetched or copied from third-party stat sites (links out are fine)
 - [ ] No new network calls except official Riot endpoints or our own backend
+- [ ] Requests to the League client are read-only GETs, and no new fields are read without a reason
 - [ ] No analytics, telemetry, or ads
 - [ ] Disclaimer still visible

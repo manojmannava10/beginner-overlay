@@ -1,0 +1,30 @@
+{
+  "id": "Zac",
+  "name": "Zac",
+  "summary": "Zac is a slime tank who plays jungle. He slingshots himself into fights from far away and splits into blobs when he dies.",
+  "abilities": {
+    "passive": "His spells drop goo he can pick up to [[heal]]. When he would die, he splits into blobs and can [[revive]] if any survive.",
+    "q": "Stretches to grab an enemy, then slams them into another, [[knockup|knocking both up]].",
+    "w": "Explodes, dealing [[magic|magic damage]] to nearby enemies.",
+    "e": "Charges up, then slingshots himself far away, [[knockup|knocking up]] enemies where he lands for up to 1 second.",
+    "r": "Bounces 4 times, [[knockback|knocking enemies back]] and then [[slow|slowing by 20%]]."
+  },
+  "tipsAgainst": [
+    "After he dies, killing his blobs stops him from reviving.",
+    "His slingshot (E) can come from very far away, so wards near your lane help."
+  ],
+  "watchOutFor": [
+    "His E slings him in from far away, often over walls."
+  ],
+  "tipsWith": [
+    "Zac starts fights from far away. Following him in works well."
+  ],
+  "howToPlay": {
+    "combo": "E to sling in, Q to grab, then R.",
+    "basics": [
+      "E is your main way to start fights.",
+      "Picking up goo heals you.",
+      "R can knock enemies away from your carry."
+    ]
+  }
+}

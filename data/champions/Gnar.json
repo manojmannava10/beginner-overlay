@@ -1,0 +1,30 @@
+{
+  "id": "Gnar",
+  "name": "Gnar",
+  "summary": "Gnar is a little yordle who plays top lane. He fills a rage bar and turns into a big, angry form that throws enemies into walls.",
+  "abilities": {
+    "passive": "Builds rage while fighting. When full, his next spell turns him into Mega Gnar for a while.",
+    "q": "Mini: throws a boomerang that [[slow|slows]]. Mega: throws a boulder that slows.",
+    "w": "Mini: every third hit deals extra [[magic|magic damage]] and gives [[movespeed|move speed]]. Mega: slams down to [[stun|stun]].",
+    "e": "Mini: hops and can bounce off units. Mega: leaps and lands, hurting enemies around him.",
+    "r": "Mega only: tosses nearby enemies, [[knockback|knocking them back]] and [[slow|slowing by 45%]]. Enemies that hit a wall are [[stun|stunned]] instead."
+  },
+  "tipsAgainst": [
+    "His rage bar shows when he's about to turn into Mega Gnar.",
+    "Fighting away from walls makes his ultimate much less dangerous."
+  ],
+  "watchOutFor": [
+    "Mega Gnar's ultimate can stun you against a wall."
+  ],
+  "tipsWith": [
+    "Mega Gnar's ultimate can throw enemies into your team."
+  ],
+  "howToPlay": {
+    "combo": "In Mega form: E in, R to throw them into a wall, then W.",
+    "basics": [
+      "Mini Gnar is fast and good at poking with Q.",
+      "Planning when you'll transform is the key skill.",
+      "R near walls stuns."
+    ]
+  }
+}

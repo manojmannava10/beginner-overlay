@@ -1,0 +1,30 @@
+{
+  "id": "Ziggs",
+  "name": "Ziggs",
+  "summary": "Ziggs is a bomb-loving yordle who plays mid or bottom. He throws bombs from far away and breaks towers fast.",
+  "abilities": {
+    "passive": "Every so often his next attack deals extra [[magic|magic damage]]. Spells make it come back faster.",
+    "q": "Throws a bouncing bomb for [[magic|magic damage]].",
+    "w": "Throws a satchel that [[knockback|knocks back]] enemies, and him too. It destroys towers below 25–35% health.",
+    "e": "Scatters mines for 10 seconds that deal [[magic|magic damage]] and [[slow]] for 1.5 seconds.",
+    "r": "Throws a giant bomb from very far away. The center deals the most [[magic|magic damage]]."
+  },
+  "tipsAgainst": [
+    "His bomb (Q) bounces, so watching where it will land helps you dodge.",
+    "His mines (E) stay for 10 seconds, so walking around them helps."
+  ],
+  "watchOutFor": [
+    "His W can finish your tower quickly once it's low."
+  ],
+  "tipsWith": [
+    "Ziggs breaks towers fast, so pushing with him pays off."
+  ],
+  "howToPlay": {
+    "combo": "E, Q, then R.",
+    "basics": [
+      "Q is your main poke.",
+      "W can finish towers and knock you to safety.",
+      "R hits from very far away."
+    ]
+  }
+}

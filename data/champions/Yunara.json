@@ -1,0 +1,30 @@
+{
+  "id": "Yunara",
+  "name": "Yunara",
+  "summary": "Yunara is a marksman who plays bottom. Her ultimate puts her into a powered-up state that upgrades all her other spells.",
+  "abilities": {
+    "passive": "Her critical strikes deal extra [[magic|magic damage]].",
+    "q": "Her attacks deal extra [[magic|magic damage]] and build charges. When used, she gains [[attackspeed|20–60% attack speed]] for 5 seconds and her attacks spread to nearby enemies.",
+    "w": "Throws a spinning bead for [[magic|magic damage]] that [[slow|slows heavily]], fading over 1.5 seconds. Powered up, it becomes a laser.",
+    "e": "Gains [[movespeed|30–50% move speed]] for 1.5 seconds, more toward enemy champions. Powered up, she [[dash|dashes]] instead.",
+    "r": "Enters a powered-up state for 15 seconds that upgrades her Q, W, and E."
+  },
+  "tipsAgainst": [
+    "She's much stronger during her ultimate, so backing off until it ends often works well.",
+    "Her bead (W) slows heavily, so moving sideways to dodge it helps."
+  ],
+  "watchOutFor": [
+    "During her ultimate her E becomes a dash, so she's harder to catch."
+  ],
+  "tipsWith": [
+    "Yunara's Q spreads her attacks to groups, so fights where enemies bunch up suit her."
+  ],
+  "howToPlay": {
+    "combo": "R, Q, then W and E.",
+    "basics": [
+      "R is your strongest moment, so it works best in big fights.",
+      "Q hits groups of enemies.",
+      "E helps you reposition or escape."
+    ]
+  }
+}

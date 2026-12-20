@@ -1,0 +1,30 @@
+{
+  "id": "Karthus",
+  "name": "Karthus",
+  "summary": "Karthus is a death mage who plays mid or jungle. He keeps casting spells after he dies, and his ultimate hits every enemy champion on the map.",
+  "abilities": {
+    "passive": "After dying, he can keep casting spells for a few seconds.",
+    "q": "Makes the ground explode after a short delay for [[magic|magic damage]], double if it hits only one enemy.",
+    "w": "Makes a wall for 5 seconds. Enemies who walk through lose [[mrshred|25% magic resist]] and are [[slow|slowed by 40–80%]].",
+    "e": "While on, deals [[magic|magic damage]] each second to enemies around him.",
+    "r": "After 3 seconds, deals [[magic|magic damage]] to every enemy champion, wherever they are."
+  },
+  "tipsAgainst": [
+    "Moving away from his body after he dies avoids his last spells.",
+    "His ultimate hits everyone, so staying healthy when it's ready keeps you safe."
+  ],
+  "watchOutFor": [
+    "His ultimate can finish you from anywhere on the map if you're low."
+  ],
+  "tipsWith": [
+    "Karthus's ultimate finishes low enemies anywhere, so letting him know who's low helps."
+  ],
+  "howToPlay": {
+    "combo": "W to slow, then Q over and over.",
+    "basics": [
+      "R can finish low enemies all over the map.",
+      "Q is your main way to farm and poke.",
+      "You can keep casting after you die."
+    ]
+  }
+}

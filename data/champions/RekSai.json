@@ -1,0 +1,30 @@
+{
+  "id": "RekSai",
+  "name": "Rek'Sai",
+  "summary": "Rek'Sai is a void burrower who plays jungle. She digs tunnels to travel and knocks enemies up when she pops out.",
+  "abilities": {
+    "passive": "Builds fury by fighting. While burrowed, fury [[heal|heals]] her.",
+    "q": "Up: her next 3 attacks gain [[attackspeed|35% attack speed]] and hit nearby enemies. Burrowed: fires a shot that [[reveal|reveals]] the target.",
+    "w": "Burrows underground, gaining [[movespeed|move speed]] and sensing moving enemies nearby. Popping back out [[knockup|knocks up]] enemies above her.",
+    "e": "Up: bites for [[physical|physical damage]], or [[true|true damage]] at full fury. Burrowed: digs a tunnel she and allies can travel through.",
+    "r": "Dives under an enemy she recently hit, becoming [[untargetable]], then leaps out for [[physical|physical damage]] based on 15–25% of their missing health."
+  },
+  "tipsAgainst": [
+    "Wards help spot her tunnels and where she's coming from.",
+    "Standing still while she's burrowed nearby hides you from her sense."
+  ],
+  "watchOutFor": [
+    "When she pops out of the ground under you, you're knocked up."
+  ],
+  "tipsWith": [
+    "Rek'Sai's tunnels can be used by your team too."
+  ],
+  "howToPlay": {
+    "combo": "W to burrow, move under them, W to knock up, then Q and E.",
+    "basics": [
+      "Tunnels help you move around the map quickly.",
+      "Popping out under enemies knocks them up.",
+      "R finishes low enemies from a distance."
+    ]
+  }
+}

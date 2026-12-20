@@ -1,0 +1,30 @@
+{
+  "id": "Nocturne",
+  "name": "Nocturne",
+  "summary": "Nocturne is a nightmare jungler. His ultimate darkens everyone's screen and lets him fly to an enemy.",
+  "abilities": {
+    "passive": "Every few seconds his next attack hits all enemies around him and [[heal|heals]] him.",
+    "q": "Throws a shadow blade for [[physical|physical damage]] that leaves a trail. On the trail he gains [[movespeed|20–40% move speed]] and damage.",
+    "w": "Gives him [[attackspeed|30–50% attack speed]]. When used, a [[spellshield|spell shield]] blocks the next enemy spell, doubling the attack speed if it does.",
+    "e": "Tethers an enemy for [[magic|magic damage]]. If they stay close for 2 seconds, they're [[fear|feared]] for 1.25–2.25 seconds.",
+    "r": "Makes enemies [[nearsight|nearsighted]] for 6 seconds. He can fly to an enemy champion during that time."
+  },
+  "tipsAgainst": [
+    "When the screen goes dark, staying with your team keeps you from being his target.",
+    "Walking away from his tether (E) breaks it before the fear."
+  ],
+  "watchOutFor": [
+    "When his ultimate darkens your screen, he's about to fly to someone."
+  ],
+  "tipsWith": [
+    "Nocturne's ultimate starts fights. Following him in works well."
+  ],
+  "howToPlay": {
+    "combo": "R to fly in, E, then Q and attack.",
+    "basics": [
+      "R lets you dive enemies from far away.",
+      "W can block a key spell.",
+      "E feared enemies can't fight back."
+    ]
+  }
+}

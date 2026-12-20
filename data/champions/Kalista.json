@@ -1,0 +1,30 @@
+{
+  "id": "Kalista",
+  "name": "Kalista",
+  "summary": "Kalista is a spirit marksman who plays bottom. She hops after every attack and rips her spears out of enemies for damage.",
+  "abilities": {
+    "passive": "Hops a short way after each attack if you give a move command.",
+    "q": "Throws a spear for [[physical|physical damage]]. If it kills, it carries on into the next target with its spears.",
+    "w": "Hitting the same target as her bonded ally deals extra [[magic|magic damage]]. When used, sends a ghost to [[reveal|watch]] an area.",
+    "e": "Rips her spears out of nearby enemies, dealing more [[physical|physical damage]] per spear and [[slow|slowing by 10–42%]] for 2 seconds. Kills reset it.",
+    "r": "Puts her bonded ally in [[stasis]] and pulls them to her. They can then launch themselves at enemies, [[knockback|knocking them back]]."
+  },
+  "tipsAgainst": [
+    "Slows and roots stop her hopping, which makes her much easier to catch.",
+    "Her E hurts more with each spear in you, so long fights favor her."
+  ],
+  "watchOutFor": [
+    "Her E does more damage the more spears she's hit you with."
+  ],
+  "tipsWith": [
+    "Kalista's ultimate pulls you to her. Clicking a spot launches you at enemies."
+  ],
+  "howToPlay": {
+    "combo": "Attack and hop several times, then E.",
+    "basics": [
+      "Moving between attacks makes you hop.",
+      "E is great for last-hitting and finishing enemies.",
+      "R can save your ally or start a fight."
+    ]
+  }
+}

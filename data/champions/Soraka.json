@@ -1,0 +1,30 @@
+{
+  "id": "Soraka",
+  "name": "Soraka",
+  "summary": "Soraka is a healer support. She heals allies, silences enemies, and heals her whole team anywhere on the map with her ultimate.",
+  "abilities": {
+    "passive": "Runs faster toward allies who are low on health.",
+    "q": "Drops a star for [[magic|magic damage]] that [[slow|slows by 30%]]. Hitting a champion [[heal|heals]] her over time and gives [[movespeed|20–30% move speed]].",
+    "w": "[[heal|Heals]] another ally using some of her own health (much less after hitting Q).",
+    "e": "Makes a star field that deals [[magic|magic damage]] and [[silence|silences]] enemies inside. Those still inside at the end are [[root|rooted]] for 1–2 seconds.",
+    "r": "[[heal|Heals]] every ally champion anywhere on the map, more if they're below 40% health."
+  },
+  "tipsAgainst": [
+    "She's fragile, so catching her alone works well.",
+    "Taking her out first in fights stops her healing."
+  ],
+  "watchOutFor": [
+    "Her ultimate heals her whole team at once, so a low enemy can suddenly be healthy again."
+  ],
+  "tipsWith": [
+    "Soraka heals you, so staying near her in fights keeps you alive."
+  ],
+  "howToPlay": {
+    "combo": "Q to hit an enemy, then W to heal an ally.",
+    "basics": [
+      "Hitting Q first makes W cost less health.",
+      "R can save an ally anywhere on the map.",
+      "E stops enemy spells and dashes in an area."
+    ]
+  }
+}

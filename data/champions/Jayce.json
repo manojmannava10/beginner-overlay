@@ -1,0 +1,30 @@
+{
+  "id": "Jayce",
+  "name": "Jayce",
+  "summary": "Jayce is an inventor who plays top or mid. He switches between a long-range cannon and a hammer for up-close fighting.",
+  "abilities": {
+    "passive": "Switching forms gives him a burst of [[movespeed|move speed]].",
+    "q": "Hammer: leaps to an enemy, dealing [[physical|physical damage]] around him and [[slow|slowing]]. Cannon: fires an orb that explodes for [[physical|physical damage]], bigger and faster through his gate.",
+    "w": "Hammer: makes an electric aura that deals [[magic|magic damage]] around him. Cannon: his next few attacks are much faster.",
+    "e": "Hammer: [[knockback|knocks an enemy back]] for [[magic|magic damage]]. Cannon: makes a gate that gives allies [[movespeed|move speed]] and speeds up his orb.",
+    "r": "Switches between hammer and cannon. His first attack after switching lowers [[armorshred|armor and magic resist]] or hits harder."
+  },
+  "tipsAgainst": [
+    "Minions between you and him block his cannon orb (Q).",
+    "He's easiest to catch in cannon form when his hammer leap is on cooldown."
+  ],
+  "watchOutFor": [
+    "His cannon orb through the gate (Q plus E) hits very hard from far away."
+  ],
+  "tipsWith": [
+    "Running through Jayce's gate (E in cannon form) makes you faster for chasing or escaping."
+  ],
+  "howToPlay": {
+    "combo": "Cannon: E then Q for a long shot. Hammer: Q to leap in, W, then E to knock them away.",
+    "basics": [
+      "Cannon form is for poking from far away.",
+      "Hammer form is for finishing enemies up close.",
+      "Hammer E can knock divers away from you."
+    ]
+  }
+}

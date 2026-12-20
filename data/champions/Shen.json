@@ -1,0 +1,30 @@
+{
+  "id": "Shen",
+  "name": "Shen",
+  "summary": "Shen is a ninja tank who plays top. He protects allies with a spirit blade and can teleport across the map to shield a teammate in trouble.",
+  "abilities": {
+    "passive": "Using a spell gives him a [[shield]].",
+    "q": "Calls his spirit blade back. Enemies it passes are [[slow|slowed by 25–45%]] when walking away from him, and his next 3 attacks deal extra [[magic|magic damage]].",
+    "w": "Makes a zone at his blade for 1.75 seconds. Allies inside block all enemy attacks.",
+    "e": "[[dash|Dashes]], [[taunt|taunting]] champions he hits for 1.5 seconds.",
+    "r": "Gives an ally anywhere a big [[shield]] for 5 seconds (bigger if they're low), then teleports to them after 3 seconds."
+  },
+  "tipsAgainst": [
+    "Attacking into his W zone does nothing, so waiting for it to fade helps.",
+    "When he starts his ultimate on an ally, finishing that ally quickly or backing off works best."
+  ],
+  "watchOutFor": [
+    "His dash (E) taunts you, forcing you to walk toward him."
+  ],
+  "tipsWith": [
+    "Shen's ultimate can save you from anywhere. Hanging on a few seconds longer gives him time to arrive."
+  ],
+  "howToPlay": {
+    "combo": "E to taunt, Q to pull the blade through them, attack, then W.",
+    "basics": [
+      "Watching your allies' health bars helps you time R.",
+      "W placed where enemy attacks will land blocks them.",
+      "E on the enemy carry stops their damage."
+    ]
+  }
+}

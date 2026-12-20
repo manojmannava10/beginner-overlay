@@ -1,0 +1,30 @@
+{
+  "id": "Rumble",
+  "name": "Rumble",
+  "summary": "Rumble is a yordle in a mech who plays top or mid. He burns enemies with a flamethrower and drops a long line of fire.",
+  "abilities": {
+    "passive": "Spells build heat. Above 50% his spells get stronger; at 100% he overheats and can't use spells for a few seconds, but his attacks hit harder.",
+    "q": "Burns enemies in front of him for 3 seconds, dealing [[magic|magic damage]] based on 6–8% of their max health.",
+    "w": "Gets a [[shield]] and a short burst of [[movespeed|10–30% move speed]].",
+    "e": "Fires a harpoon for [[magic|magic damage]] that [[slow|slows by 15–35%]] and lowers [[mrshred|magic resist]]. A second hit slows more.",
+    "r": "Fires rockets in a line, leaving fire for 4.5 seconds that [[slow|slows by 35%]] and deals [[magic|magic damage]] each second."
+  },
+  "tipsAgainst": [
+    "Staying out of his flamethrower (Q) cone avoids most of his damage.",
+    "When he overheats, he can't use spells for a moment, which is a good time to fight."
+  ],
+  "watchOutFor": [
+    "His ultimate leaves a long line of fire. Getting out of it quickly saves a lot of health."
+  ],
+  "tipsWith": [
+    "Rumble's ultimate burns and slows groups. Fighting inside it works well."
+  ],
+  "howToPlay": {
+    "combo": "E to slow, Q, then R in a line through them.",
+    "basics": [
+      "Keeping heat between 50% and 100% powers up your spells.",
+      "W blocks damage in trades.",
+      "R works best through a group."
+    ]
+  }
+}

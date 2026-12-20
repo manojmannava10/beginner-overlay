@@ -1,0 +1,30 @@
+{
+  "id": "Karma",
+  "name": "Karma",
+  "summary": "Karma is a mage who plays support or mid. She pokes enemies, shields allies, and powers up one spell with her ultimate.",
+  "abilities": {
+    "passive": "Her damaging spells lower her ultimate's cooldown.",
+    "q": "Fires a blast that deals [[magic|magic damage]] and [[slow|slows]] for 1.5 seconds. With R, it also leaves a burning, slowing circle.",
+    "w": "Tethers to an enemy for [[magic|magic damage]]. If they stay in range, they take more and are [[root|rooted]] for 1.6–2 seconds. With R, she also [[heal|heals 17% of her missing health]].",
+    "e": "Gives an ally a [[shield]] for 2.5 seconds and [[movespeed|40% move speed]]. With R, it shields nearby allies too.",
+    "r": "Powers up her next spell within 8 seconds."
+  },
+  "tipsAgainst": [
+    "Minions in front of you block her Q.",
+    "Walking away quickly breaks her tether (W) before the root."
+  ],
+  "watchOutFor": [
+    "Her W roots you if you stay close for too long."
+  ],
+  "tipsWith": [
+    "Karma's shield makes you faster, which helps for chasing or escaping."
+  ],
+  "howToPlay": {
+    "combo": "R then Q for big damage, or R then E to shield your whole team.",
+    "basics": [
+      "R comes back quickly, so using it often pays off.",
+      "Shielding allies who are being hit works best.",
+      "W roots enemies who stay close."
+    ]
+  }
+}

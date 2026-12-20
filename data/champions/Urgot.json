@@ -1,0 +1,30 @@
+{
+  "id": "Urgot",
+  "name": "Urgot",
+  "summary": "Urgot is a heavy fighter who plays top. His legs fire shotgun blasts, and his ultimate drags low-health enemies to their doom.",
+  "abilities": {
+    "passive": "His attacks and W fire shotgun blasts from his legs for extra [[physical|physical damage]].",
+    "q": "Fires a charge that explodes for [[physical|physical damage]] and [[slow|slows by 45–65%]] for 1.25 seconds.",
+    "w": "Fires his chain gun at the nearest enemy 3 times a second while he walks slower.",
+    "e": "Charges forward with a [[shield]]. The first champion hit is [[stun|stunned]] for 1.5 seconds and flipped behind him.",
+    "r": "Fires a drill that [[slow|slows]] based on missing health. If the target drops below 25% health, he can [[suppress|drag them in]] and [[execute]] them, [[fear|scaring]] nearby enemies."
+  },
+  "tipsAgainst": [
+    "Staying above 25% health keeps his ultimate from finishing you.",
+    "He's slow, so keeping your distance from his flip (E) helps."
+  ],
+  "watchOutFor": [
+    "If his drill hits you and your health drops below 25%, he can pull you in."
+  ],
+  "tipsWith": [
+    "Urgot's ultimate scares nearby enemies, which gives your team a free moment."
+  ],
+  "howToPlay": {
+    "combo": "E to flip, Q, then W, and R to finish.",
+    "basics": [
+      "Your legs fire separately, so hitting from different sides adds damage.",
+      "R on low targets executes them.",
+      "E starts most of your fights."
+    ]
+  }
+}
