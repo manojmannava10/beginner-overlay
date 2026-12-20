@@ -6,6 +6,7 @@ import type { OverlayStore } from './overlayStore'
 
 const PHASE_LABELS: Record<Phase, string> = {
   none: 'None (no game)',
+  lobby: 'Lobby / queue',
   champSelect: 'Champion select',
   loading: 'Loading screen',
   inGame: 'In game',
@@ -39,17 +40,20 @@ export interface TrayOptions {
   isDev: boolean
   isTesterBuild: boolean
   keyboardOk: boolean
+  /** Ctrl+Shift+1…6 also set phases (shown next to each phase). */
+  phaseKeys: boolean
   leagueStatus(): LeagueStatus
   /** Phase controls only: true while phases come from League, false while set by hand. */
   isAutoDetect(): boolean
-  setAutoDetect(): void
+  /** Turns detection from League on (true) or off into test mode with mock teams (false). */
+  setAutoDetect(on: boolean): void
   setManualPhase(phase: Phase): void
   onResetPosition(): void
 }
 
 /**
  * Tray menu. The panel has no frame or taskbar entry, so this is how you quit.
- * In dev and in the tester build it also holds the manual phase switcher (same as Ctrl+Shift+1…5).
+ * In dev and in the tester build it also holds the manual phase switcher.
  * Returns a function that rebuilds the menu (call it when something it shows changes).
  */
 export function createTray(store: OverlayStore, options: TrayOptions): () => void {
@@ -79,12 +83,13 @@ export function createTray(store: OverlayStore, options: TrayOptions): () => voi
           label: `${prefix}: detect phase from League`,
           type: 'checkbox',
           checked: auto,
-          click: () => options.setAutoDetect()
+          // A switch: click to turn detection off (test mode) or back on.
+          click: () => options.setAutoDetect(!auto)
         },
         {
           label: `${prefix}: set phase by hand (mock teams)`,
           submenu: PHASES.map((phase, i) => ({
-            label: `${PHASE_LABELS[phase]}    Ctrl+Shift+${i + 1}`,
+            label: options.phaseKeys ? `${PHASE_LABELS[phase]}    Ctrl+Shift+${i + 1}` : PHASE_LABELS[phase],
             type: 'radio' as const,
             checked: !auto && store.currentPhase === phase,
             click: () => options.setManualPhase(phase)

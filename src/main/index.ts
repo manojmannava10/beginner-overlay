@@ -13,10 +13,14 @@ const isDev = !app.isPackaged
 /** Windows tester build (`npm run dist:win`): packaged, but keeps the phase switcher. */
 const isTesterBuild = import.meta.env.MAIN_VITE_TESTER_BUILD === 'true'
 /**
- * Dev and tester builds can also set the phase by hand (with mock teams) for testing without a
- * game. Everyone else only gets phases detected from League. DevTools stay dev-only.
+ * Dev and tester builds can also set the phase by hand (with mock teams, from the tray) for testing
+ * without a game. Everyone else only gets phases detected from League. DevTools stay dev-only.
+ *
+ * Ctrl+Shift+1…6 phase keys. Off in dev unless MAIN_VITE_DEV_PHASE_KEYS=true: on macOS they kept
+ * firing from other shortcuts (screenshots) mid-game and silently switched to mock teams.
+ * The tray menu can always set a phase by hand.
  */
-const phaseControls = isDev || isTesterBuild
+const phaseKeys = isTesterBuild || (isDev && import.meta.env.MAIN_VITE_DEV_PHASE_KEYS === 'true')
 
 // One overlay at a time.
 if (!app.requestSingleInstanceLock()) {
@@ -97,22 +101,30 @@ function start(): void {
     if (autoDetect) {
       autoDetect = false
       store.setRoster(MOCK_ROSTER)
+      if (isDev) console.log('[dev] Phase set by hand (mock teams). Tray → "detect phase from League" to go back.')
     }
     store.setPhase(phase)
     refreshTray()
   }
-  const setAutoDetect = (): void => {
-    if (autoDetect) return
-    autoDetect = true
-    store.setRoster(detector.latest.roster ?? { self: null, allies: [], enemies: [] })
-    store.setPhase(detector.latest.phase)
-    refreshTray()
+  /** The tray switch: on = phases and teams come from League; off = test mode (mock teams). */
+  const setAutoDetect = (on: boolean): void => {
+    if (on === autoDetect) return
+    if (on) {
+      autoDetect = true
+      store.setRoster(detector.latest.roster ?? { self: null, allies: [], enemies: [] })
+      store.setPhase(detector.latest.phase)
+      if (isDev) console.log('[dev] Back to detecting phases from League.')
+      refreshTray()
+    } else {
+      // Keep the current phase; pick another from "set phase by hand".
+      setManualPhase(store.currentPhase)
+    }
   }
 
   const keyboardOk = startKeyboardListener({
     onTab: (held) => store.setTabHeld(held),
     onHotkey: () => store.pressHotkey(),
-    onDevPhase: phaseControls ? (index) => setManualPhase(PHASES[index]) : undefined
+    onDevPhase: phaseKeys ? (index) => setManualPhase(PHASES[index]) : undefined
   })
   if (!keyboardOk && process.platform === 'darwin') {
     console.error(
@@ -125,6 +137,7 @@ function start(): void {
     isDev,
     isTesterBuild,
     keyboardOk,
+    phaseKeys,
     leagueStatus: () => leagueStatus,
     isAutoDetect: () => autoDetect,
     setAutoDetect,
@@ -134,9 +147,9 @@ function start(): void {
 
   if (isDev) {
     console.log(
-      '[dev] Phases are detected from League. To test without a game, set one by hand with ' +
-        'Ctrl+Shift+1…5 (none, champSelect, loading, inGame, postGame) or the tray menu; ' +
-        'tick "detect phase from League" in the tray to go back. F1 = hide/show or pin.'
+      '[dev] Phases are detected from League. To test without a game, set one by hand from the ' +
+        'tray menu (or Ctrl+Shift+1…6 if MAIN_VITE_DEV_PHASE_KEYS=true in .env); tick ' +
+        '"detect phase from League" in the tray to go back. F1 = hide/show or pin.'
     )
     const startPhase = import.meta.env.MAIN_VITE_DEV_START_PHASE
     if (isPhase(startPhase) && startPhase !== 'none') setManualPhase(startPhase)

@@ -45,10 +45,15 @@ export function createChampionLookup(entries: readonly ChampionIndexEntry[]): Ch
 }
 
 /** What the League client's gameflow phase means for the overlay. */
-export type ClientPhase = 'none' | 'champSelect' | 'game' | 'postGame'
+export type ClientPhase = 'none' | 'lobby' | 'champSelect' | 'game' | 'postGame'
 
 export function mapGameflowPhase(phase: unknown): ClientPhase {
   switch (phase) {
+    // In a lobby, in queue, or accepting a match: no teams yet.
+    case 'Lobby':
+    case 'Matchmaking':
+    case 'ReadyCheck':
+      return 'lobby'
     case 'ChampSelect':
       return 'champSelect'
     // Loading screen vs. in game is decided by the Live Client Data API (see detector.ts).

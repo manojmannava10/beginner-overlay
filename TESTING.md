@@ -40,10 +40,11 @@ Overlays can't draw over exclusive fullscreen.
 | Keys | Phase | What the panel does |
 |---|---|---|
 | Ctrl+Shift+1 | None | Hidden |
-| Ctrl+Shift+2 | Champion select | Shows by itself. **F1** hides/shows it |
-| Ctrl+Shift+3 | Loading screen | Shows by itself. **F1** hides/shows it |
-| Ctrl+Shift+4 | In game | Shows only while you **hold Tab**. **F1** pins it open/closed |
-| Ctrl+Shift+5 | Post game | Hidden |
+| Ctrl+Shift+2 | Lobby / queue | Shows by itself, waiting for champ select. **F1** hides/shows it |
+| Ctrl+Shift+3 | Champion select | Shows by itself. **F1** hides/shows it |
+| Ctrl+Shift+4 | Loading screen | Shows by itself. **F1** hides/shows it |
+| Ctrl+Shift+5 | In game | Shows only while you **hold Tab**. **F1** pins it open/closed |
+| Ctrl+Shift+6 | Post game | Hidden |
 
 You can also use the tray menu: right-click → **Test: switch phase**.
 
@@ -54,7 +55,7 @@ position**) to put it back. It has two tabs, **Enemies** and **Your team**.
 Click a portrait to open its card; click it again (or ✕) to close it. The teams are always the same
 mock teams: you're Garen.
 
-The overlay only *listens* for Tab, F1 and Ctrl+Shift+1…5. It never blocks them, so those keys
+The overlay only *listens* for Tab, F1 and Ctrl+Shift+1…6. It never blocks them, so those keys
 also still do their normal thing in whatever app is in front.
 
 Portraits load from Riot's Data Dragon, so you need an internet connection. Without one you'll see
@@ -65,7 +66,7 @@ plain placeholders instead of pictures (that's fine).
 For each test, write down **Pass** or **Fail** (and what happened if it failed).
 
 **(a) Notepad focus test**
-1. Press Ctrl+Shift+2 (Champion select). The panel shows.
+1. Press Ctrl+Shift+3 (Champion select). The panel shows.
 2. Open Notepad and type a few words.
 3. Click the panel: the tabs, a few portraits, the ✕ on a card.
 4. Without clicking back into Notepad, keep typing.
@@ -73,7 +74,7 @@ For each test, write down **Pass** or **Fail** (and what happened if it failed).
 Pass: the text still goes into Notepad. Clicking the panel never takes the keyboard away from Notepad.
 
 **(b) F1 test**
-1. Stay in Champion select (Ctrl+Shift+2). Click an empty spot on the desktop.
+1. Stay in Champion select (Ctrl+Shift+3). Click an empty spot on the desktop.
 2. Press F1: the panel hides. Press F1 again: it shows.
 3. Do the same with Notepad in front.
 
@@ -82,7 +83,7 @@ you press F1; that's expected (we don't block F1). Fail: the panel doesn't react
 working in other apps.
 
 **(c) In-game test (Practice Tool only, never ranked)**
-1. **Before launching the game**, press Ctrl+Shift+4 (In game). The panel hides.
+1. **Before launching the game**, press Ctrl+Shift+5 (In game). The panel hides.
 2. Start a **Practice Tool** game in Borderless or Windowed mode.
 3. **Hold Tab**: the panel shows (next to League's scoreboard).
 4. While still holding Tab, **click an enemy portrait**: its card opens.
@@ -95,11 +96,11 @@ working in other apps.
    that is (not at all / a bit / very).
 
 **(d) Builds link test**
-1. Press Ctrl+Shift+2 (Champion select).
+1. Press Ctrl+Shift+3 (Champion select).
 2. Open the **Your team** tab and click **Garen** (first in the list, marked **You** with a gold border).
 3. Click **Open builds on u.gg**: your normal web browser opens u.gg's Garen build page.
-4. Repeat in Loading screen (Ctrl+Shift+3).
-5. In game (Ctrl+Shift+4, hold Tab), your own card should **not** have the button.
+4. Repeat in Loading screen (Ctrl+Shift+4).
+5. In game (Ctrl+Shift+5, hold Tab), your own card should **not** have the button.
 
 **(e) Panel position test**
 1. In game (Practice Tool), press **F1** to pin the panel open.

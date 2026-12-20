@@ -49,7 +49,7 @@ double-click (instructions for them: [TESTING.md](TESTING.md)). It works from ma
 Packaging settings are in `electron-builder.yml`.
 
 - It sets `MAIN_VITE_TESTER_BUILD=true` at build time, which keeps the phase switcher
-  (Ctrl+Shift+1…5 and the tray's **Test: switch phase**) in the packaged app. DevTools stay off.
+  (Ctrl+Shift+1…6 and the tray's **Test: switch phase**) in the packaged app. DevTools stay off.
   `npm run build` and `npm run dev` don't set it.
 - It isn't code-signed (no certificate yet), so Windows SmartScreen warns on first run.
 - `uiohook-napi` ships a prebuilt N-API binary; it's unpacked next to `app.asar` and never rebuilt.
@@ -70,21 +70,26 @@ Start the app, then open League and play. The phase and both teams come from Lea
 | loading | Gameflow `GameStart`/`InProgress`, game clock not started yet | Gameflow session (both teams) |
 | inGame | The game's Live Client Data API reports the clock running | Confirmed once from `playerlist` |
 | postGame | Gameflow `WaitingForStats`/`PreEndOfGame`/`EndOfGame` | (panel hidden) |
+| lobby | Gameflow `Lobby`/`Matchmaking`/`ReadyCheck` | None yet: the panel says it's waiting for champ select |
 | none | Anything else, League closed, or TFT/Arena/Swarm/Brawl | (panel hidden) |
 
 All of this is read-only and stays on your computer (127.0.0.1). The code is in `src/main/league/`.
 
-**Testing without a game (dev and tester builds).** Set a phase by hand with the keys below or the tray
-menu. That switches to mock teams (you're Garen vs. Ahri, Darius, Jinx, Lee Sin, Leona). Tick
-**detect phase from League** in the tray to go back.
+**Testing without a game (dev and tester builds).** Set a phase by hand from the tray menu (**Dev: set
+phase by hand**). The keys below work in the tester build, and in dev only with
+`MAIN_VITE_DEV_PHASE_KEYS=true` in `.env` (they're off by default because macOS screenshot shortcuts
+can set them off mid-game). Setting a phase by hand switches to mock teams (you're Garen vs. Ahri,
+Darius, Jinx, Lee Sin, Leona). **Dev: detect phase from League** in the tray is an on/off switch:
+untick it to enter test mode (mock teams, current phase kept), tick it to go back to League.
 
 | Keys | Phase | Panel behavior |
 |---|---|---|
 | Ctrl+Shift+1 | none | Hidden |
-| Ctrl+Shift+2 | champSelect | Shows automatically. **F1** hides/shows it |
-| Ctrl+Shift+3 | loading | Shows automatically. **F1** hides/shows it |
-| Ctrl+Shift+4 | inGame | Shows only while **Tab is held**. **F1** pins it open/closed |
-| Ctrl+Shift+5 | postGame | Hidden |
+| Ctrl+Shift+2 | lobby | Shows automatically ("waiting for champ select"). **F1** hides/shows it |
+| Ctrl+Shift+3 | champSelect | Shows automatically. **F1** hides/shows it |
+| Ctrl+Shift+4 | loading | Shows automatically. **F1** hides/shows it |
+| Ctrl+Shift+5 | inGame | Shows only while **Tab is held**. **F1** pins it open/closed |
+| Ctrl+Shift+6 | postGame | Hidden |
 
 To start in a given phase with mock teams, copy `.env.example` to `.env` and set `MAIN_VITE_DEV_START_PHASE`.
 

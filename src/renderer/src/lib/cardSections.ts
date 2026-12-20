@@ -42,6 +42,7 @@ export function cardSections(kind: CardKind, phase: Phase): CardSection[] | unde
 
 export const PHASE_LABELS: Record<Phase, string> = {
   none: '',
+  lobby: 'Lobby',
   champSelect: 'Champ select',
   loading: 'Loading',
   inGame: 'In game',

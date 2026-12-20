@@ -42,7 +42,8 @@ test('gameflow phases map to overlay phases', () => {
   assert.equal(mapGameflowPhase('InProgress'), 'game')
   assert.equal(mapGameflowPhase('Reconnect'), 'game')
   assert.equal(mapGameflowPhase('EndOfGame'), 'postGame')
-  for (const p of ['None', 'Lobby', 'Matchmaking', 'ReadyCheck', undefined, 42]) {
+  for (const p of ['Lobby', 'Matchmaking', 'ReadyCheck']) assert.equal(mapGameflowPhase(p), 'lobby')
+  for (const p of ['None', 'TerminatedInError', undefined, 42]) {
     assert.equal(mapGameflowPhase(p), 'none')
   }
 })

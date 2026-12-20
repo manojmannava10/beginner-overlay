@@ -10,7 +10,7 @@ export interface KeyboardHandlers {
   onTab(held: boolean): void
   /** F1 pressed (not auto-repeat). */
   onHotkey(): void
-  /** Dev only: Ctrl+Shift+1…5 → index 0…4. Omit to disable. */
+  /** Dev only: Ctrl+Shift+1…6 → index 0…5 (PHASES order). Omit to disable. */
   onDevPhase?(index: number): void
 }
 
@@ -19,7 +19,8 @@ const DEV_PHASE_KEYS: number[] = [
   UiohookKey[2],
   UiohookKey[3],
   UiohookKey[4],
-  UiohookKey[5]
+  UiohookKey[5],
+  UiohookKey[6]
 ]
 
 let started = false
@@ -42,7 +43,9 @@ export function startKeyboardListener(handlers: KeyboardHandlers): boolean {
 
     if (e.keycode === UiohookKey.F1) {
       handlers.onHotkey()
-    } else if (handlers.onDevPhase && e.ctrlKey && e.shiftKey) {
+    } else if (handlers.onDevPhase && e.ctrlKey && e.shiftKey && !e.metaKey && !e.altKey) {
+      // Exactly Ctrl+Shift: macOS uses Ctrl+Shift+Cmd+3/4/5 for screenshots, which must not
+      // switch the overlay into manual test mode.
       const index = DEV_PHASE_KEYS.indexOf(e.keycode)
       if (index >= 0) handlers.onDevPhase(index)
     }

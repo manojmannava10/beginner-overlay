@@ -113,6 +113,10 @@ export class LeagueDetector {
         case 'game':
           this.emit(await this.gamePhase())
           break
+        case 'lobby':
+          // No teams yet; clear the last game's champions.
+          this.emit({ phase: 'lobby', roster: { self: null, allies: [], enemies: [] } })
+          break
         default:
           this.emit({ phase: clientPhase, roster: null })
       }

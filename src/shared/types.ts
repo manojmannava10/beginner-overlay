@@ -1,7 +1,7 @@
 /** Where the player is in the League flow. Driven by mock/dev input for now. */
-export type Phase = 'none' | 'champSelect' | 'loading' | 'inGame' | 'postGame'
+export type Phase = 'none' | 'lobby' | 'champSelect' | 'loading' | 'inGame' | 'postGame'
 
-export const PHASES: readonly Phase[] = ['none', 'champSelect', 'loading', 'inGame', 'postGame']
+export const PHASES: readonly Phase[] = ['none', 'lobby', 'champSelect', 'loading', 'inGame', 'postGame']
 
 export function isPhase(value: unknown): value is Phase {
   return typeof value === 'string' && (PHASES as readonly string[]).includes(value)

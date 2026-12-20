@@ -6,7 +6,7 @@ import type { CardRef, OverlayState, Phase, Roster } from '@shared/types'
  * so the visibility rules are easy to read and test.
  *
  * Visibility rules:
- * - champSelect, loading: shown automatically; the hotkey (F1) hides/shows it.
+ * - lobby, champSelect, loading: shown automatically; the hotkey (F1) hides/shows it.
  * - inGame: shown only while Tab is held; the hotkey pins it open/closed.
  * - none, postGame: always hidden.
  * Whenever the panel is hidden, the card closes too.
@@ -25,6 +25,7 @@ export class OverlayStore {
 
   get visible(): boolean {
     switch (this.phase) {
+      case 'lobby':
       case 'champSelect':
       case 'loading':
         return !this.hiddenByUser
@@ -86,7 +87,7 @@ export class OverlayStore {
 
   /** F1: hide/show in champ select and loading, pin/unpin in game. */
   pressHotkey(): void {
-    if (this.phase === 'champSelect' || this.phase === 'loading') {
+    if (this.phase === 'lobby' || this.phase === 'champSelect' || this.phase === 'loading') {
       this.hiddenByUser = !this.hiddenByUser
     } else if (this.phase === 'inGame') {
       this.pinned = !this.pinned

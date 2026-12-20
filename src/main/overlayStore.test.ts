@@ -29,8 +29,8 @@ test('none and postGame: always hidden, hotkey and Tab do nothing', () => {
   }
 })
 
-test('champSelect and loading: shown automatically, F1 toggles, Tab ignored', () => {
-  for (const phase of ['champSelect', 'loading'] as const) {
+test('lobby, champSelect and loading: shown automatically, F1 toggles, Tab ignored', () => {
+  for (const phase of ['lobby', 'champSelect', 'loading'] as const) {
     const store = storeIn(phase)
     assert.equal(store.visible, true)
     store.pressHotkey()
