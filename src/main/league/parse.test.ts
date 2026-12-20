@@ -5,6 +5,7 @@ import {
   isSupportedGameMode,
   mapGameflowPhase,
   parseClientCommandLine,
+  parseInstallPath,
   parseLockfile,
   rosterFromChampSelect,
   rosterFromGameflowSession,
@@ -134,4 +135,12 @@ test('lockfile and client command line give the port and password', () => {
   assert.deepEqual(parseClientCommandLine(win), { port: 6000, password: 'tok' })
   // Helper processes have neither flag.
   assert.equal(parseClientCommandLine('LeagueClientUx Helper --type=gpu-process'), null)
+})
+
+test("reads League's install path from the Riot Client's product settings", () => {
+  const win = 'product_install_full_path: "C:/Games/Riot Games/League of Legends"\r\nproduct_install_root: "C:/Games"\r\n'
+  assert.equal(parseInstallPath(win), 'C:/Games/Riot Games/League of Legends')
+  const mac = 'foo: 1\nproduct_install_full_path: "/Applications/League of Legends.app"\n'
+  assert.equal(parseInstallPath(mac), '/Applications/League of Legends.app')
+  assert.equal(parseInstallPath('nothing here'), null)
 })

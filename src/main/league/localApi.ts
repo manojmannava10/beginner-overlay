@@ -1,7 +1,8 @@
 import { execFile } from 'node:child_process'
 import { readFile } from 'node:fs/promises'
+import { join } from 'node:path'
 import { Agent, request } from 'node:https'
-import { parseClientCommandLine, parseLockfile, type LcuCredentials } from './parse'
+import { parseClientCommandLine, parseInstallPath, parseLockfile, type LcuCredentials } from './parse'
 import { RIOT_ROOT_CA } from './riotCa'
 
 /**
@@ -69,8 +70,34 @@ const LOCKFILES: Partial<Record<NodeJS.Platform, string[]>> = {
   win32: ['C:\\Riot Games\\League of Legends\\lockfile']
 }
 
+/** Where the Riot Client records League's install folder (works for custom install locations). */
+function productSettingsPath(): string | null {
+  const file = join('Metadata', 'league_of_legends.live', 'league_of_legends.live.product_settings.yaml')
+  if (process.platform === 'win32') return join(process.env['ProgramData'] ?? 'C:\\ProgramData', 'Riot Games', file)
+  if (process.platform === 'darwin') return join('/Users/Shared/Riot Games', file)
+  return null
+}
+
+/** Lockfile paths to try: the recorded install folder first, then the default one. */
+async function lockfilePaths(): Promise<string[]> {
+  const paths: string[] = []
+  const settings = productSettingsPath()
+  if (settings) {
+    try {
+      const install = parseInstallPath(await readFile(settings, 'utf8'))
+      if (install) {
+        paths.push(process.platform === 'darwin' ? join(install, 'Contents', 'LoL', 'lockfile') : join(install, 'lockfile'))
+      }
+    } catch {
+      // No Riot Client metadata; fall back to the default location.
+    }
+  }
+  for (const path of LOCKFILES[process.platform] ?? []) if (!paths.includes(path)) paths.push(path)
+  return paths
+}
+
 export async function lockfileCredentials(): Promise<LcuCredentials | null> {
-  for (const path of LOCKFILES[process.platform] ?? []) {
+  for (const path of await lockfilePaths()) {
     try {
       const creds = parseLockfile(await readFile(path, 'utf8'))
       if (creds) return creds

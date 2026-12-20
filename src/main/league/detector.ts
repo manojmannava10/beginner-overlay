@@ -42,6 +42,9 @@ export interface DetectorEvents {
 const CONNECTED_POLL_MS = 1000
 // Finding the client can mean starting a process (PowerShell on Windows), so retry more slowly.
 const SEARCH_POLL_MS = 4000
+// Reading the client's command line starts a process (PowerShell on Windows), so it's only a
+// fallback for when the lockfile can't be found, and runs at most this often.
+const PROCESS_SCAN_MS = 20000
 const LCU_TIMEOUT_MS = 2000
 const LIVE_PORT = 2999
 const LIVE_TIMEOUT_MS = 1000
@@ -56,6 +59,7 @@ interface GameState {
 
 export class LeagueDetector {
   private creds: LcuCredentials | null = null
+  private lastProcessScan = 0
   private myPuuid: string | null = null
   private game: GameState | null = null
   private status: LeagueStatus | null = null
@@ -140,7 +144,12 @@ export class LeagueDetector {
 
   /** Tries the lockfile first (cheap), then the running client's command line. */
   private async findClient(): Promise<LcuCredentials | null> {
-    for (const find of [lockfileCredentials, processCredentials]) {
+    const finders = [lockfileCredentials]
+    if (Date.now() - this.lastProcessScan >= PROCESS_SCAN_MS) {
+      this.lastProcessScan = Date.now()
+      finders.push(processCredentials)
+    }
+    for (const find of finders) {
       const creds = await find()
       if (creds && (await this.responds(creds))) {
         this.events.log?.(`[league] connected to the League client on port ${creds.port}`)

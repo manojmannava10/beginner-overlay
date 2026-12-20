@@ -169,6 +169,16 @@ export interface LcuCredentials {
   password: string
 }
 
+/**
+ * The Riot Client records where League is installed in
+ * `Metadata/league_of_legends.live/league_of_legends.live.product_settings.yaml`, as a line like
+ * `product_install_full_path: "C:/Riot Games/League of Legends"`. Returns that path.
+ */
+export function parseInstallPath(yaml: string): string | null {
+  const m = /^\s*product_install_full_path:\s*"?([^"\r\n]+?)"?\s*$/m.exec(yaml)
+  return m ? m[1] : null
+}
+
 /** Lockfile format: `LeagueClient:<pid>:<port>:<password>:https`. */
 export function parseLockfile(text: string): LcuCredentials | null {
   const [, , port, password, protocol] = text.trim().split(':')
