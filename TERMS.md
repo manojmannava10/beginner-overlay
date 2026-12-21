@@ -3,10 +3,10 @@
 _Draft. Last updated: [date of publishing]. Host this on the product website before applying to Riot.
 This is a plain-language starting point, not legal advice._
 
-By downloading or using Beginner Overlay ("the app"), you agree to these terms.
+By downloading or using Champ Notes ("the app"), you agree to these terms.
 
 1. **Free to use.** The app is free. There are no paid features, ads, or in-app purchases.
-2. **Open source.** The source code is available at https://github.com/manojmannava10/beginner-overlay
+2. **Open source.** The source code is available at https://github.com/manojmannava10/champ-notes
    under the MIT License. That license governs the code; these terms cover use of the app.
 3. **Riot's rules still apply.** You're responsible for following Riot Games' Terms of Service when
    you play. The app is designed to stay within Riot's third-party application policies: it shows
@@ -26,6 +26,6 @@ Contact: [contact email for the project].
 
 ---
 
-Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
+Champ Notes isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
 or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
 associated properties are trademarks or registered trademarks of Riot Games, Inc.

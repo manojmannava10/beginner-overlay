@@ -1,10 +1,10 @@
-# Beginner Overlay
+# Champ Notes
 
 A free, open-source desktop overlay that helps **new League of Legends players** learn the champions
 in their game. A small side panel shows the enemy team and your own team; click a portrait to read a
 plain-language card about that champion.
 
-**Website and download: https://beginner-overlay.vercel.app** (macOS now, Windows soon)
+**Website and download: https://champ-notes.vercel.app** (macOS now, Windows soon)
 
 <p align="center">
   <img src="website/images/enemy-card.png" width="452" alt="The overlay on the loading screen: the enemy team in a narrow panel, with Darius's card open beside it." />
@@ -20,8 +20,6 @@ plain-language card about that champion.
 
 **Testing on Windows?** You don't need any of the setup below: see **[TESTING.md](TESTING.md)**.
 **Want to help?** See **[CONTRIBUTING.md](CONTRIBUTING.md)**. Found a security problem? See **[SECURITY.md](SECURITY.md)**.
-
-"Beginner Overlay" is a working name.
 
 ## Game display mode
 
@@ -56,7 +54,7 @@ Other scripts:
 | `node scripts/ability-digest.mjs <Id>…` | Prints Riot's ability text with the current patch's numbers filled in, for writing and checking cards |
 
 ### Windows tester build
-`npm run dist:win` makes `dist/Beginner-Overlay-<version>-portable-x64.exe`, a single file testers
+`npm run dist:win` makes `dist/Champ-Notes-<version>-portable-x64.exe`, a single file testers
 double-click (instructions for them: [TESTING.md](TESTING.md)). It works from macOS too; no Wine needed.
 Packaging settings are in `electron-builder.yml`.
 
@@ -68,6 +66,10 @@ Packaging settings are in `electron-builder.yml`.
 - It overwrites `out/` with the tester build. Run `npm run build` afterwards if you need a normal build there.
 
 ### macOS build (public download)
+Both `dist:mac` and `dist:win` run `scripts/after-pack.cjs`, which stops the build if the app package
+contains anything besides `out/`, `package.json`, and `node_modules/` (so source, docs, and `website/`
+can never ship by accident).
+
 `npm run dist:mac` builds the normal app (no test controls) for Apple Silicon and Intel, then
 `scripts/make-dmg.mjs` packs each into an LZMA-compressed `.dmg` (smaller than electron-builder's own
 formats). It's ad-hoc signed only, with no Apple Developer ID, so users approve it once under
@@ -75,7 +77,8 @@ System Settings → Privacy & Security → **Open Anyway** (the website explains
 
 To publish a new Mac version on the website: copy the Apple Silicon `.dmg` into `website/downloads/`
 (git-ignored), update the link, version, and SHA-256 (`shasum -a 256 <file>`) in `website/index.html`,
-then run `npx vercel deploy --prod` from `website/`. Pushing to GitHub doesn't deploy the site
+then run `npx vercel deploy --prod` from `website/`. Check the download link afterwards: if it
+returns 404, run the deploy once more (a new large file sometimes only uploads on the second run). Pushing to GitHub doesn't deploy the site
 (`vercel.json` turns that off), because the installers aren't in git. Vercel's free plan rejects files over 100 MB,
 which is why the Intel `.dmg` (about 107 MB) isn't on the site yet.
 
@@ -216,7 +219,7 @@ sites (linking out is fine). Any feature or endpoint change also updates
 
 ## Legal
 
-Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
+Champ Notes isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
 or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
 associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
@@ -224,7 +227,7 @@ License: [MIT](LICENSE), for this project's own code and text. It doesn't cover 
 champion names, or champion images (Riot Games, Inc.; see above), or the bundled fonts, Cinzel and
 Grenze Gotisch (SIL Open Font License 1.1; see `website/fonts/` and each `@fontsource` package).
 
-Website: https://beginner-overlay.vercel.app (source in `website/`; the privacy and terms pages
+Website: https://champ-notes.vercel.app (source in `website/`; the privacy and terms pages
 there mirror PRIVACY.md and TERMS.md, so change both together).
 
 [Privacy Policy](PRIVACY.md) (the app collects no personal data) · [Terms of Use](TERMS.md) ·

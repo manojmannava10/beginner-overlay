@@ -1,4 +1,4 @@
-# Testing Beginner Overlay on Windows
+# Testing Champ Notes on Windows
 
 Thanks for helping test! This is an early **test build**. It connects to your League client and
 follows your game on its own: the lobby, champ select, the loading screen, and the game itself.
@@ -9,7 +9,7 @@ You don't need Git, Node.js, or a terminal. Just the `.exe` file.
 
 ## 1. Download and run
 
-1. Download `Beginner-Overlay-<version>-portable-x64.exe` from the link you were sent.
+1. Download `Champ-Notes-<version>-portable-x64.exe` from the link you were sent.
    If your browser says the file "isn't commonly downloaded", choose **Keep**.
 2. Double-click it. It's a portable app: nothing gets installed.
 3. Windows will probably show **"Windows protected your PC"** (SmartScreen). That's because the app
@@ -23,11 +23,11 @@ of the taskbar. If you don't see it, click the **^** arrow next to the clock. No
 you're in a lobby.
 
 Right-click the tray icon to see:
-- the build version (e.g. "Beginner Overlay 0.1.0 (test build)")
+- the build version (e.g. "Champ Notes 0.1.0 (test build)")
 - **League: connected** or **League: not running**, and the current phase
 - **Test: detect phase from League** (an on/off switch; leave it **on** for normal testing)
 - **Test: set phase by hand** (for testing without a game, see section 5)
-- **Reset panel position** and **Quit Beginner Overlay** (this is how you close the app)
+- **Reset panel position** and **Quit Champ Notes** (this is how you close the app)
 
 Running the exe again while it's already running does nothing (only one copy runs at a time).
 To remove it, quit from the tray and delete the exe.

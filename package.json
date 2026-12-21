@@ -1,14 +1,14 @@
 {
-  "name": "beginner-overlay",
+  "name": "champ-notes",
   "version": "0.1.0",
   "private": true,
-  "author": "Beginner Overlay contributors",
+  "author": "Champ Notes contributors",
   "description": "Free, open-source overlay that explains enemy champions to new players. Static info only.",
   "license": "MIT",
-  "homepage": "https://beginner-overlay.vercel.app",
+  "homepage": "https://champ-notes.vercel.app",
   "repository": {
     "type": "git",
-    "url": "https://github.com/manojmannava10/beginner-overlay.git"
+    "url": "https://github.com/manojmannava10/champ-notes.git"
   },
   "main": "./out/main/index.js",
   "scripts": {

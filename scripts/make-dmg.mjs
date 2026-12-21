@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 const { version } = JSON.parse(readFileSync('package.json', 'utf8'))
-const APP = 'Beginner Overlay.app'
+const APP = 'Champ Notes.app'
 const builds = [
   { dir: 'dist/mac-arm64', arch: 'arm64' },
   { dir: 'dist/mac', arch: 'x64' }
@@ -20,13 +20,13 @@ for (const { dir, arch } of builds) {
     continue
   }
   // The disk image shows the app next to an Applications shortcut, to drag it across.
-  const stage = mkdtempSync(join(tmpdir(), 'beginner-overlay-dmg-'))
+  const stage = mkdtempSync(join(tmpdir(), 'champ-notes-dmg-'))
   cpSync(app, join(stage, APP), { recursive: true, verbatimSymlinks: true })
   symlinkSync('/Applications', join(stage, 'Applications'))
 
-  const out = `dist/Beginner-Overlay-${version}-mac-${arch}.dmg`
+  const out = `dist/Champ-Notes-${version}-mac-${arch}.dmg`
   rmSync(out, { force: true })
-  execFileSync('hdiutil', ['create', '-quiet', '-volname', 'Beginner Overlay', '-srcfolder', stage, '-format', 'ULMO', '-o', out], {
+  execFileSync('hdiutil', ['create', '-quiet', '-volname', 'Champ Notes', '-srcfolder', stage, '-format', 'ULMO', '-o', out], {
     stdio: 'inherit'
   })
   rmSync(stage, { recursive: true, force: true })

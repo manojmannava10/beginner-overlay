@@ -5,26 +5,20 @@
 #   (target "dir"); scripts/make-dmg.mjs packs each into an LZMA-compressed .dmg, which electron-builder
 #   can't make, to stay under Vercel's 100 MB per-file upload limit. Ad-hoc signed only (no Apple
 #   Developer ID), so Gatekeeper asks the user to allow it in Privacy & Security the first time.
-appId: com.beginneroverlay.app
-productName: Beginner Overlay # working name, same as APP_NAME in src/shared/constants.ts
+appId: com.champnotes.app
+productName: Champ Notes # same as APP_NAME in src/shared/constants.ts
 
 directories:
   output: dist
 
-# Only the built app. src/, data/ (Vite bundles the champion JSON into out/renderer), tests,
-# scripts and docs stay out. Production dependencies under node_modules are added automatically.
-files:
-  - out/**/*
-  - '!**/*.map'
-  - package.json
-  # React is bundled into out/renderer by Vite; main only requires electron, uiohook-napi and koffi.
-  - '!node_modules/{react,react-dom,scheduler}/**'
-  # uiohook-napi: keep only its JS and prebuilds (no C sources). Each platform drops the rest below.
-  - '!node_modules/uiohook-napi/{libuiohook,src,binding.gyp,README.md}'
-  - '!node_modules/uiohook-napi/prebuilds/linux-*/**'
-  # koffi: keep only its JS and prebuilt binaries (no C sources, vendored libraries, or docs).
-  - '!node_modules/koffi/{src,vendor,doc}/**'
-  - '!node_modules/koffi/build/koffi/{freebsd,linux,musl,openbsd}_*/**'
+# Only the built app goes in: out/, package.json, and production dependencies (added automatically).
+# src/, data/ (Vite bundles the champion JSON into out/renderer), tests, scripts, docs, and website/
+# (which holds Vercel's local token and the installers) stay out.
+#
+# The file lists live under win: and mac: below, and each is COMPLETE. A platform's `files` replaces
+# a top-level `files` list rather than adding to it, so a platform list of only "!..." patterns would
+# pack the whole project folder. scripts/after-pack.cjs fails the build if anything else gets in.
+afterPack: scripts/after-pack.cjs
 
 # uiohook-napi is N-API and ships prebuilds: never rebuild native modules (a Mac can't compile
 # a Windows binary anyway).
@@ -37,7 +31,14 @@ win:
     - target: portable
       arch: [x64]
   files:
-    - '!node_modules/uiohook-napi/prebuilds/{darwin-*,win32-arm64}/**'
+    - out/**/*
+    - '!**/*.map'
+    - package.json
+    # React is bundled into out/renderer by Vite; main only requires electron and uiohook-napi.
+    - '!node_modules/{react,react-dom,scheduler}/**'
+    # uiohook-napi: only its JS and the win32-x64 prebuild (no C sources, no other platforms).
+    - '!node_modules/uiohook-napi/{libuiohook,src,binding.gyp,README.md}'
+    - '!node_modules/uiohook-napi/prebuilds/{darwin-*,linux-*,win32-arm64}/**'
     # koffi is only loaded on macOS (src/main/macPanel.ts), so the Windows build leaves it out.
     - '!node_modules/koffi/**'
   # Native .node files can't load from inside app.asar, so unpack the prebuild next to it.
@@ -60,11 +61,20 @@ mac:
   hardenedRuntime: false
   gatekeeperAssess: false
   files:
-    - '!node_modules/uiohook-napi/prebuilds/win32-*/**'
-    - '!node_modules/koffi/build/koffi/win32_*/**'
+    - out/**/*
+    - '!**/*.map'
+    - package.json
+    # React is bundled into out/renderer by Vite; main only requires electron, uiohook-napi and koffi.
+    - '!node_modules/{react,react-dom,scheduler}/**'
+    # uiohook-napi: only its JS and the macOS prebuilds (no C sources).
+    - '!node_modules/uiohook-napi/{libuiohook,src,binding.gyp,README.md}'
+    - '!node_modules/uiohook-napi/prebuilds/{linux-*,win32-*}/**'
+    # koffi: only its JS and the macOS binaries (no C sources, vendored libraries, or docs).
+    - '!node_modules/koffi/{src,vendor,doc}/**'
+    - '!node_modules/koffi/build/koffi/{freebsd,linux,musl,openbsd,win32}_*/**'
   asarUnpack:
     - node_modules/uiohook-napi/prebuilds/darwin-*/**
     - node_modules/koffi/build/koffi/darwin_*/**
 
 portable:
-  artifactName: Beginner-Overlay-${version}-portable-x64.${ext}
+  artifactName: Champ-Notes-${version}-portable-x64.${ext}

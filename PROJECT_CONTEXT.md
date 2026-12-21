@@ -1,4 +1,4 @@
-# Beginner Overlay — Project Context
+# Champ Notes — Project Context
 
 > Context file for building this app. Read this first before writing any code.
 > Last updated: 2026-12-18. Riot policies change often, so re-check the linked policy pages before each submission.
@@ -236,7 +236,7 @@ The app uses **one interaction everywhere: an enemy panel + click.** A side pane
 ---
 
 ## 7. Open questions
-- [ ] App name
+- [x] App name: Champ Notes
 - [x] License: MIT
 - [ ] Which LLM to use for tip generation, and the review process
 - [ ] Hosting for the backend and website (free tiers to start?)

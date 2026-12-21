@@ -18,7 +18,7 @@ Sources checked on 2026-12-20:
 Riot: "If your website isn't complete, we're unlikely to approve your product." It won't accept a
 GitHub repo in place of a site, and wants to see the user flow.
 
-- [ ] **Website on a domain you own** (live at https://beginner-overlay.vercel.app, built from
+- [ ] **Website on a domain you own** (live at https://champ-notes.vercel.app, built from
       `website/`; deploy with `npx vercel deploy --prod` from that folder) with: what the app does, screenshots or a video, a download
       (or "coming soon"), the [Terms of Use](TERMS.md), the [Privacy Policy](PRIVACY.md), and the
       Riot disclaimer.
@@ -45,7 +45,7 @@ handful of people fits Riot's "products for yourself and a small group"; an open
 ## Form answers
 
 ### Product name
-Beginner Overlay
+Champ Notes
 
 ### Game
 League of Legends
@@ -123,11 +123,11 @@ command line if the lockfile isn't found. They're used only for these requests a
 None. Free, no ads, no paid features, no donations.
 
 ### Website / product URL
-https://beginner-overlay.vercel.app (free Vercel address for now; Riot's FAQ says it usually wants a
+https://champ-notes.vercel.app (free Vercel address for now; Riot's FAQ says it usually wants a
 domain you own, so expect to move to one before applying for anything beyond registration)
 
 ### Source code
-https://github.com/manojmannava10/beginner-overlay (public, MIT). The repo includes `COMPLIANCE.md`, the rules every change must follow.
+https://github.com/manojmannava10/champ-notes (public, MIT). The repo includes `COMPLIANCE.md`, the rules every change must follow.
 
 ---
 

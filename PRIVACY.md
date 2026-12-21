@@ -2,7 +2,7 @@
 
 _Draft. Last updated: [date of publishing]. Host this on the product website before applying to Riot._
 
-Beginner Overlay ("the app") is a free desktop overlay that explains League of Legends champions to
+Champ Notes ("the app") is a free desktop overlay that explains League of Legends champions to
 new players. It is built so that it **does not collect personal data**.
 
 ## What the app does not do
@@ -60,6 +60,6 @@ Questions: [contact email for the project].
 
 ---
 
-Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
+Champ Notes isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
 or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
 associated properties are trademarks or registered trademarks of Riot Games, Inc.

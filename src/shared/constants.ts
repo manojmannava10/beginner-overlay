@@ -1,8 +1,8 @@
 /**
- * Working name. The final name is still an open question (see PROJECT_CONTEXT.md §7).
+ * The app's name (chosen 2026-12-21).
  * It must not use "League", "LoL", "Riot", or Riot logos.
  */
-export const APP_NAME = 'Beginner Overlay'
+export const APP_NAME = 'Champ Notes'
 
 /** Riot's required "Legal Jibber Jabber". Keep it visible in the UI. */
 export const RIOT_DISCLAIMER =
