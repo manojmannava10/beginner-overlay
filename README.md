@@ -4,11 +4,22 @@ A free, open-source desktop overlay that helps **new League of Legends players**
 in their game. A small side panel shows the enemy team and your own team; click a portrait to read a
 plain-language card about that champion.
 
-> **Status: early prototype.** The app detects champ select, the loading screen, and the game from
-> your running League client, and shows the real teams. Every champion has a card (173, patch 16.24).
-> Tested on macOS; Windows testing is next.
+**Website and download: https://beginner-overlay.vercel.app** (macOS now, Windows soon)
+
+<p align="center">
+  <img src="website/images/enemy-card.png" width="452" alt="The overlay on the loading screen: the enemy team in a narrow panel, with Darius's card open beside it." />
+</p>
+
+- Free, no ads, no accounts, no tracking. [MIT licensed](LICENSE).
+- Static champion info only: no enemy timers, cooldowns, or tracking. See [COMPLIANCE.md](COMPLIANCE.md).
+- Reads League's own local APIs, read-only. Never reads game memory or sends input.
+
+> **Status: early test release (0.1.0).** The app detects champ select, the loading screen, and the
+> game from your running League client, and shows the real teams. Every champion has a card (173,
+> patch 16.24). Tested on macOS; Windows testing is in progress.
 
 **Testing on Windows?** You don't need any of the setup below: see **[TESTING.md](TESTING.md)**.
+**Want to help?** See **[CONTRIBUTING.md](CONTRIBUTING.md)**. Found a security problem? See **[SECURITY.md](SECURITY.md)**.
 
 "Beginner Overlay" is a working name.
 
@@ -19,7 +30,7 @@ In League: Settings → Video → Window Mode → **Borderless**.
 
 ## Run it
 
-Requirements: Node.js 22.18 or newer, Windows 10/11 (main target). macOS works for development.
+Requirements: Node.js 22.18 or newer, on Windows 10/11 or macOS 12+.
 
 ```bash
 npm install
@@ -208,7 +219,7 @@ Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or o
 or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
 associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
-License: not chosen yet (MIT or GPL-3.0).
+License: [MIT](LICENSE).
 
 Website: https://beginner-overlay.vercel.app (source in `website/`; the privacy and terms pages
 there mirror PRIVACY.md and TERMS.md, so change both together).

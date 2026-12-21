@@ -1,0 +1,23 @@
+name: Champion card fix
+description: A champion card is wrong, out of date, or confusing.
+labels: [champion-data]
+body:
+  - type: input
+    id: champion
+    attributes:
+      label: Champion
+      placeholder: e.g. Ahri
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Quote the text from the card, and say what it should say instead.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: How do you know?
+      description: e.g. the in-game tooltip, or a link to the patch notes

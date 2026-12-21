@@ -1,4 +1,4 @@
-# LoL Beginner Overlay — Project Context
+# Beginner Overlay — Project Context
 
 > Context file for building this app. Read this first before writing any code.
 > Last updated: 2026-12-18. Riot policies change often, so re-check the linked policy pages before each submission.
@@ -18,7 +18,7 @@ It explains champions and abilities as you play, and tracks your own stats so yo
 | Platform | Our own desktop app (Electron), **not** Overwolf |
 | Beginner tips | **Generated** from Riot's static champion data (see §5) |
 | Pricing | **Free forever**, no ads, no premium tier |
-| License | **Open source** (license still to pick: MIT or GPL-3.0) |
+| License | **Open source, MIT** |
 | Target | Newer players (roughly levels 1–100, Iron–Silver) |
 
 ---
@@ -237,7 +237,7 @@ The app uses **one interaction everywhere: an enemy panel + click.** A side pane
 
 ## 7. Open questions
 - [ ] App name
-- [ ] License: MIT or GPL-3.0?
+- [x] License: MIT
 - [ ] Which LLM to use for tip generation, and the review process
 - [ ] Hosting for the backend and website (free tiers to start?)
 - [ ] Hosting costs: free app, so donations (GitHub Sponsors or Ko-fi)? Monetization methods must be approved by Riot, so check with Riot before adding donations.

@@ -4,6 +4,12 @@
   "private": true,
   "author": "Beginner Overlay contributors",
   "description": "Free, open-source overlay that explains enemy champions to new players. Static info only.",
+  "license": "MIT",
+  "homepage": "https://beginner-overlay.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manojmannava10/beginner-overlay.git"
+  },
   "main": "./out/main/index.js",
   "scripts": {
     "dev": "electron-vite dev",

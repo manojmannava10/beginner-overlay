@@ -127,7 +127,7 @@ https://beginner-overlay.vercel.app (free Vercel address for now; Riot's FAQ say
 domain you own, so expect to move to one before applying for anything beyond registration)
 
 ### Source code
-[GitHub repo URL, once public]. The repo includes `COMPLIANCE.md`, the rules every change must follow.
+https://github.com/manojmannava10/beginner-overlay (public, MIT). The repo includes `COMPLIANCE.md`, the rules every change must follow.
 
 ---
 

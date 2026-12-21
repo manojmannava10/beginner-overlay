@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in the app doesn't work or looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **blur other players' names** in screenshots.
+        Security problems go through SECURITY.md (Security tab → Report a vulnerability), not here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where in League?
+      options:
+        - Lobby / queue
+        - Champ select
+        - Loading screen
+        - In game
+        - After the game
+        - Not in a game
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top of the tray (menu bar) menu, e.g. 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. Windows 11 24H2, or macOS 15 on Apple Silicon
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: Screen resolution and scaling
+      placeholder: e.g. 1920 × 1080 at 125%
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here.
