@@ -75,6 +75,16 @@ test('champ select: you, ally picks and hovers, enemy locked picks only', () => 
   })
 })
 
+test('champ select: blind pick never shows enemy picks', () => {
+  const session = {
+    hasSimultaneousPicks: true,
+    localPlayerCellId: 0,
+    myTeam: [{ cellId: 0, championId: 86, championPickIntent: 0 }],
+    theirTeam: [{ cellId: 5, championId: 120, championPickIntent: 0 }]
+  }
+  assert.deepEqual(rosterFromChampSelect(session, lookup), { self: 'Garen', allies: [], enemies: [null] })
+})
+
 test('champ select: garbage in, empty roster out', () => {
   assert.deepEqual(rosterFromChampSelect(null, lookup), { self: null, allies: [], enemies: [] })
 })

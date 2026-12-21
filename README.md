@@ -94,13 +94,13 @@ untick it to enter test mode (mock teams, current phase kept), tick it to go bac
 To start in a given phase with mock teams, copy `.env.example` to `.env` and set `MAIN_VITE_DEV_START_PHASE`.
 
 The panel has two tabs at the top: **Enemies** and **Your team**. Your team lists your own champion
-first, marked **You** with a gold border. Each new phase opens on the Enemies tab.
+first, marked **You** with a pale glow. Each new phase opens on the Enemies tab.
 
 Click a portrait to open its card. Click the same portrait again, or ✕, to close it.
 Effects in card text (stuns, slows, magic damage, shields, and so on) are **underlined and colored**
 like the game's own tooltips; hovering one shows a one-line explanation. Ability numbers show the
 range from first to max rank (e.g. "slows by 25–45%").
-Each card type has its own accent color: **red = enemy, blue = ally, gold = you**.
+Each card type has its own accent color: **red = enemy, blue = ally, bone white = you**.
 
 | Card | Champion select | Loading screen | In game |
 |---|---|---|---|
@@ -187,7 +187,8 @@ If Data Dragon can't be reached, the panel shows plain placeholders.
 Read **[COMPLIANCE.md](COMPLIANCE.md)** before contributing. In short: static champion info only;
 no enemy cooldowns, timers, item tracking, power spike alerts, or MMR; no memory reading; no input
 sending; no API keys in the code; no ads, analytics, or telemetry; never scrape third-party stat
-sites (linking out is fine).
+sites (linking out is fine). Any feature or endpoint change also updates
+[RIOT_SUBMISSION.md](RIOT_SUBMISSION.md), because Riot audits every change through the Developer Portal.
 
 ## Legal
 
@@ -196,3 +197,7 @@ or anyone officially involved in producing or managing Riot Games properties. Ri
 associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 License: not chosen yet (MIT or GPL-3.0).
+
+[Privacy Policy](PRIVACY.md) (the app collects no personal data) · [Terms of Use](TERMS.md) ·
+[Riot Developer Portal submission](RIOT_SUBMISSION.md) (product description, endpoints used, open
+questions for Riot)

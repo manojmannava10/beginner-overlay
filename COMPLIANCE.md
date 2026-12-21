@@ -10,7 +10,9 @@ Riot changes its policies often. Re-read them before adding a feature:
 - League of Legends game policy: https://developer.riotgames.com/docs/lol
 
 Every new feature must also be registered and audited through our product page on the
-Riot Developer Portal before it ships.
+Riot Developer Portal before it ships, and the product description there must match the current
+version. The paste-ready description and the list of endpoints we use are in
+[RIOT_SUBMISSION.md](RIOT_SUBMISSION.md): update it in the same PR as any feature or endpoint change.
 
 ## Hard rules
 
@@ -42,12 +44,15 @@ and never build on `eventdata` for enemy timing.
 - The League client's password (from its lockfile or command line) is only used for those local
   requests. Never log it, store it, or send it anywhere.
 - What's read, and nothing else (see `src/main/league/parse.ts`):
-  - Champ select session: champion ids, `cellId`, and `localPlayerCellId`. Your team's hovers are
-    shown (the client shows them to you); the enemy team only shows locked picks.
+  - Champ select session: champion ids, `cellId`, `localPlayerCellId`, and `hasSimultaneousPicks`.
+    Your team's hovers are shown (the client shows them to you); the enemy team only shows locked
+    picks, and **no enemy picks at all in blind pick** (`hasSimultaneousPicks`), because the client
+    hides them until loading.
   - Gameflow phase and session: the phase, the game mode, each player's champion id and team, and
     your own `puuid` (from `/lol-summoner/v1/current-summoner`) only to find which entry is you.
   - Live Client Data API: `gamestats` (the game clock, to tell loading from in game),
-    `activeplayername`, and `playerlist` limited to `championName`, `team`, and `riotId` (to find you).
+    `activeplayername`, and `playerlist` limited to `championName`/`rawChampionName`, `team`, and
+    `riotId` (`summonerName` as a fallback; only to find you).
 - Player names, Riot IDs, and puuids are never shown, stored, or sent anywhere.
 - The overlay stays hidden in TFT, Arena, Swarm, and Brawl.
 
@@ -93,17 +98,23 @@ checked the policy or asked Riot through the Developer Portal.
   user's browser; the app itself never requests u.gg.)
 - No betting or gambling features.
 - Any donation or monetization method must be approved by Riot first.
+- The [Privacy Policy](PRIVACY.md) must stay accurate: update it before adding anything that saves,
+  sends, or reads new data.
 
 ### Branding
-- Keep Riot's "Legal Jibber Jabber" disclaimer visible on the panel or card (today it's at the bottom
-  of every champion card, for every card type):
+- Keep Riot's "Legal Jibber Jabber" disclaimer "in a location that is readily visible to players"
+  (today: in the panel's lobby view, at the bottom of every champion card, and in the README,
+  TERMS.md, and PRIVACY.md; it must also go on the website):
   > "[App name] isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
   > or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
   > associated properties are trademarks or registered trademarks of Riot Games, Inc."
 - Don't use the official Riot logo, and don't imply that Riot endorses the app.
-- The UI may echo the game's fantasy style, but with our own work only: no Riot fonts (Beaufort,
-  Spiegel), art, icons, or UI assets. Headings use Cinzel (SIL Open Font License), bundled with the
-  app. Champion portraits come from Data Dragon, which Riot provides for this purpose.
+- Riot: "Products cannot closely resemble Riot's games or products in style or function." The UI
+  may echo the game's fantasy style, but must not pass for part of the official client. Use our own
+  work only: no Riot fonts (Beaufort, Spiegel), art, icons, or UI assets. Our theme is dark gothic
+  (black stone, tarnished silver, wine red), unlike the client's navy and gold. Display text uses
+  Grenze Gotisch and labels use Cinzel (both SIL Open Font License), bundled with the app.
+  Champion portraits come from Data Dragon, which Riot provides for this purpose.
 - The app name must not use "League", "LoL", or "Riot".
 - Show Riot IDs (gameName#tagLine), not old summoner names.
 
@@ -120,3 +131,4 @@ Before approving a PR, check:
 - [ ] Requests to the League client are read-only GETs, and no new fields are read without a reason
 - [ ] No analytics, telemetry, or ads
 - [ ] Disclaimer still visible
+- [ ] RIOT_SUBMISSION.md and PRIVACY.md still describe what the app does

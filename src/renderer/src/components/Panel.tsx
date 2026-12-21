@@ -1,3 +1,4 @@
+import { RIOT_DISCLAIMER } from '@shared/constants'
 import { sameCard, type CardRef, type OverlayState } from '@shared/types'
 import { championName } from '../lib/champions'
 import { PHASE_LABELS } from '../lib/cardSections'
@@ -59,6 +60,8 @@ export function Panel({ state, tab, onTabChange, joined, ddragonVersion, onPortr
           <span className="panel__waiting-mark" aria-hidden />
           <p className="panel__waiting-title">Waiting for champ select</p>
           <p className="panel__waiting-text">Both teams show up here once picks start.</p>
+          {/* Riot's required notice, readily visible before any card is opened (cards repeat it). */}
+          <p className="panel__legal">{RIOT_DISCLAIMER}</p>
         </div>
       ) : (
         <ul className="panel__list" role="tabpanel" aria-label={tab === 'enemies' ? 'Enemies' : 'Your team'}>

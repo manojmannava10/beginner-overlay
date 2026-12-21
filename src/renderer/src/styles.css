@@ -1,34 +1,47 @@
 /*
- * Look: dark arcane fantasy. Deep navy, aged-gold frames, engraved serif headings
- * (Cinzel, bundled with the app), round framed portraits. Inspired by the game's style, but
- * our own design: no Riot fonts, art, or logos (COMPLIANCE.md → Branding).
+ * Look: dark gothic fantasy. Near-black stone, tarnished-silver frames, wine-red glow,
+ * arched "cathedral window" portraits, spire ornaments, and a blackletter display face
+ * (Grenze Gotisch) over small Cinzel labels, both bundled with the app.
+ * Our own design: no Riot fonts, art, icons, or UI assets (COMPLIANCE.md → Branding).
  */
 :root {
   --panel-width: 112px;
 
-  /* Surfaces */
-  --void: #010a13;
-  --surface: rgba(1, 10, 19, 0.95);
-  --surface-raised: rgba(30, 40, 45, 0.55);
-  --surface-glow: radial-gradient(120% 60% at 50% 0%, rgba(10, 200, 185, 0.08), transparent 70%);
+  /* Stone, darkest to lightest */
+  --void: #050407;
+  --stone: #0d0b10;
+  --stone-light: #17131b;
+  --surface-glow: radial-gradient(120% 55% at 50% 0%, rgba(122, 22, 38, 0.2), transparent 70%);
 
-  /* Gold, darkest to brightest */
-  --gold-deep: #463714;
-  --gold-dark: #785a28;
-  --gold: #c8aa6e;
-  --gold-light: #f0e6d2;
-  --frame: linear-gradient(180deg, var(--gold) 0%, var(--gold-dark) 100%);
+  /* Tarnished silver, darkest to brightest */
+  --iron-deep: #1f1c24;
+  --iron-dark: #3d3744;
+  --iron: #7d7584;
+  --silver: #b9b2bf;
+  --bone: #e6ddd0;
+  --frame: linear-gradient(180deg, #948c9c 0%, #3d3744 55%, #24202a 100%);
 
-  --text: #e8e2d2;
-  --text-muted: #a09b8c;
-  --hazard: #e0a43a;
+  /* Wine red: the theme's glow and ornaments */
+  --wine: #7a1626;
+  --wine-bright: #b3263a;
 
-  /* Card-type accents: red = enemy, teal = ally, gold = you. */
-  --enemy: #d4473f;
-  --ally: #0ac8b9;
-  --self: #c8aa6e;
+  --text: #ddd5ca;
+  --text-muted: #8d8592;
+  --text-faint: #5e5864;
+  --hazard: #d08a2e;
 
+  /* Card-type accents: red = enemy, moonlight blue = ally, bone = you. */
+  --enemy: #d8453c;
+  --ally: #7aa7d9;
+  --self: #e0cfa6;
+
+  --display: 'Grenze Gotisch', 'Cinzel', 'Times New Roman', serif;
   --heading: 'Cinzel', 'Times New Roman', serif;
+
+  /* Arched window: round top, nearly square bottom. */
+  --arch: 50% 50% 3px 3px / 42% 42% 3px 3px;
+  /* Elongated diamond, like a spire or blade tip. */
+  --spire: polygon(50% 0, 100% 55%, 50% 100%, 0 55%);
 
   /* Effect colors, close to the game's ability tooltips. */
   --fx-cc: #f4c95d;
@@ -90,7 +103,7 @@ ul {
   height: 100%;
 }
 
-/* A gold frame drawn as a 1px gradient border plus a faint inner line. */
+/* An iron frame: 1px gradient border, a faint inner silver line, and a dark vignette. */
 .framed {
   position: relative;
   border: 1px solid transparent;
@@ -98,22 +111,24 @@ ul {
     linear-gradient(var(--void), var(--void)) padding-box,
     var(--frame) border-box;
   box-shadow:
-    inset 0 0 0 1px rgba(1, 10, 19, 0.9),
-    inset 0 0 0 2px rgba(200, 170, 110, 0.12),
-    0 6px 24px rgba(0, 0, 0, 0.55);
+    inset 0 0 0 1px rgba(5, 4, 7, 0.95),
+    inset 0 0 0 2px rgba(185, 178, 191, 0.09),
+    inset 0 0 26px rgba(0, 0, 0, 0.8),
+    0 8px 28px rgba(0, 0, 0, 0.75);
 }
 
-/* Small gold diamond centered on the top edge. */
+/* A silver spire on the top edge, with a wine-red core. */
 .framed::before {
   content: '';
   position: absolute;
   top: -5px;
   left: 50%;
-  width: 8px;
-  height: 8px;
-  transform: translateX(-50%) rotate(45deg);
-  background: var(--void);
-  border: 1px solid var(--gold);
+  width: 9px;
+  height: 13px;
+  transform: translateX(-50%);
+  clip-path: var(--spire);
+  background: radial-gradient(circle at 50% 55%, var(--wine-bright) 0 22%, transparent 26%),
+    linear-gradient(180deg, var(--bone), var(--iron-dark));
   z-index: 1;
 }
 
@@ -124,11 +139,11 @@ ul {
   min-height: 0;
   display: flex;
   flex-direction: column;
-  margin: 5px 0 1px; /* room for the diamond; keeps the bottom edge inside the window */
-  padding: 8px 6px 5px;
+  margin: 5px 0 1px; /* room for the spire; keeps the bottom edge inside the window */
+  padding: 9px 6px 5px;
   background:
     var(--surface-glow) padding-box,
-    linear-gradient(180deg, #091428 0%, var(--void) 55%) padding-box,
+    linear-gradient(180deg, var(--stone-light) 0%, var(--void) 60%) padding-box,
     var(--frame) border-box;
 }
 
@@ -154,12 +169,12 @@ ul {
 .panel__grip span {
   width: 30px;
   height: 3px;
-  background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+  background: linear-gradient(90deg, transparent, var(--iron), transparent);
 }
 
 .panel__grip:hover span,
 .panel__grip:active span {
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  background: linear-gradient(90deg, transparent, var(--wine-bright), transparent);
 }
 
 /* Stacked rows: two side-by-side labels don't fit legibly in a narrow panel. */
@@ -180,35 +195,35 @@ ul {
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--text-muted);
-  border: 1px solid rgba(120, 90, 40, 0.45);
-  background: rgba(1, 10, 19, 0.6);
+  border: 1px solid var(--iron-dark);
+  background: rgba(5, 4, 7, 0.65);
   transition:
     color 120ms,
     border-color 120ms;
 }
 
 .tab:hover {
-  color: var(--gold-light);
-  border-color: var(--gold-dark);
+  color: var(--bone);
+  border-color: var(--iron);
 }
 
 .tab--active {
-  color: var(--gold-light);
-  border-color: var(--gold);
-  background: linear-gradient(180deg, rgba(200, 170, 110, 0.22), rgba(120, 90, 40, 0.12));
-  box-shadow: inset 0 0 8px rgba(200, 170, 110, 0.18);
+  color: var(--bone);
+  border-color: var(--silver);
+  background: linear-gradient(180deg, rgba(122, 22, 38, 0.42), rgba(122, 22, 38, 0.08));
+  box-shadow: inset 0 0 8px rgba(179, 38, 58, 0.25);
 }
 
 .tab--enemies.tab--active {
   box-shadow:
     inset 0 -2px 0 var(--enemy),
-    inset 0 0 8px rgba(200, 170, 110, 0.18);
+    inset 0 0 8px rgba(179, 38, 58, 0.25);
 }
 
 .tab--team.tab--active {
   box-shadow:
     inset 0 -2px 0 var(--ally),
-    inset 0 0 8px rgba(200, 170, 110, 0.18);
+    inset 0 0 8px rgba(179, 38, 58, 0.25);
 }
 
 .panel__phase {
@@ -217,14 +232,21 @@ ul {
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--silver);
 }
 
-/* Gold rule that fades out at both ends. */
+/* Iron rule with a wine-red center, fading out at both ends. */
 .rule {
   height: 1px;
   flex: none;
-  background: linear-gradient(90deg, transparent, var(--gold-dark) 20%, var(--gold-dark) 80%, transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--iron-dark) 18%,
+    var(--wine-bright) 50%,
+    var(--iron-dark) 82%,
+    transparent
+  );
 }
 
 .panel__list {
@@ -241,7 +263,7 @@ ul {
   align-items: center;
   gap: 3px;
   padding: 3px 2px;
-  --slot-accent: var(--gold-dark);
+  --slot-accent: var(--iron);
 }
 
 .slot--enemy {
@@ -256,41 +278,41 @@ ul {
   --slot-accent: var(--self);
 }
 
-/* Round portrait in a two-ring frame: accent color inside, gold outside. */
+/* Portrait in an arched window: accent color inside, iron frame outside. */
 .slot__portrait {
   position: relative;
-  border-radius: 50%;
+  border-radius: var(--arch);
   padding: 2px;
   background: var(--frame);
-  box-shadow: 0 0 0 1px rgba(1, 10, 19, 0.9);
+  box-shadow: 0 0 0 1px rgba(5, 4, 7, 0.95);
   transition:
     box-shadow 140ms,
     transform 140ms;
 }
 
 .slot__portrait .portrait {
-  border-radius: 50%;
-  border: 2px solid color-mix(in srgb, var(--slot-accent) 70%, var(--void));
+  border-radius: var(--arch);
+  border: 2px solid color-mix(in srgb, var(--slot-accent) 65%, var(--void));
 }
 
 .slot:hover .slot__portrait {
   box-shadow:
-    0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 0 0 1px rgba(5, 4, 7, 0.95),
     0 0 10px color-mix(in srgb, var(--slot-accent) 55%, transparent);
 }
 
 .slot--selected .slot__portrait {
-  background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  background: linear-gradient(180deg, var(--bone), var(--iron));
   box-shadow:
-    0 0 0 1px rgba(1, 10, 19, 0.9),
+    0 0 0 1px rgba(5, 4, 7, 0.95),
     0 0 14px color-mix(in srgb, var(--slot-accent) 75%, transparent);
 }
 
-/* The player's own portrait always glows gold. */
+/* The player's own portrait always has a pale glow. */
 .slot--self .slot__portrait {
   box-shadow:
-    0 0 0 1px rgba(1, 10, 19, 0.9),
-    0 0 10px rgba(200, 170, 110, 0.45);
+    0 0 0 1px rgba(5, 4, 7, 0.95),
+    0 0 10px rgba(224, 207, 166, 0.35);
 }
 
 .slot--self .slot__name {
@@ -303,9 +325,9 @@ ul {
   bottom: -7px;
   transform: translateX(-50%);
   padding: 0 6px;
-  border: 1px solid var(--gold);
-  background: linear-gradient(180deg, #2a2210, var(--void));
-  color: var(--gold-light);
+  border: 1px solid var(--self);
+  background: linear-gradient(180deg, #2a141a, var(--void));
+  color: var(--bone);
   font-family: var(--heading);
   font-size: 8px;
   font-weight: 700;
@@ -319,7 +341,7 @@ ul {
 }
 
 .slot--empty .slot__portrait {
-  background: var(--gold-deep);
+  background: var(--iron-deep);
 }
 
 .slot__name {
@@ -333,7 +355,7 @@ ul {
 }
 
 .slot--selected .slot__name {
-  color: var(--gold-light);
+  color: var(--bone);
 }
 
 .panel__hint {
@@ -363,20 +385,20 @@ ul {
   margin: 0;
 }
 
-/* A slowly pulsing gold diamond. */
+/* A slowly smoldering wine-red spire. The first and last items take the free space, so the
+   message stays centered and the notice sits at the bottom. */
 .panel__waiting-mark {
-  width: 14px;
-  height: 14px;
-  transform: rotate(45deg);
-  border: 1px solid var(--gold);
-  background: rgba(200, 170, 110, 0.15);
-  animation: waiting-pulse 2.4s ease-in-out infinite;
+  margin-top: auto;
+  width: 11px;
+  height: 18px;
+  clip-path: var(--spire);
+  background: var(--wine);
+  animation: waiting-pulse 2.6s ease-in-out infinite;
 }
 
 @keyframes waiting-pulse {
   50% {
-    background: rgba(200, 170, 110, 0.5);
-    box-shadow: 0 0 10px rgba(200, 170, 110, 0.5);
+    background: var(--wine-bright);
   }
 }
 
@@ -387,17 +409,24 @@ ul {
 }
 
 .panel__waiting-title {
-  font-family: var(--heading);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  line-height: 1.3;
-  color: var(--gold-light);
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--bone);
 }
 
 .panel__waiting-text {
   font-size: 11px;
   color: var(--text-muted);
+}
+
+.panel__waiting .panel__legal {
+  margin-top: auto;
+  font-size: 8px;
+  line-height: 1.3;
+  color: var(--text-muted);
+  opacity: 0.85;
 }
 
 /* ---------- Portraits ---------- */
@@ -414,8 +443,8 @@ ul {
 .portrait--placeholder {
   display: grid;
   place-items: center;
-  background: radial-gradient(circle, #1e2328, var(--void));
-  color: var(--gold-dark);
+  background: radial-gradient(circle, #1a1620, var(--void));
+  color: var(--iron);
   font-family: var(--heading);
   font-weight: 700;
   text-transform: uppercase;
@@ -424,15 +453,15 @@ ul {
 /* ---------- Card ---------- */
 
 .card {
-  --card-accent: var(--gold);
+  --card-accent: var(--silver);
   flex: 1;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  margin: 5px 6px 1px 0; /* room for the diamond; small gap before the panel */
+  margin: 5px 6px 1px 0; /* room for the spire; small gap before the panel */
   background:
     var(--surface-glow) padding-box,
-    linear-gradient(180deg, #091428 0%, var(--void) 45%) padding-box,
+    linear-gradient(180deg, var(--stone-light) 0%, var(--void) 45%) padding-box,
     var(--frame) border-box;
 }
 
@@ -456,14 +485,14 @@ ul {
 }
 
 .card__portrait {
-  border-radius: 50%;
+  border-radius: var(--arch);
   padding: 2px;
   background: var(--frame);
 }
 
 .card__portrait .portrait {
-  border-radius: 50%;
-  border: 2px solid color-mix(in srgb, var(--card-accent) 70%, var(--void));
+  border-radius: var(--arch);
+  border: 2px solid color-mix(in srgb, var(--card-accent) 65%, var(--void));
 }
 
 .card__title {
@@ -484,13 +513,13 @@ ul {
 
 .card__name {
   margin: 0;
-  font-family: var(--heading);
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1.15;
-  color: var(--gold-light);
-  text-shadow: 0 1px 8px rgba(200, 170, 110, 0.25);
+  font-family: var(--display);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  color: var(--bone);
+  text-shadow: 0 0 12px rgba(179, 38, 58, 0.45);
 }
 
 .card__close {
@@ -498,21 +527,16 @@ ul {
   height: 24px;
   display: grid;
   place-items: center;
-  border: 1px solid var(--gold-dark);
-  color: var(--gold);
+  border: 1px solid var(--iron-dark);
+  color: var(--silver);
   font-size: 12px;
-  background: rgba(1, 10, 19, 0.7);
-  transform: rotate(45deg); /* a diamond, like the frame ornaments */
-}
-
-.card__close span {
-  transform: rotate(-45deg);
+  background: rgba(5, 4, 7, 0.75);
 }
 
 .card__close:hover {
-  border-color: var(--gold);
-  color: var(--gold-light);
-  box-shadow: 0 0 8px rgba(200, 170, 110, 0.35);
+  border-color: var(--wine-bright);
+  color: var(--bone);
+  box-shadow: 0 0 8px rgba(179, 38, 58, 0.5);
 }
 
 .card__body {
@@ -526,32 +550,41 @@ ul {
 }
 
 .card__body::-webkit-scrollbar-track {
-  background: rgba(70, 55, 20, 0.25);
+  background: rgba(31, 28, 36, 0.6);
 }
 
 .card__body::-webkit-scrollbar-thumb {
-  background: var(--gold-dark);
+  background: var(--iron-dark);
 }
 
-/* Section heading with a gold rule running to the right. */
+/* Section heading: a wine-red spire, the title, then an iron rule running to the right. */
 .card__body h2 {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin: 14px 0 7px;
-  font-family: var(--heading);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold);
+  gap: 7px;
+  margin: 14px 0 6px;
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  color: var(--silver);
+}
+
+.card__body h2::before {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 11px;
+  clip-path: var(--spire);
+  background: var(--wine-bright);
 }
 
 .card__body h2::after {
   content: '';
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, var(--gold-dark), transparent);
+  background: linear-gradient(90deg, var(--iron-dark), transparent);
 }
 
 .card__body p {
@@ -566,20 +599,22 @@ ul {
   margin-bottom: 7px;
 }
 
-/* Ability key: a small gold-framed tile. */
+/* Ability key: a small arched tile. */
 .key {
   flex: none;
   width: 22px;
-  height: 22px;
+  height: 24px;
   display: grid;
   place-items: center;
-  border: 1px solid var(--gold-dark);
-  background: linear-gradient(180deg, #1e2328, var(--void));
-  box-shadow: inset 0 0 0 1px rgba(1, 10, 19, 0.9);
+  padding-top: 2px;
+  border: 1px solid var(--iron);
+  border-radius: var(--arch);
+  background: linear-gradient(180deg, #221c26, var(--void));
+  box-shadow: inset 0 0 0 1px rgba(5, 4, 7, 0.95);
   font-family: var(--heading);
   font-size: 11px;
   font-weight: 700;
-  color: var(--gold-light);
+  color: var(--bone);
 }
 
 .tips li {
@@ -588,17 +623,16 @@ ul {
   margin-bottom: 7px;
 }
 
-/* Bullet: a tiny diamond in the card's accent color. */
+/* Bullet: a tiny spire in the card's accent color. */
 .tips li::before {
   content: '';
   position: absolute;
-  left: 2px;
-  top: 6px;
+  left: 3px;
+  top: 4px;
   width: 6px;
-  height: 6px;
-  transform: rotate(45deg);
+  height: 10px;
+  clip-path: var(--spire);
   background: var(--card-accent);
-  box-shadow: 0 0 4px color-mix(in srgb, var(--card-accent) 60%, transparent);
 }
 
 .icon-list li {
@@ -610,20 +644,20 @@ ul {
 }
 
 .hazards li {
-  background: linear-gradient(90deg, rgba(224, 164, 58, 0.14), rgba(224, 164, 58, 0.03));
+  background: linear-gradient(90deg, rgba(208, 138, 46, 0.13), rgba(208, 138, 46, 0.02));
   border-left: 2px solid var(--hazard);
 }
 
 .teamwork li {
-  background: linear-gradient(90deg, rgba(10, 200, 185, 0.12), rgba(10, 200, 185, 0.02));
+  background: linear-gradient(90deg, rgba(122, 167, 217, 0.12), rgba(122, 167, 217, 0.02));
   border-left: 2px solid var(--ally);
 }
 
 .combo {
   margin-bottom: 9px !important;
   padding: 8px 10px;
-  background: linear-gradient(90deg, rgba(200, 170, 110, 0.14), rgba(200, 170, 110, 0.03));
-  border-left: 2px solid var(--gold);
+  background: linear-gradient(90deg, rgba(122, 22, 38, 0.3), rgba(122, 22, 38, 0.04));
+  border-left: 2px solid var(--wine-bright);
 }
 
 .combo__label {
@@ -633,7 +667,7 @@ ul {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--silver);
 }
 
 /* Stays visible at the bottom of the card while the rest scrolls. */
@@ -642,33 +676,35 @@ ul {
   bottom: -12px; /* cancels the body's bottom padding */
   margin: 14px -14px -12px;
   padding: 10px 14px;
+  z-index: 2; /* above the text scrolling underneath */
   text-align: center;
-  background: linear-gradient(180deg, rgba(1, 10, 19, 0.9), var(--void));
-  border-top: 1px solid rgba(120, 90, 40, 0.5);
+  background: var(--void);
+  border-top: 1px solid var(--iron-dark);
+  box-shadow: 0 -10px 14px -4px var(--void);
 }
 
-/* Gold-framed button with an engraved label. */
+/* Iron-framed button with an engraved label. */
 .builds__button {
   width: 100%;
   padding: 8px 10px 7px;
   border: 1px solid transparent;
   background:
-    linear-gradient(180deg, #1e2328, var(--void)) padding-box,
+    linear-gradient(180deg, #1c1720, var(--void)) padding-box,
     var(--frame) border-box;
   font-family: var(--heading);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gold-light);
+  color: var(--bone);
   transition: box-shadow 140ms;
 }
 
 .builds__button:hover {
   background:
-    linear-gradient(180deg, #2a2618, #0e1216) padding-box,
-    linear-gradient(180deg, var(--gold-light), var(--gold)) border-box;
-  box-shadow: 0 0 12px rgba(200, 170, 110, 0.35);
+    linear-gradient(180deg, #2c1219, #0c0a0e) padding-box,
+    linear-gradient(180deg, var(--bone), var(--iron)) border-box;
+  box-shadow: 0 0 12px rgba(179, 38, 58, 0.45);
 }
 
 .builds__note {
@@ -685,7 +721,7 @@ ul {
   padding: 8px 12px 9px;
   font-size: 9px;
   line-height: 1.35;
-  color: #6e6a5e;
+  color: var(--text-faint);
 }
 
 /* ---------- Effects in card text ---------- */
@@ -745,11 +781,11 @@ ul {
   flex-direction: column;
   gap: 2px;
   padding: 7px 9px 8px;
-  border: 1px solid var(--gold-dark);
-  background: linear-gradient(180deg, #0f1a2b, var(--void));
+  border: 1px solid var(--iron);
+  background: linear-gradient(180deg, #1a1520, var(--void));
   box-shadow:
-    inset 0 0 0 1px rgba(1, 10, 19, 0.9),
-    0 6px 18px rgba(0, 0, 0, 0.7);
+    inset 0 0 0 1px rgba(5, 4, 7, 0.95),
+    0 6px 18px rgba(0, 0, 0, 0.8);
   pointer-events: none;
   font-size: 12px;
   line-height: 1.35;

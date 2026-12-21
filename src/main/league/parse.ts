@@ -89,7 +89,8 @@ const record = (value: unknown): Record<string, unknown> =>
 /**
  * Champ select: `GET /lol-champ-select/v1/session`.
  * Your team shows picks and hovers (the client shows you both). The enemy team only shows locked
- * picks, because the client hides enemy hovers.
+ * picks, because the client hides enemy hovers. In blind pick (`hasSimultaneousPicks`) the client
+ * hides enemy picks until loading, so none are shown, even if the session were to contain them.
  */
 export function rosterFromChampSelect(session: unknown, lookup: ChampionLookup): Roster {
   const s = record(session)
@@ -102,10 +103,11 @@ export function rosterFromChampSelect(session: unknown, lookup: ChampionLookup):
     lookup.byKey(p['championId']) ?? lookup.byKey(p['championPickIntent'])
 
   const me = myTeam.find((p) => p['cellId'] === localCell)
+  const enemyPicksHidden = s['hasSimultaneousPicks'] === true
   return {
     self: me ? pickOrHover(me) : null,
     allies: myTeam.filter((p) => p !== me).map(pickOrHover),
-    enemies: theirTeam.map((p) => lookup.byKey(p['championId']))
+    enemies: theirTeam.map((p) => (enemyPicksHidden ? null : lookup.byKey(p['championId'])))
   }
 }
 
