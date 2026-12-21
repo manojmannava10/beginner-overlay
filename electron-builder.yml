@@ -22,6 +22,15 @@ afterPack: scripts/after-pack.cjs
 
 # uiohook-napi is N-API and ships prebuilds: never rebuild native modules (a Mac can't compile
 # a Windows binary anyway).
+# Electron fuses: switch off ways to run the app's binary as something else.
+# - runAsNode / NODE_OPTIONS / --inspect: no running the signed binary as a plain Node.js process.
+# - onlyLoadAppFromAsar: only load our packaged app, never a loose folder dropped next to it.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  onlyLoadAppFromAsar: true
+
 npmRebuild: false
 nodeGypRebuild: false
 buildDependenciesFromSource: false

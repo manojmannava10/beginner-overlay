@@ -9,6 +9,11 @@ updates:
     groups:
       dependencies:
         patterns: ['*']
+    # Major versions (e.g. TypeScript 5 → 7) can break the build; upgrade those on purpose.
+    # Security fixes still arrive through Dependabot alerts.
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:

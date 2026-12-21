@@ -519,3 +519,7 @@ code {
     padding: 18px 16px;
   }
 }
+
+.shots--spaced {
+  margin-top: 32px;
+}

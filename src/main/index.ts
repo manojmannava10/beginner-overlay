@@ -1,4 +1,4 @@
-import { app, ipcMain, screen } from 'electron'
+import { app, ipcMain, screen, session } from 'electron'
 import { IPC, isCardRef, isPhase, PHASES, type Phase } from '@shared/types'
 import { openBuilds } from './builds'
 import { LeagueDetector, type Detection, type LeagueStatus } from './league/detector'
@@ -32,6 +32,10 @@ if (!app.requestSingleInstanceLock()) {
 function start(): void {
   // It's an overlay: no Dock icon on macOS. Quit from the tray.
   if (process.platform === 'darwin') app.dock?.hide()
+
+  // The panel never needs camera, microphone, notifications, location, or any other permission.
+  session.defaultSession.setPermissionRequestHandler((_contents, _permission, callback) => callback(false))
+  session.defaultSession.setPermissionCheckHandler(() => false)
 
   const store = new OverlayStore()
 
