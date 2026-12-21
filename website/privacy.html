@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · Beginner Overlay</title>
+    <meta name="description" content="Beginner Overlay collects no personal data. Here's exactly what it reads and saves." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/"><span class="spire" aria-hidden="true"></span>Beginner Overlay</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="/#how-it-works">How it works</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Keep in sync with PRIVACY.md in the repo. -->
+    <main class="wrap legal">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 21, 2026</p>
+
+      <p>
+        Beginner Overlay ("the app") is a free desktop overlay that explains League of Legends champions to new
+        players. It is built so that it <strong>does not collect personal data</strong>.
+      </p>
+
+      <h2>What the app does not do</h2>
+      <ul>
+        <li>No accounts, sign-in, or registration.</li>
+        <li>No analytics, telemetry, crash reporting, tracking, or advertising.</li>
+        <li>
+          Nothing about you or your games is sent to us or to anyone else. We have no server that receives data from
+          the app.
+        </li>
+      </ul>
+
+      <h2>What the app reads on your computer</h2>
+      <p>
+        While League of Legends is running, the app reads from League's own local interfaces on your computer
+        (<code>127.0.0.1</code>, the League Client API and the Live Client Data API):
+      </p>
+      <ul>
+        <li>the current stage of the game (lobby, champion select, loading screen, in game, after the game);</li>
+        <li>the game mode, so the overlay stays hidden in modes it doesn't support;</li>
+        <li>
+          which champions are on each team, and which player is you (matched by your account's internal ID, which is
+          never shown or stored).
+        </li>
+      </ul>
+      <p>
+        To connect, the app reads the League client's local connection details (port and password) from the client's
+        lockfile or process list. They're used only for those local requests and are never saved, logged, or sent
+        anywhere.
+      </p>
+      <p>
+        This information stays in the app's memory while it runs and is discarded when it closes. The app does not
+        read or change game memory, and it does not send input to the game.
+      </p>
+
+      <h2>What the app saves on your computer</h2>
+      <ul>
+        <li>The panel's position on screen, so it comes back where you left it.</li>
+        <li>The app's browser engine keeps its normal cache of downloaded champion portraits.</li>
+      </ul>
+      <p>Nothing else is saved.</p>
+
+      <h2>Internet requests</h2>
+      <ul>
+        <li>
+          <strong>Data Dragon</strong> (<code>ddragon.leagueoflegends.com</code>, run by Riot Games): to download
+          champion portrait images and the current game version. These are ordinary web requests, so Riot's servers see
+          your IP address as with any website. See
+          <a href="https://www.riotgames.com/en/privacy-notice">Riot's privacy notice</a>.
+        </li>
+        <li>
+          <strong>Builds button:</strong> in champion select and on the loading screen, your own champion's card has an
+          "Open builds on u.gg" button. Clicking it opens u.gg in your normal web browser. The app itself never
+          contacts u.gg. u.gg's own privacy policy applies to your visit.
+        </li>
+      </ul>
+
+      <h2>This website</h2>
+      <p>
+        This site has no cookies, analytics, or tracking scripts. It's hosted on Vercel, which keeps standard server
+        logs (such as IP addresses) to run and protect the service. See
+        <a href="https://vercel.com/legal/privacy-policy">Vercel's privacy policy</a>.
+      </p>
+
+      <h2>Children</h2>
+      <p>The app collects no personal data from anyone, including children.</p>
+
+      <h2>Changes</h2>
+      <p>
+        If a future version changes any of this (for example, an optional feature that needs an account), this policy
+        will be updated first, and the change will be listed in the release notes.
+      </p>
+
+      <h2>Contact</h2>
+      <p>A contact address for questions will be listed here before the public release.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+        </nav>
+        <p>
+          Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or
+          anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated
+          properties are trademarks or registered trademarks of Riot Games, Inc.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

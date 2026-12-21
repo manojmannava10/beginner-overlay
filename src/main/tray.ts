@@ -1,4 +1,4 @@
-import { app, Menu, nativeImage, Tray, type MenuItemConstructorOptions } from 'electron'
+import { app, Menu, nativeImage, shell, Tray, type MenuItemConstructorOptions } from 'electron'
 import { APP_NAME } from '@shared/constants'
 import { PHASES, type Phase } from '@shared/types'
 import type { LeagueStatus } from './league/detector'
@@ -73,8 +73,21 @@ export function createTray(store: OverlayStore, options: TrayOptions): () => voi
       { label: `Phase: ${PHASE_LABELS[store.currentPhase]}${auto ? '' : ' (set by hand)'}`, enabled: false }
     ]
     if (!options.keyboardOk) {
-      const hint = options.isDev ? 'see console' : "Tab and F1 won't work"
-      items.push({ label: `⚠ Keyboard listener failed (${hint})`, enabled: false })
+      if (process.platform === 'darwin' && !options.isDev) {
+        // macOS asks for permission the first time; the listener only starts after a relaunch.
+        items.push(
+          { label: '⚠ Tab and F1 need permission', enabled: false },
+          {
+            label: 'Open Privacy & Security settings…',
+            click: () =>
+              void shell.openExternal('x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility')
+          },
+          { label: `Then quit and reopen ${APP_NAME}`, enabled: false }
+        )
+      } else {
+        const hint = options.isDev ? 'see console' : "Tab and F1 won't work"
+        items.push({ label: `⚠ Keyboard listener failed (${hint})`, enabled: false })
+      }
     }
     if (phaseControls) {
       items.push(

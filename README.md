@@ -37,6 +37,7 @@ Other scripts:
 | `npm run dev` | Start the app with hot reload |
 | `npm run build` | Typecheck, then build to `out/` |
 | `npm run dist:win` | Typecheck, build with the tester phase switcher on, then package the portable Windows x64 `.exe` into `dist/` (see below) |
+| `npm run dist:mac` | Typecheck, build, then package macOS `.dmg` files (Apple Silicon and Intel) into `dist/` (see below) |
 | `npm run typecheck` | TypeScript checks only |
 | `npm test` | Checks champion data, then runs the unit tests (phase rules, card sections, builds URL) |
 | `npm run validate:data` | Checks every `data/champions/*.json` file has every field, and that every champion has a card |
@@ -54,6 +55,17 @@ Packaging settings are in `electron-builder.yml`.
 - It isn't code-signed (no certificate yet), so Windows SmartScreen warns on first run.
 - `uiohook-napi` ships a prebuilt N-API binary; it's unpacked next to `app.asar` and never rebuilt.
 - It overwrites `out/` with the tester build. Run `npm run build` afterwards if you need a normal build there.
+
+### macOS build (public download)
+`npm run dist:mac` builds the normal app (no test controls) for Apple Silicon and Intel, then
+`scripts/make-dmg.mjs` packs each into an LZMA-compressed `.dmg` (smaller than electron-builder's own
+formats). It's ad-hoc signed only, with no Apple Developer ID, so users approve it once under
+System Settings → Privacy & Security → **Open Anyway** (the website explains this).
+
+To publish a new Mac version on the website: copy the Apple Silicon `.dmg` into `website/downloads/`
+(git-ignored), update the link, version, and SHA-256 (`shasum -a 256 <file>`) in `website/index.html`,
+then run `npx vercel deploy --prod` from `website/`. Vercel's free plan rejects files over 100 MB,
+which is why the Intel `.dmg` (about 107 MB) isn't on the site yet.
 
 ### macOS permissions (dev only)
 The global keyboard listener needs permission. Allow your terminal app under
@@ -197,6 +209,9 @@ or anyone officially involved in producing or managing Riot Games properties. Ri
 associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 License: not chosen yet (MIT or GPL-3.0).
+
+Website: https://beginner-overlay.vercel.app (source in `website/`; the privacy and terms pages
+there mirror PRIVACY.md and TERMS.md, so change both together).
 
 [Privacy Policy](PRIVACY.md) (the app collects no personal data) · [Terms of Use](TERMS.md) ·
 [Riot Developer Portal submission](RIOT_SUBMISSION.md) (product description, endpoints used, open

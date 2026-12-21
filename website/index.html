@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beginner Overlay</title>
+    <meta
+      name="description"
+      content="A free, open-source desktop overlay that teaches new League of Legends players the champions in their game. Static information only."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/"><span class="spire" aria-hidden="true"></span>Beginner Overlay</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#how-it-works">How it works</a>
+          <a href="#install-mac">Install</a>
+          <a href="#fair-play">Fair play</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">For new League of Legends players</p>
+          <h1>Learn the champions in your game, as you play it.</h1>
+          <p class="lead">
+            A small side panel lists both teams. Click a portrait to read a plain-language card: what that champion
+            does, what each ability does, and tips for playing with or against them.
+          </p>
+          <ul class="badges">
+            <li>Free</li>
+            <li>Open source</li>
+            <li>No ads</li>
+            <li>No tracking</li>
+          </ul>
+          <div class="downloads">
+            <a class="button" href="downloads/Beginner-Overlay-0.1.0-mac-arm64.dmg" download>Download for Mac</a>
+            <span class="button" aria-disabled="true">Windows: coming soon</span>
+          </div>
+          <p class="button-note">
+            Version 0.1.0, an early test release. Mac: Apple Silicon (M1 or newer), macOS 12 or later, 96 MB.
+            <a href="#install-mac">How to install</a>. Intel Mac and Windows downloads are coming soon.
+          </p>
+        </div>
+        <img
+          class="hero__shot"
+          src="images/enemy-card.png"
+          width="452"
+          height="520"
+          alt="The overlay on the loading screen: the enemy team in a narrow panel, and Darius's card open beside it, listing his abilities with their effects highlighted."
+        />
+      </section>
+
+      <section aria-labelledby="why">
+        <h2 class="section-title" id="why">Why it helps</h2>
+        <div class="grid-3">
+          <div class="panel-box">
+            <h3>170+ champions</h3>
+            <p>
+              New players meet champions they've never seen in almost every game. The cards explain each one in plain
+              words, right where you need it.
+            </p>
+          </div>
+          <div class="panel-box">
+            <h3>Learn the words</h3>
+            <p>
+              Effects like <em>stun</em>, <em>knock-up</em>, or <em>true damage</em> are underlined. Hover one for a
+              one-line explanation.
+            </p>
+          </div>
+          <div class="panel-box">
+            <h3>Suggestions, not orders</h3>
+            <p>
+              Tips are general and static, so you still make your own decisions. There's no one "right" build and no
+              win-rate chasing.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="how-it-works" id="how-it-works">
+        <h2 class="section-title">How it works</h2>
+        <p>
+          The overlay follows your game on its own. It reads which stage you're in from the League client on your own
+          computer, and only shows what the game already shows you.
+        </p>
+        <div class="table-wrap panel-box">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Where you are</th>
+                <th scope="col">What the panel does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lobby and queue</td>
+                <td>Waits for champ select. <strong>F1</strong> hides or shows it.</td>
+              </tr>
+              <tr>
+                <td>Champ select</td>
+                <td>
+                  Shows your team's picks, and enemy picks once they lock in (none in blind pick, where the game hides
+                  them).
+                </td>
+              </tr>
+              <tr>
+                <td>Loading screen</td>
+                <td>All ten champions. Your own card links to builds on u.gg, which opens in your browser.</td>
+              </tr>
+              <tr>
+                <td>In game</td>
+                <td>Shows only while you <strong>hold Tab</strong>, or pin it open with <strong>F1</strong>.</td>
+              </tr>
+              <tr>
+                <td>After the game</td>
+                <td>Hidden.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="shots" style="margin-top: 32px">
+          <figure>
+            <img
+              src="images/lobby.png"
+              width="112"
+              height="520"
+              alt="The panel in the lobby, waiting for champion select."
+            />
+            <figcaption>In the lobby, waiting for picks</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/champ-select.png"
+              width="452"
+              height="520"
+              alt="Champion select: Ahri's card with what she does and tips against her."
+            />
+            <figcaption>Champ select: tips against an enemy</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/your-card.png"
+              width="452"
+              height="520"
+              alt="Loading screen: your own champion's card, Garen, with his abilities and a button to open builds."
+            />
+            <figcaption>Loading: your own champion</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="install-mac" id="install-mac">
+        <h2 class="section-title">Install on Mac</h2>
+        <div class="panel-box">
+          <ol class="steps">
+            <li>Download the <code>.dmg</code>, open it, and drag <strong>Beginner Overlay</strong> into Applications.</li>
+            <li>
+              Open it from Applications. The first time, go to <strong>System Settings → Privacy &amp; Security</strong>,
+              scroll down, and click <strong>Open Anyway</strong> next to Beginner Overlay. You only do this once.
+            </li>
+            <li>
+              When macOS asks, allow Beginner Overlay under <strong>Accessibility</strong> (and
+              <strong>Input Monitoring</strong> if asked), so it can notice when you hold Tab. Then quit it from its
+              menu-bar icon (a small teal dot) and open it again.
+            </li>
+            <li>Set League to Borderless or Windowed, and play. The panel appears in your next lobby.</li>
+          </ol>
+          <p class="checksum">
+            SHA-256: <code>60ad5296dc52f5b5a2c9b5f09b5ff33ec6f0935a3c56f545d66a686effdebcf1</code>
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="fair-play" id="fair-play">
+        <h2 class="section-title">Fair play</h2>
+        <p>
+          Beginner Overlay is built to follow Riot Games' rules for third-party apps. It explains the game; it doesn't
+          play it for you or tell you anything you couldn't already see.
+        </p>
+        <div class="two-col">
+          <div class="panel-box">
+            <h3>What it does</h3>
+            <ul class="spire-list">
+              <li>Shows static champion information that's the same in every game</li>
+              <li>Reads which stage you're in and which champions are playing, read-only, from the League client on your PC</li>
+              <li>Loads champion portraits from Riot's Data Dragon</li>
+            </ul>
+          </div>
+          <div class="panel-box">
+            <h3>What it never does</h3>
+            <ul class="spire-list">
+              <li>No enemy cooldowns, timers, item or level tracking, or power spike alerts</li>
+              <li>No MMR estimates, player lookups, or win rates</li>
+              <li>Never reads game memory, and never sends or blocks keys or clicks</li>
+              <li>Never changes anything in the client (no auto-accept or auto-pick)</li>
+              <li>No ads, accounts, analytics, or data collection</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq" id="faq">
+        <h2 class="section-title">Questions</h2>
+        <dl class="faq">
+          <dt>Is it free?</dt>
+          <dd>Yes. No ads, no paid features, no account.</dd>
+          <dt>Is it allowed?</dt>
+          <dd>
+            It's designed to stay within Riot's developer policies (static information only), and it's being registered
+            through the Riot Developer Portal. It isn't made or endorsed by Riot Games.
+          </dd>
+          <dt>Does it work on Mac?</dt>
+          <dd>
+            Yes: the Mac version is available now for Apple Silicon (see <a href="#install-mac">how to install</a>),
+            with Intel Macs and Windows coming soon. On a Mac, the first time you run it, allow it under
+            <strong>System Settings → Privacy &amp; Security → Accessibility</strong> and
+            <strong>Input Monitoring</strong>. That lets it notice when you hold Tab or press F1; it only listens,
+            and never presses keys for you.
+          </dd>
+          <dt>Does it work in fullscreen?</dt>
+          <dd>
+            Set League to <strong>Borderless</strong> or <strong>Windowed</strong> (Settings → Video → Window Mode).
+            Overlays can't draw over exclusive fullscreen. This applies on both Windows and Mac.
+          </dd>
+          <dt>Which modes are supported?</dt>
+          <dd>
+            Summoner's Rift (normal draft, ranked, Swiftplay, Practice Tool) and ARAM. It stays hidden in TFT, Arena,
+            Swarm, and Brawl.
+          </dd>
+          <dt>What does it collect about me?</dt>
+          <dd>Nothing. See the <a href="privacy.html">privacy policy</a>.</dd>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <nav aria-label="Legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+        </nav>
+        <p>
+          Beginner Overlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or
+          anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated
+          properties are trademarks or registered trademarks of Riot Games, Inc.
+        </p>
+        <p>Champion images from Riot Games' Data Dragon. Fonts: Grenze Gotisch and Cinzel (SIL Open Font License).</p>
+      </div>
+    </footer>
+  </body>
+</html>

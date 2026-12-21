@@ -99,7 +99,8 @@ checked the policy or asked Riot through the Developer Portal.
 - No betting or gambling features.
 - Any donation or monetization method must be approved by Riot first.
 - The [Privacy Policy](PRIVACY.md) must stay accurate: update it before adding anything that saves,
-  sends, or reads new data.
+  sends, or reads new data. The website copies (`website/privacy.html`, `website/terms.html`) must
+  match PRIVACY.md and TERMS.md.
 
 ### Branding
 - Keep Riot's "Legal Jibber Jabber" disclaimer "in a location that is readily visible to players"

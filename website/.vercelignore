@@ -1,0 +1,5 @@
+.env*
+.gitignore
+# The installers are git-ignored (too big for the repo) but must still be uploaded here.
+!downloads
+!downloads/**

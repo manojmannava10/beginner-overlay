@@ -1,5 +1,10 @@
-# Packaging for the Windows tester build: `npm run dist:win` (see TESTING.md).
-# Unsigned: we have no code-signing certificate, so Windows SmartScreen will warn.
+# Packaging:
+# - `npm run dist:win`: Windows tester build, portable .exe (see TESTING.md). Unsigned, so Windows
+#   SmartScreen warns.
+# - `npm run dist:mac`: macOS public build, one .dmg per architecture. electron-builder makes the .app
+#   (target "dir"); scripts/make-dmg.mjs packs each into an LZMA-compressed .dmg, which electron-builder
+#   can't make, to stay under Vercel's 100 MB per-file upload limit. Ad-hoc signed only (no Apple
+#   Developer ID), so Gatekeeper asks the user to allow it in Privacy & Security the first time.
 appId: com.beginneroverlay.app
 productName: Beginner Overlay # working name, same as APP_NAME in src/shared/constants.ts
 
@@ -12,18 +17,14 @@ files:
   - out/**/*
   - '!**/*.map'
   - package.json
-  # React is bundled into out/renderer by Vite; main only requires electron and uiohook-napi.
+  # React is bundled into out/renderer by Vite; main only requires electron, uiohook-napi and koffi.
   - '!node_modules/{react,react-dom,scheduler}/**'
-  # uiohook-napi: keep only its JS and the win32-x64 prebuild (no C sources, no other platforms).
+  # uiohook-napi: keep only its JS and prebuilds (no C sources). Each platform drops the rest below.
   - '!node_modules/uiohook-napi/{libuiohook,src,binding.gyp,README.md}'
-  - '!node_modules/uiohook-napi/prebuilds/{darwin-*,linux-*,win32-arm64}/**'
-  # koffi is only loaded on macOS (src/main/macPanel.ts), so the Windows build leaves it out.
-  # A future macOS build must keep it and asarUnpack its darwin binaries.
-  - '!node_modules/koffi/**'
-
-# Native .node files can't load from inside app.asar, so unpack the prebuild next to it.
-asarUnpack:
-  - node_modules/uiohook-napi/prebuilds/win32-x64/**
+  - '!node_modules/uiohook-napi/prebuilds/linux-*/**'
+  # koffi: keep only its JS and prebuilt binaries (no C sources, vendored libraries, or docs).
+  - '!node_modules/koffi/{src,vendor,doc}/**'
+  - '!node_modules/koffi/build/koffi/{freebsd,linux,musl,openbsd}_*/**'
 
 # uiohook-napi is N-API and ships prebuilds: never rebuild native modules (a Mac can't compile
 # a Windows binary anyway).
@@ -35,6 +36,35 @@ win:
   target:
     - target: portable
       arch: [x64]
+  files:
+    - '!node_modules/uiohook-napi/prebuilds/{darwin-*,win32-arm64}/**'
+    # koffi is only loaded on macOS (src/main/macPanel.ts), so the Windows build leaves it out.
+    - '!node_modules/koffi/**'
+  # Native .node files can't load from inside app.asar, so unpack the prebuild next to it.
+  asarUnpack:
+    - node_modules/uiohook-napi/prebuilds/win32-x64/**
+
+mac:
+  target:
+    - target: dir
+      arch: [arm64, x64]
+  category: public.app-category.games
+  # The UI is English only; dropping Electron's other locales makes the download smaller.
+  electronLanguages: [en]
+  # A tray-only app: no Dock icon, no app menu.
+  extendInfo:
+    LSUIElement: true
+  # Ad-hoc signature: Apple Silicon won't run unsigned code, and we have no Developer ID.
+  identity: '-'
+  # Hardened runtime needs a real signature and entitlements; off for the ad-hoc build.
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  files:
+    - '!node_modules/uiohook-napi/prebuilds/win32-*/**'
+    - '!node_modules/koffi/build/koffi/win32_*/**'
+  asarUnpack:
+    - node_modules/uiohook-napi/prebuilds/darwin-*/**
+    - node_modules/koffi/build/koffi/darwin_*/**
 
 portable:
   artifactName: Beginner-Overlay-${version}-portable-x64.${ext}
