@@ -41,11 +41,13 @@
           </ul>
           <div class="downloads">
             <a class="button" href="downloads/Champ-Notes-0.1.0-mac-arm64.dmg" download>Download for Mac</a>
-            <span class="button" aria-disabled="true">Windows: coming soon</span>
+            <a class="button" href="https://github.com/manojmannava10/champ-notes/releases/download/v0.1.0/Champ-Notes-0.1.0-windows-x64.exe">Download for Windows</a>
           </div>
           <p class="button-note">
-            Version 0.1.0, an early test release. Mac: Apple Silicon (M1 or newer), macOS 12 or later, 93 MB.
-            <a href="#install-mac">How to install</a>. Intel Mac and Windows downloads are coming soon.
+            Version 0.1.0, an early test release. Mac: Apple Silicon (M1 or newer), macOS 12 or later, 93 MB
+            (<a href="https://github.com/manojmannava10/champ-notes/releases/download/v0.1.0/Champ-Notes-0.1.0-mac-x64.dmg">Intel Mac version</a>). Windows: Windows 10 or 11, 64-bit,
+            111 MB. How to install: <a href="#install-mac">Mac</a>, <a href="#install-windows">Windows</a>. All files and
+            checksums are on <a href="https://github.com/manojmannava10/champ-notes/releases/tag/v0.1.0">GitHub</a>.
           </p>
         </div>
         <img
@@ -179,6 +181,28 @@
         </div>
       </section>
 
+      <section aria-labelledby="install-windows" id="install-windows">
+        <h2 class="section-title">Install on Windows</h2>
+        <div class="panel-box">
+          <ol class="steps">
+            <li>
+              Download <code>Champ-Notes-0.1.0-windows-x64.exe</code> and double-click it. Nothing gets installed: it runs
+              straight from the file. The first start takes a few seconds.
+            </li>
+            <li>
+              If Windows shows a SmartScreen prompt, click <strong>More info</strong>, then <strong>Run anyway</strong>.
+              You only do this once.
+            </li>
+            <li>
+              Champ Notes runs from a small teal dot in the system tray (click the <strong>^</strong> next to the clock
+              if you don't see it). Right-click it to quit.
+            </li>
+            <li>Set League to Borderless or Windowed, and play. The panel appears in your next lobby.</li>
+          </ol>
+          <p class="checksum">SHA-256: <code>b23d5234982cc690a56efc2feb42f80eb5a3c8f7cf44cf037c53b5c9b4e16ec1</code></p>
+        </div>
+      </section>
+
       <section aria-labelledby="fair-play" id="fair-play">
         <h2 class="section-title">Fair play</h2>
         <p>
@@ -219,8 +243,8 @@
           </dd>
           <dt>Does it work on Mac?</dt>
           <dd>
-            Yes: the Mac version is available now for Apple Silicon (see <a href="#install-mac">how to install</a>),
-            with Intel Macs and Windows coming soon. On a Mac, the first time you run it, allow it under
+            Yes. It runs on Windows 10 and 11 and on macOS 12 or later, on both Apple Silicon and Intel Macs (see
+            <a href="#install-mac">how to install</a>). On a Mac, the first time you run it, allow it under
             <strong>System Settings → Privacy &amp; Security → Accessibility</strong> and
             <strong>Input Monitoring</strong>. That lets it notice when you hold Tab or press F1; it only listens,
             and never presses keys for you.

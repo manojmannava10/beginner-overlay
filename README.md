@@ -4,7 +4,8 @@ A free, open-source desktop overlay that helps **new League of Legends players**
 in their game. A small side panel shows the enemy team and your own team; click a portrait to read a
 plain-language card about that champion.
 
-**Website and download: https://champ-notes.vercel.app** (macOS now, Windows soon)
+**Website and download: https://champ-notes.vercel.app** (Windows and macOS). All installers are also
+on the [Releases page](https://github.com/manojmannava10/champ-notes/releases).
 
 <p align="center">
   <img src="website/images/enemy-card.png" width="452" alt="The overlay on the loading screen: the enemy team in a narrow panel, with Darius's card open beside it." />
@@ -81,6 +82,15 @@ then run `npx vercel deploy --prod` from `website/`. Check the download link aft
 returns 404, run the deploy once more (a new large file sometimes only uploads on the second run). Pushing to GitHub doesn't deploy the site
 (`vercel.json` turns that off), because the installers aren't in git. Vercel's free plan rejects files over 100 MB,
 which is why the Intel `.dmg` (about 107 MB) isn't on the site yet.
+
+### Publishing a release
+1. `npm run dist:mac` and `npm run dist:win:release` (the public Windows build, without the tester
+   controls, named `Champ-Notes-<version>-windows-x64.exe`).
+2. Create a GitHub release tagged `v<version>` with both `.dmg` files, the Windows `.exe`, and a
+   `SHA256SUMS.txt` (`shasum -a 256 <files>`).
+3. On the website, the Windows and Intel Mac buttons link to the release files (they're over Vercel's
+   100 MB limit); the Apple Silicon `.dmg` is also served from the site. Update the links, sizes, and
+   checksums in `website/index.html`, then deploy.
 
 ### macOS permissions (dev only)
 The global keyboard listener needs permission. Allow your terminal app under

@@ -16,6 +16,7 @@
     "build": "npm run typecheck && electron-vite build",
     "build:tester": "node scripts/build-tester.mjs",
     "dist:win": "npm run typecheck && npm run build:tester && electron-builder --win portable --x64",
+    "dist:win:release": "npm run typecheck && electron-vite build && electron-builder --win portable --x64 '-c.portable.artifactName=Champ-Notes-${version}-windows-x64.${ext}'",
     "dist:mac": "npm run typecheck && electron-vite build && electron-builder --mac && node scripts/make-dmg.mjs",
     "preview": "electron-vite preview",
     "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
