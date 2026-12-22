@@ -76,21 +76,18 @@ can never ship by accident).
 formats). It's ad-hoc signed only, with no Apple Developer ID, so users approve it once under
 System Settings → Privacy & Security → **Open Anyway** (the website explains this).
 
-To publish a new Mac version on the website: copy the Apple Silicon `.dmg` into `website/downloads/`
-(git-ignored), update the link, version, and SHA-256 (`shasum -a 256 <file>`) in `website/index.html`,
-then run `npx vercel deploy --prod` from `website/`. Check the download link afterwards: if it
-returns 404, run the deploy once more (a new large file sometimes only uploads on the second run). Pushing to GitHub doesn't deploy the site
-(`vercel.json` turns that off), because the installers aren't in git. Vercel's free plan rejects files over 100 MB,
-which is why the Intel `.dmg` (about 107 MB) isn't on the site yet.
+The installers are published as GitHub release files (see below), not in git and not on Vercel.
+The site is deployed with `npx vercel deploy --prod` from `website/`; pushing to GitHub doesn't deploy
+it (`vercel.json` at the repo root turns that off).
 
 ### Publishing a release
 1. `npm run dist:mac` and `npm run dist:win:release` (the public Windows build, without the tester
    controls, named `Champ-Notes-<version>-windows-x64.exe`).
 2. Create a GitHub release tagged `v<version>` with both `.dmg` files, the Windows `.exe`, and a
    `SHA256SUMS.txt` (`shasum -a 256 <files>`).
-3. On the website, the Windows and Intel Mac buttons link to the release files (they're over Vercel's
-   100 MB limit); the Apple Silicon `.dmg` is also served from the site. Update the links, sizes, and
-   checksums in `website/index.html`, then deploy.
+3. On the website, all download buttons link to the release files, so GitHub counts every download
+   (and the Windows and Intel files are over Vercel's 100 MB limit anyway). Update the links, sizes, and
+   checksums in `website/index.html` and the redirect in `website/vercel.json`, then deploy.
 
 ### macOS permissions (dev only)
 The global keyboard listener needs permission. Allow your terminal app under
