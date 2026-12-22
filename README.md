@@ -131,7 +131,7 @@ Each card type has its own accent color: **red = enemy, blue = ally, bone white 
 
 | Card | Champion select | Loading screen | In game |
 |---|---|---|---|
-| **Enemy** | Summary, tips against | Abilities, summary, ⚠️ watch-outs | Abilities, tips against, ⚠️ watch-outs |
+| **Enemy** | Summary, abilities, tips against | Abilities, summary, ⚠️ watch-outs | Abilities, tips against, ⚠️ watch-outs |
 | **Ally** | Summary, abilities, 🤝 playing with them | same | same |
 | **You** | Abilities, how to play (combo + basics), **Open builds on u.gg** | same | Abilities, how to play (no builds button) |
 

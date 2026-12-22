@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { cardSections } from './cardSections.ts'
 
 test('enemy card: unchanged per-phase sections', () => {
-  assert.deepEqual(cardSections('enemy', 'champSelect'), ['summary', 'tipsAgainst'])
+  assert.deepEqual(cardSections('enemy', 'champSelect'), ['summary', 'abilities', 'tipsAgainst'])
   assert.deepEqual(cardSections('enemy', 'loading'), ['abilities', 'summary', 'watchOutFor'])
   assert.deepEqual(cardSections('enemy', 'inGame'), ['abilities', 'tipsAgainst', 'watchOutFor'])
 })

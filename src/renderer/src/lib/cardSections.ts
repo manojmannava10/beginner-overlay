@@ -15,7 +15,7 @@ type PanelPhase = 'champSelect' | 'loading' | 'inGame'
 /** What each card type shows in each phase, in order. */
 const CARD_SECTIONS: Record<CardKind, Record<PanelPhase, CardSection[]>> = {
   enemy: {
-    champSelect: ['summary', 'tipsAgainst'],
+    champSelect: ['summary', 'abilities', 'tipsAgainst'],
     loading: ['abilities', 'summary', 'watchOutFor'],
     inGame: ['abilities', 'tipsAgainst', 'watchOutFor']
   },
