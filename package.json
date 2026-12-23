@@ -24,7 +24,8 @@
     "typecheck": "npm run typecheck:node && npm run typecheck:web",
     "test": "npm run validate:data && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"src/**/*.test.ts\"",
     "validate:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-champions.mjs",
-    "sync:champions": "node scripts/sync-champions.mjs"
+    "sync:champions": "node scripts/sync-champions.mjs",
+    "downloads": "node scripts/download-stats.mjs"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.1",

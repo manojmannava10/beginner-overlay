@@ -31,11 +31,10 @@
       ]
     }
   ],
-  "redirects": [
+  "rewrites": [
     {
       "source": "/downloads/:file",
-      "destination": "https://github.com/manojmannava10/champ-notes/releases/download/v0.1.0/:file",
-      "permanent": false
+      "destination": "/api/download?file=:file"
     }
   ]
 }
